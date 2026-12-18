@@ -28,6 +28,78 @@
     },
     {
       "type": "item",
+      "identifier": "common:aluminum_dust",
+      "displayName": "铝粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_ingot",
+      "displayName": "铝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_oxide_dust",
+      "displayName": "氧化铝粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_plate",
+      "displayName": "铝板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_stick",
+      "displayName": "铝棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:alumite_dust",
+      "displayName": "耐酸铝粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:alumite_ingot",
+      "displayName": "耐酸铝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:alumite_plate",
+      "displayName": "耐酸铝板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:amethyst",
       "displayName": "紫水晶",
       "aliases": [
@@ -49,6 +121,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "紫水晶研磨制成的粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ancient_debris_dust",
+      "displayName": "远古残骸粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -77,6 +158,15 @@
       "category": "食材·肉蛋水产",
       "description": "牛类生熟肉品及内脏等牛肉食材。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bio_dust",
+      "displayName": "生物质碎屑",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -180,6 +270,42 @@
     },
     {
       "type": "item",
+      "identifier": "common:bronze_dust",
+      "displayName": "青铜粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_ingot",
+      "displayName": "青铜锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_plate",
+      "displayName": "青铜板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_stick",
+      "displayName": "青铜棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:cactus",
       "displayName": "仙人掌",
       "aliases": [
@@ -201,6 +327,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "方解石粉碎制成的粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:calcium_chloride_dust",
+      "displayName": "氯化钙粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -226,6 +361,15 @@
       ],
       "category": "建材·方块与装饰",
       "description": "各类颜色的原版蜡烛与模组扩展蜡烛物品（block 与 item 标签独立）。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:carbon_dust",
+      "displayName": "碳粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -272,6 +416,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:concrete_dust",
+      "displayName": "混凝土粉堆",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:copper_block",
       "displayName": "铜块",
       "aliases": [
@@ -308,6 +461,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:copper_plate",
+      "displayName": "铜板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_stick",
+      "displayName": "铜棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:crop",
       "displayName": "通用农作物",
       "aliases": [
@@ -322,6 +493,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:crude_salt",
+      "displayName": "粗盐",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:crying_obsidian",
       "displayName": "哭泣的黑曜石",
       "aliases": [
@@ -330,6 +510,42 @@
       ],
       "category": "建材·方块与装饰",
       "description": "哭泣的黑曜石方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cupronickel_dust",
+      "displayName": "白铜粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cupronickel_ingot",
+      "displayName": "白铜锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cupronickel_plate",
+      "displayName": "白铜板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cupronickel_stick",
+      "displayName": "白铜棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -473,6 +689,42 @@
     },
     {
       "type": "item",
+      "identifier": "common:enhanced_alloy_ingot",
+      "displayName": "强化合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enhanced_alloy_plate",
+      "displayName": "强化合金板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enhanced_alloy_stick",
+      "displayName": "强化合金棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:evil_undead_dust",
+      "displayName": "恶灵粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:feather",
       "displayName": "羽毛",
       "aliases": [
@@ -589,6 +841,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:gold_plate",
+      "displayName": "金板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:green_dye",
       "displayName": "绿色染料",
       "aliases": [
@@ -623,6 +884,15 @@
       ],
       "category": "农林·种子植物",
       "description": "干草捆方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hdpe_plate",
+      "displayName": "聚乙烯板",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
       "status": "draft"
     },
     {
@@ -728,6 +998,60 @@
     },
     {
       "type": "item",
+      "identifier": "common:invar_dust",
+      "displayName": "殷钢粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_ingot",
+      "displayName": "殷钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_pincer",
+      "displayName": "殷钢工具钳",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_plate",
+      "displayName": "殷钢板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_stick",
+      "displayName": "殷钢棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_wrench",
+      "displayName": "殷钢工具扳手",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:iron_block",
       "displayName": "铁块",
       "aliases": [
@@ -772,6 +1096,51 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用铁粒物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_oxide_dust",
+      "displayName": "氧化铁粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_pincer",
+      "displayName": "铁工具钳",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_plate",
+      "displayName": "铁板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_stick",
+      "displayName": "铁棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_wrench",
+      "displayName": "铁工具扳手",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
       "status": "draft"
     },
     {
@@ -830,6 +1199,51 @@
     },
     {
       "type": "item",
+      "identifier": "common:lead_dust",
+      "displayName": "铅粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_ingot",
+      "displayName": "铅锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_oxide_dust",
+      "displayName": "氧化铅粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_plate",
+      "displayName": "铅板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_sulfate_dust",
+      "displayName": "硫酸铅粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:leaf",
       "displayName": "通用树叶",
       "aliases": [
@@ -867,6 +1281,15 @@
       "category": "食材·蔬果菌菇",
       "description": "生菜及同类绿叶沙拉蔬菜。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:light_skyblue_ingot",
+      "displayName": "轻质蔚蓝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -1016,6 +1439,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:nickel_dust",
+      "displayName": "镍粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_ingot",
+      "displayName": "镍锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_plate",
+      "displayName": "镍板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:noodle",
       "displayName": "面条",
       "aliases": [
@@ -1069,6 +1519,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:palladium_ingot",
+      "displayName": "钯锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:pie",
       "displayName": "派类点心",
       "aliases": [
@@ -1078,6 +1537,51 @@
       ],
       "category": "食材·烘焙与乳品",
       "description": "各类烘焙派点心食物。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_dust",
+      "displayName": "铂粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_ingot",
+      "displayName": "铂锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_plate",
+      "displayName": "铂板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_stick",
+      "displayName": "铂棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:polished_diamond",
+      "displayName": "精制钻石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1110,6 +1614,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:purified_cassiterite_dust",
+      "displayName": "净化锡石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:purple_dye",
       "displayName": "紫色染料",
       "aliases": [
@@ -1132,6 +1645,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用石英物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_aluminum",
+      "displayName": "粗铝",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1173,6 +1695,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:raw_lead",
+      "displayName": "粗铅",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:raw_material",
       "displayName": "通用粗矿",
       "aliases": [
@@ -1182,6 +1713,42 @@
       ],
       "category": "材料·金属与矿物",
       "description": "通用未冶炼粗矿聚合标签，嵌套引用模组粗矿子标签。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_nickel",
+      "displayName": "粗镍",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_paper",
+      "displayName": "原纸",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_platinum",
+      "displayName": "粗铂",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_salt",
+      "displayName": "粗盐",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1222,6 +1789,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:raw_tin",
+      "displayName": "粗锡",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_titanium",
+      "displayName": "粗钛",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_uranium",
+      "displayName": "粗铀",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:red_dye",
       "displayName": "红色染料",
       "aliases": [
@@ -1244,6 +1838,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用红石粉物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_iron_ingot",
+      "displayName": "精锻铁锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1276,6 +1879,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:rubber",
+      "displayName": "粗橡胶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:salt",
+      "displayName": "盐",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:sapling",
       "displayName": "通用树苗",
       "aliases": [
@@ -1284,6 +1905,15 @@
       ],
       "category": "农林·种子植物",
       "description": "各类原版与模组树苗物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sawdust",
+      "displayName": "锯末",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1388,6 +2018,33 @@
       "status": "draft"
     },
     {
+      "type": "item",
+      "identifier": "common:silver_plate",
+      "displayName": "银板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:silver_stick",
+      "displayName": "银棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:skyblue_plate",
+      "displayName": "蔚蓝板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:slab",
       "displayName": "通用台阶方块",
@@ -1428,6 +2085,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:soldering_ingot",
+      "displayName": "焊锡锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:spirit_attuned_gem",
       "displayName": "魔灵同调宝石",
       "aliases": [
@@ -1437,6 +2103,42 @@
       ],
       "category": "材料·金属与矿物",
       "description": "神秘学魔灵同调宝石物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_dust",
+      "displayName": "钢粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_ingot",
+      "displayName": "钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_plate",
+      "displayName": "钢板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_stick",
+      "displayName": "钢棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1479,6 +2181,105 @@
     },
     {
       "type": "item",
+      "identifier": "common:superconduct_ingot",
+      "displayName": "超导锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:superconduct_plate",
+      "displayName": "超导板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:superconduct_stick",
+      "displayName": "超导棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_dust",
+      "displayName": "锡粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_ingot",
+      "displayName": "锡锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_plate",
+      "displayName": "锡板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_stick",
+      "displayName": "锡棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:titanium_dust",
+      "displayName": "钛粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:titanium_ingot",
+      "displayName": "钛锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:titanium_oxide_dust",
+      "displayName": "氧化钛粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:titanium_plate",
+      "displayName": "钛板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:tomato",
       "displayName": "番茄",
       "aliases": [
@@ -1489,6 +2290,42 @@
       "category": "食材·蔬果菌菇",
       "description": "跨模组通用番茄/西红柿果实，避免不同模组番茄配方互不兼容。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ultraheatinum_ingot",
+      "displayName": "耐热锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ultraheatinum_plate",
+      "displayName": "耐热板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:undead_dust",
+      "displayName": "亡灵粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_dust",
+      "displayName": "铀粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",

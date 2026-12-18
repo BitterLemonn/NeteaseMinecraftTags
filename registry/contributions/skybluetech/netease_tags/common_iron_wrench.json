@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iron_wrench",
+  "items": [
+    "skybluetech:wrench_iron"
+  ]
+}

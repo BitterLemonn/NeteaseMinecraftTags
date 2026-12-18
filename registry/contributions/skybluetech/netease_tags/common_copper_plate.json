@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:copper_plate",
+  "items": [
+    "skybluetech:copper_plate"
+  ]
+}
