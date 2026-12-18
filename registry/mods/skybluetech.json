@@ -1,9 +1,9 @@
 {
   "modId": "skybluetech",
-  "name": "skybluetech",
-  "author": "社区开发者",
-  "description": "",
-  "repoUrl": "",
+  "name": "蔚蓝科技 (SkyblueTech)",
+  "author": "SuperScript",
+  "description": "《我的世界中国版》PE大型科技工业模组。",
+  "repoUrl": "https://github.com/DoyenStudio/SkyblueTech-Mod",
   "neteaseUrl": "",
   "verified": false,
   "isVanilla": false
