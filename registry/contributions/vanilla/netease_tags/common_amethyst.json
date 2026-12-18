@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:amethyst",
+  "items": [
+    "minecraft:amethyst_shard"
+  ]
+}

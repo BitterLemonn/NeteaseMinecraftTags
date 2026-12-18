@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:blackstone_dust",
+  "items": [
+    "occultism:crushed_blackstone"
+  ]
+}

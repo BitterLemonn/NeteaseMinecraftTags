@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:milk_bucket",
+  "items": [
+    "minecraft:milk_bucket"
+  ]
+}

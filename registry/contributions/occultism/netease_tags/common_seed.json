@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:seed",
+  "items": [
+    "occultism:datura_seeds"
+  ]
+}

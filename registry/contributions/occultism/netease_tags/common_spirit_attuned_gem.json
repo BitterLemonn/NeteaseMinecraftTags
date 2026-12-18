@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:spirit_attuned_gem",
+  "items": [
+    "occultism:spirit_attuned_gem"
+  ]
+}

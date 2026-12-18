@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:iesnium_block",
+  "items": [
+    "occultism:iesnium_block"
+  ]
+}

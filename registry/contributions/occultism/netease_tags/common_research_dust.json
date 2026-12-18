@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:research_dust",
+  "items": [
+    "occultism:research_fragment_dust"
+  ]
+}

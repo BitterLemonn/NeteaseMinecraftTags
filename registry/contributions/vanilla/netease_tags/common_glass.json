@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:glass",
+  "items": [
+    "minecraft:glass"
+  ]
+}

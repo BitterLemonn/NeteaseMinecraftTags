@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ender_chest",
+  "items": [
+    "minecraft:ender_chest"
+  ]
+}

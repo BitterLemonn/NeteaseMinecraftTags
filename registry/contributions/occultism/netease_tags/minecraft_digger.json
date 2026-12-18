@@ -1,0 +1,15 @@
+{
+  "type": "item",
+  "identifier": "minecraft:digger",
+  "items": [
+    "occultism:silver_pickaxe",
+    "occultism:iesnium_pickaxe",
+    "occultism:silver_axe",
+    "occultism:silver_shovel",
+    "occultism:silver_hoe",
+    "occultism:infused_pickaxe",
+    "occultism:infused_axe",
+    "occultism:infused_shovel",
+    "occultism:infused_hoe"
+  ]
+}

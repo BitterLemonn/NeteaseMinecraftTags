@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:magma",
+  "items": [
+    "minecraft:magma"
+  ]
+}

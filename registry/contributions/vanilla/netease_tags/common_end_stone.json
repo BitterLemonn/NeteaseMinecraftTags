@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:end_stone",
+  "items": [
+    "minecraft:end_stone"
+  ]
+}

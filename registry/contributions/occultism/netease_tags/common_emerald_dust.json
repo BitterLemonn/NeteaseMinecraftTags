@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:emerald_dust",
+  "items": [
+    "occultism:emerald_dust"
+  ]
+}

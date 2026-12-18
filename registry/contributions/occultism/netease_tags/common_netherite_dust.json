@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:netherite_dust",
+  "items": [
+    "occultism:netherite_dust"
+  ]
+}

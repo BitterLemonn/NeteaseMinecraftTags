@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "minecraft:is_hoe_item_destructible",
+  "items": [
+    "occultism:otherworld_leaves",
+    "occultism:otherworld_leaves_natural"
+  ]
+}

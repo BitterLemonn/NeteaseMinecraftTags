@@ -1,0 +1,15 @@
+{
+  "type": "item",
+  "identifier": "common:slab",
+  "items": [
+    "occultism:other_stone_slab",
+    "occultism:other_cobblestone_slab",
+    "occultism:smooth_other_stone_slab",
+    "occultism:other_stone_bricks_slab",
+    "occultism:other_rock_slab",
+    "occultism:other_cobblerock_slab",
+    "occultism:smooth_other_rock_slab",
+    "occultism:other_rock_bricks_slab",
+    "occultism:cut_silver_slab"
+  ]
+}

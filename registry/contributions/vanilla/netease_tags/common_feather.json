@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:feather",
+  "items": [
+    "minecraft:feather"
+  ]
+}

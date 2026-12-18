@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:knife",
+  "items": [
+    "occultism:butcher_knife"
+  ]
+}

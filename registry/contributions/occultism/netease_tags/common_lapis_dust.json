@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lapis_dust",
+  "items": [
+    "occultism:lapis_dust"
+  ]
+}

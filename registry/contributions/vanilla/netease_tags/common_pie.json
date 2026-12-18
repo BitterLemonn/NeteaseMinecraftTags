@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:pie",
+  "items": [
+    "minecraft:pumpkin_pie"
+  ]
+}

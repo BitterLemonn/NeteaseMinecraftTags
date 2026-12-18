@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_pickaxe",
+  "items": [
+    "occultism:silver_pickaxe",
+    "occultism:infused_pickaxe",
+    "occultism:iesnium_pickaxe"
+  ]
+}

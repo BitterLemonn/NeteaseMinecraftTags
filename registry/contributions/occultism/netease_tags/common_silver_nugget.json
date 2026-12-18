@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:silver_nugget",
+  "items": [
+    "occultism:silver_nugget"
+  ]
+}

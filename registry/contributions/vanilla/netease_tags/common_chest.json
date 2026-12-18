@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "common:chest",
+  "items": [
+    "minecraft:chest",
+    "minecraft:trapped_chest",
+    "minecraft:barrel",
+    "minecraft:ender_chest",
+    "minecraft:copper_chest"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "type": "block",
+  "identifier": "minecraft:is_axe_item_destructible",
+  "items": [
+    "occultism:otherplanks",
+    "occultism:otherplanks_slab",
+    "occultism:otherworld_log",
+    "occultism:otherworld_log_natural",
+    "occultism:stripped_otherworld_log",
+    "occultism:stripped_otherworld_log_natural",
+    "occultism:otherworld_wood",
+    "occultism:stripped_otherworld_wood",
+    "occultism:tallow_block",
+    "occultism:otherplanks_button",
+    "occultism:otherplanks_button_pressed",
+    "occultism:otherplanks_pressure_plate",
+    "occultism:otherplanks_pressure_plate_pressed"
+  ]
+}

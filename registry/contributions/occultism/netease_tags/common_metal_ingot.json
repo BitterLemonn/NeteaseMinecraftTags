@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:metal_ingot",
+  "items": [
+    "#common:silver_ingot",
+    "#common:iesnium_ingot"
+  ]
+}

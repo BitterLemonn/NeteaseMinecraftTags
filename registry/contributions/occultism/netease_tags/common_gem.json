@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:gem",
+  "items": [
+    "#common:spirit_attuned_gem"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "type": "item",
+  "identifier": "common:dirt",
+  "items": [
+    "minecraft:dirt",
+    "minecraft:coarse_dirt",
+    "minecraft:podzol",
+    "minecraft:grass_block",
+    "minecraft:dirt_with_roots",
+    "minecraft:mud",
+    "minecraft:mycelium",
+    "minecraft:moss_block",
+    "minecraft:muddy_mangrove_roots"
+  ]
+}

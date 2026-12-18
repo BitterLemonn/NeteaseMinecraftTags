@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_sword",
+  "items": [
+    "occultism:silver_sword",
+    "occultism:infused_sword",
+    "occultism:butcher_knife"
+  ]
+}
