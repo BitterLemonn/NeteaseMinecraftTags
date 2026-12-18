@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:mushroom_block",
+  "items": [
+    "minecraft:red_mushroom_block",
+    "minecraft:brown_mushroom_block"
+  ]
+}

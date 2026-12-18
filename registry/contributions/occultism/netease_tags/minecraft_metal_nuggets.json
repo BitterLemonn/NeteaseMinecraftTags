@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "minecraft:metal_nuggets",
+  "items": [
+    "occultism:silver_nugget",
+    "occultism:iesnium_nugget"
+  ]
+}

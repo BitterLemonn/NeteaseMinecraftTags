@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "common:gem",
+  "items": [
+    "#common:diamond",
+    "#common:emerald",
+    "#common:amethyst",
+    "#common:lapis",
+    "#common:quartz",
+    "#common:prismarine_crystal"
+  ]
+}

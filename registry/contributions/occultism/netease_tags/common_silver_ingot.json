@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:silver_ingot",
+  "items": [
+    "occultism:silver_ingot"
+  ]
+}

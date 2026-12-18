@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:nether_wart",
+  "items": [
+    "minecraft:nether_wart"
+  ]
+}

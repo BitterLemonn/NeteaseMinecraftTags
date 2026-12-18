@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:brick",
+  "items": [
+    "minecraft:brick"
+  ]
+}

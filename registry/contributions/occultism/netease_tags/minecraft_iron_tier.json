@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "minecraft:iron_tier",
+  "items": [
+    "occultism:silver_sword",
+    "occultism:silver_pickaxe",
+    "occultism:silver_axe",
+    "occultism:silver_shovel",
+    "occultism:silver_hoe"
+  ]
+}

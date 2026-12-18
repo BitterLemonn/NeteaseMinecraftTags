@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:silver_block",
+  "items": [
+    "occultism:silver_block"
+  ]
+}

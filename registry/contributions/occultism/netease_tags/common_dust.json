@@ -1,0 +1,24 @@
+{
+  "type": "item",
+  "identifier": "common:dust",
+  "items": [
+    "#common:iron_dust",
+    "#common:gold_dust",
+    "#common:copper_dust",
+    "#common:silver_dust",
+    "#common:iesnium_dust",
+    "#common:amethyst_dust",
+    "#common:emerald_dust",
+    "#common:lapis_dust",
+    "#common:obsidian_dust",
+    "#common:netherite_dust",
+    "#common:netherite_scrap_dust",
+    "#common:blackstone_dust",
+    "#common:calcite_dust",
+    "#common:end_stone_dust",
+    "#common:ice_dust",
+    "#common:packed_ice_dust",
+    "#common:blue_ice_dust",
+    "#common:research_dust"
+  ]
+}

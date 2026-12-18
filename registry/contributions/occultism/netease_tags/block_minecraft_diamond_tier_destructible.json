@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "minecraft:diamond_tier_destructible",
+  "items": [
+    "occultism:iesnium_ore",
+    "occultism:iesnium_ore_natural",
+    "occultism:iesnium_block",
+    "occultism:raw_iesnium_block"
+  ]
+}

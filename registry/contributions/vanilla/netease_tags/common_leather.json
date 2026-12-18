@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:leather",
+  "items": [
+    "minecraft:leather"
+  ]
+}

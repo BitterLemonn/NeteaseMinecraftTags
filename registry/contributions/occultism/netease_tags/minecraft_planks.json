@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "minecraft:planks",
+  "items": [
+    "occultism:otherplanks"
+  ]
+}

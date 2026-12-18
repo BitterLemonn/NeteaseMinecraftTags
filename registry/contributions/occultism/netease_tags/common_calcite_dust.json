@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:calcite_dust",
+  "items": [
+    "occultism:crushed_calcite"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "block",
+  "identifier": "minecraft:iron_tier_destructible",
+  "items": [
+    "occultism:silver_ore",
+    "occultism:silver_ore_deepslate",
+    "occultism:silver_block",
+    "occultism:raw_silver_block",
+    "occultism:spirit_attuned_block"
+  ]
+}

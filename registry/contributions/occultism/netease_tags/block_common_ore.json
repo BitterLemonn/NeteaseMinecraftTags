@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:ore",
+  "items": [
+    "#common:silver_ore",
+    "#common:iesnium_ore"
+  ]
+}

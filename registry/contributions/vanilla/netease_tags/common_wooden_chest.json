@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:wooden_chest",
+  "items": [
+    "minecraft:chest"
+  ]
+}

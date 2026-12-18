@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "minecraft:logs",
+  "items": [
+    "occultism:otherworld_log",
+    "occultism:otherworld_log_natural",
+    "occultism:stripped_otherworld_log",
+    "occultism:stripped_otherworld_log_natural"
+  ]
+}

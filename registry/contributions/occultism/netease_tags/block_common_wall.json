@@ -1,0 +1,14 @@
+{
+  "type": "block",
+  "identifier": "common:wall",
+  "items": [
+    "occultism:other_stone_wall",
+    "occultism:other_cobblestone_wall",
+    "occultism:smooth_other_stone_wall",
+    "occultism:other_stone_bricks_wall",
+    "occultism:other_rock_wall",
+    "occultism:other_cobblerock_wall",
+    "occultism:smooth_other_rock_wall",
+    "occultism:other_rock_bricks_wall"
+  ]
+}

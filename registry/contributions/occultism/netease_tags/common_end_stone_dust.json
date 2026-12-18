@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:end_stone_dust",
+  "items": [
+    "occultism:crushed_end_stone"
+  ]
+}

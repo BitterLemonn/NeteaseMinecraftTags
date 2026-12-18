@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:silver_ore",
+  "items": [
+    "occultism:silver_ore",
+    "occultism:silver_ore_deepslate"
+  ]
+}

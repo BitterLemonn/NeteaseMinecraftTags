@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "common:stone",
+  "items": [
+    "minecraft:stone",
+    "minecraft:granite",
+    "minecraft:diorite",
+    "minecraft:andesite",
+    "minecraft:deepslate",
+    "minecraft:tuff"
+  ]
+}
