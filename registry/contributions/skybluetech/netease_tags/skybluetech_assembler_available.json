@@ -1,0 +1,15 @@
+{
+  "type": "item",
+  "identifier": "skybluetech:assembler_available",
+  "items": [
+    "skybluetech:skyblue_axe",
+    "skybluetech:skyblue_boots",
+    "skybluetech:skyblue_chestplate",
+    "skybluetech:skyblue_helmet",
+    "skybluetech:skyblue_hoe",
+    "skybluetech:skyblue_leggings",
+    "skybluetech:skyblue_pickaxe",
+    "skybluetech:skyblue_shovel",
+    "skybluetech:skyblue_sword"
+  ]
+}

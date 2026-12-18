@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "skybluetech:wind_generator_paddle",
+  "items": [
+    "skybluetech:paddle_iron",
+    "skybluetech:paddle_steel"
+  ]
+}

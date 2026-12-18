@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "skybluetech:battery",
+  "items": [
+    "skybluetech:battery_junior",
+    "skybluetech:battery_leadacid"
+  ]
+}

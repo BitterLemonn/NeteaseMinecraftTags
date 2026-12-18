@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:invar_wrench",
+  "items": [
+    "skybluetech:wrench_invar",
+    "skybluetech:wrench_skyblue"
+  ]
+}

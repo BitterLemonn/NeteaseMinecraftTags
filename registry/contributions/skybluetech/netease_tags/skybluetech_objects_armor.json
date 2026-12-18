@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "skybluetech:objects_armor",
+  "items": [
+    "skybluetech:skyblue_boots",
+    "skybluetech:skyblue_chestplate",
+    "skybluetech:skyblue_helmet",
+    "skybluetech:skyblue_leggings"
+  ]
+}

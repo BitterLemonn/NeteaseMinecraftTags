@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "skybluetech:objects_tool",
+  "items": [
+    "skybluetech:skyblue_axe",
+    "skybluetech:skyblue_hoe",
+    "skybluetech:skyblue_pickaxe",
+    "skybluetech:skyblue_shovel"
+  ]
+}

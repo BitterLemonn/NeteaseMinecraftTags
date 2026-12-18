@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "skybluetech:bedrock_lava_drill_acceptable",
+  "items": [
+    "skybluetech:drill_top_ultraheatinum"
+  ]
+}
