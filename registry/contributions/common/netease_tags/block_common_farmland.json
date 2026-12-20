@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:farmland",
+  "items": [
+    "minecraft:farmland"
+  ]
+}
