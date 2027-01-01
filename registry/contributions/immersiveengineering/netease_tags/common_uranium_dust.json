@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_dust",
+  "items": [
+    "immersiveengineering:dust_uranium"
+  ]
+}

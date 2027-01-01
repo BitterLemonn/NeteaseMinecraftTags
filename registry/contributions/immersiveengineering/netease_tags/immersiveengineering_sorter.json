@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:sorter",
+  "items": [
+    "immersiveengineering:fluid_sorter",
+    "immersiveengineering:sorter"
+  ]
+}

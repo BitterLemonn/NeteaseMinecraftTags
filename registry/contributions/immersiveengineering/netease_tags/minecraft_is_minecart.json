@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_minecart",
+  "items": [
+    "immersiveengineering:minecart_metalbarrel",
+    "immersiveengineering:minecart_reinforcedcrate",
+    "immersiveengineering:minecart_woodenbarrel",
+    "immersiveengineering:minecart_woodencrate"
+  ]
+}

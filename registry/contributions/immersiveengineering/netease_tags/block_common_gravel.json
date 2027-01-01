@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:gravel",
+  "items": [
+    "immersiveengineering:slag_gravel"
+  ]
+}

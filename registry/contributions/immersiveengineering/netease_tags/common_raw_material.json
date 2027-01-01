@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "common:raw_material",
+  "items": [
+    "immersiveengineering:raw_aluminum",
+    "immersiveengineering:raw_lead",
+    "immersiveengineering:raw_nickel",
+    "immersiveengineering:raw_silver",
+    "immersiveengineering:raw_uranium"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:conveyor",
+  "items": [
+    "immersiveengineering:conveyor_basic",
+    "immersiveengineering:conveyor_dropper",
+    "immersiveengineering:conveyor_extract",
+    "immersiveengineering:conveyor_redstone",
+    "immersiveengineering:conveyor_splitter",
+    "immersiveengineering:conveyor_vertical"
+  ]
+}

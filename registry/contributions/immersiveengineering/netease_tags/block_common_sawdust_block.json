@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:sawdust_block",
+  "items": [
+    "immersiveengineering:sawdust"
+  ]
+}

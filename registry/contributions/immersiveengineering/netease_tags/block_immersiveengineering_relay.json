@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:relay",
+  "items": [
+    "immersiveengineering:connector_hv_relay",
+    "immersiveengineering:connector_lv_relay",
+    "immersiveengineering:connector_mv_relay"
+  ]
+}

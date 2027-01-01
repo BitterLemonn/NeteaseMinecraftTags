@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "minecraft:stone_tier_destructible",
+  "items": [
+    "immersiveengineering:deepslate_ore_aluminum",
+    "immersiveengineering:ore_aluminum",
+    "immersiveengineering:raw_block_aluminum",
+    "immersiveengineering:storage_aluminum"
+  ]
+}

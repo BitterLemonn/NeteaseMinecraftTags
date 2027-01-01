@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:aluminum_rod",
+  "items": [
+    "immersiveengineering:stick_aluminum"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:netherite_rod",
+  "items": [
+    "immersiveengineering:stick_netherite"
+  ]
+}

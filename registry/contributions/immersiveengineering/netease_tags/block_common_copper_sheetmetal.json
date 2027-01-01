@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:copper_sheetmetal",
+  "items": [
+    "immersiveengineering:sheetmetal_copper"
+  ]
+}

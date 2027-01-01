@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:gold_sheetmetal",
+  "items": [
+    "immersiveengineering:sheetmetal_gold"
+  ]
+}

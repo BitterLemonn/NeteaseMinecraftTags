@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:tool_part",
+  "items": [
+    "immersiveengineering:drillhead_iron",
+    "immersiveengineering:drillhead_steel",
+    "immersiveengineering:grindingdisk",
+    "immersiveengineering:rockcutter",
+    "immersiveengineering:sawblade",
+    "immersiveengineering:wooden_grip"
+  ]
+}

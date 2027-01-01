@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hop_graphite_plate",
+  "items": [
+    "immersiveengineering:plate_hop_graphite"
+  ]
+}

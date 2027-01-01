@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:gun_part",
+  "items": [
+    "immersiveengineering:gunpart_barrel",
+    "immersiveengineering:gunpart_drum",
+    "immersiveengineering:gunpart_hammer"
+  ]
+}

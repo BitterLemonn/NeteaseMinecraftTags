@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hop_graphite_dust",
+  "items": [
+    "immersiveengineering:dust_hop_graphite"
+  ]
+}

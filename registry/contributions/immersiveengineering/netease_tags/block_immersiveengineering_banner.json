@@ -1,0 +1,15 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:banner",
+  "items": [
+    "immersiveengineering:banner_bevels",
+    "immersiveengineering:banner_hammer",
+    "immersiveengineering:banner_ornate",
+    "immersiveengineering:banner_screwdriver",
+    "immersiveengineering:banner_treated_wood",
+    "immersiveengineering:banner_warning",
+    "immersiveengineering:banner_windmill",
+    "immersiveengineering:banner_wirecutter",
+    "immersiveengineering:banner_wolf"
+  ]
+}

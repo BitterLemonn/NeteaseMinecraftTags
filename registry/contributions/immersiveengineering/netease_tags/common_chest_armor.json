@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:chest_armor",
+  "items": [
+    "immersiveengineering:armor_faraday_chestplate",
+    "immersiveengineering:armor_steel_chestplate"
+  ]
+}

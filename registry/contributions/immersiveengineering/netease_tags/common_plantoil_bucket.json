@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:plantoil_bucket",
+  "items": [
+    "immersiveengineering:plantoil_bucket"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "common:wire",
+  "items": [
+    "immersiveengineering:wire_aluminum",
+    "immersiveengineering:wire_copper",
+    "immersiveengineering:wire_electrum",
+    "immersiveengineering:wire_lead",
+    "immersiveengineering:wire_steel"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:potion_bucket",
+  "items": [
+    "immersiveengineering:potion_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:constantan_nugget",
+  "items": [
+    "immersiveengineering:nugget_constantan"
+  ]
+}

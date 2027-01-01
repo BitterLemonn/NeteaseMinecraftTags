@@ -1,0 +1,16 @@
+{
+  "type": "block",
+  "identifier": "common:singular_ore",
+  "items": [
+    "immersiveengineering:deepslate_ore_aluminum",
+    "immersiveengineering:deepslate_ore_lead",
+    "immersiveengineering:deepslate_ore_nickel",
+    "immersiveengineering:deepslate_ore_silver",
+    "immersiveengineering:deepslate_ore_uranium",
+    "immersiveengineering:ore_aluminum",
+    "immersiveengineering:ore_lead",
+    "immersiveengineering:ore_nickel",
+    "immersiveengineering:ore_silver",
+    "immersiveengineering:ore_uranium"
+  ]
+}

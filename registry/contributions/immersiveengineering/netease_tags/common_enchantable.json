@@ -1,0 +1,19 @@
+{
+  "type": "item",
+  "identifier": "common:enchantable",
+  "items": [
+    "immersiveengineering:armor_faraday_boots",
+    "immersiveengineering:armor_faraday_chestplate",
+    "immersiveengineering:armor_faraday_helmet",
+    "immersiveengineering:armor_faraday_leggings",
+    "immersiveengineering:armor_steel_boots",
+    "immersiveengineering:armor_steel_chestplate",
+    "immersiveengineering:armor_steel_helmet",
+    "immersiveengineering:armor_steel_leggings",
+    "immersiveengineering:axe_steel",
+    "immersiveengineering:hoe_steel",
+    "immersiveengineering:pickaxe_steel",
+    "immersiveengineering:shovel_steel",
+    "immersiveengineering:sword_steel"
+  ]
+}

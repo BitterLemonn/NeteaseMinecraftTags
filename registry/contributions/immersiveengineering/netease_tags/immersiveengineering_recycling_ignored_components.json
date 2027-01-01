@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:recycling_ignored_components",
+  "items": [
+    "immersiveengineering:hammer",
+    "immersiveengineering:screwdriver",
+    "immersiveengineering:wirecutter"
+  ]
+}

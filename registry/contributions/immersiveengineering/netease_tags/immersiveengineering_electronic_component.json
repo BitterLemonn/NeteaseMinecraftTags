@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:electronic_component",
+  "items": [
+    "immersiveengineering:component_electronic",
+    "immersiveengineering:component_electronic_adv"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:redstone_connector",
+  "items": [
+    "immersiveengineering:connector_bundled",
+    "immersiveengineering:connector_probe",
+    "immersiveengineering:connector_redstone"
+  ]
+}

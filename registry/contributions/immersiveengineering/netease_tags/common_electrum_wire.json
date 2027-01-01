@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:electrum_wire",
+  "items": [
+    "immersiveengineering:wire_electrum"
+  ]
+}

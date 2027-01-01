@@ -1,0 +1,11 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:engineering_block",
+  "items": [
+    "immersiveengineering:basic_engineering",
+    "immersiveengineering:heavy_engineering",
+    "immersiveengineering:light_engineering",
+    "immersiveengineering:resonanz_engineering",
+    "immersiveengineering:rs_engineering"
+  ]
+}

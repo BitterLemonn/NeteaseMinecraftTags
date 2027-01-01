@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:constantan_ingot",
+  "items": [
+    "immersiveengineering:ingot_constantan"
+  ]
+}

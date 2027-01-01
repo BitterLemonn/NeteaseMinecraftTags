@@ -1,0 +1,14 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:wire_coil",
+  "items": [
+    "immersiveengineering:wirecoil_copper",
+    "immersiveengineering:wirecoil_copper_ins",
+    "immersiveengineering:wirecoil_electrum",
+    "immersiveengineering:wirecoil_electrum_ins",
+    "immersiveengineering:wirecoil_redstone",
+    "immersiveengineering:wirecoil_steel",
+    "immersiveengineering:wirecoil_structure_rope",
+    "immersiveengineering:wirecoil_structure_steel"
+  ]
+}

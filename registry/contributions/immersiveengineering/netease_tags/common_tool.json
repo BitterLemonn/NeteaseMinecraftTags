@@ -1,0 +1,15 @@
+{
+  "type": "item",
+  "identifier": "common:tool",
+  "items": [
+    "immersiveengineering:axe_steel",
+    "immersiveengineering:hammer",
+    "immersiveengineering:hoe_steel",
+    "immersiveengineering:pickaxe_steel",
+    "immersiveengineering:screwdriver",
+    "immersiveengineering:shield",
+    "immersiveengineering:shovel_steel",
+    "immersiveengineering:sword_steel",
+    "immersiveengineering:wirecutter"
+  ]
+}

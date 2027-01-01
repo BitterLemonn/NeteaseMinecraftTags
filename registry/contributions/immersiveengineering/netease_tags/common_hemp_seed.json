@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hemp_seed",
+  "items": [
+    "immersiveengineering:seed"
+  ]
+}

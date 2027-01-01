@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_tool",
+  "items": [
+    "immersiveengineering:axe_steel",
+    "immersiveengineering:hoe_steel",
+    "immersiveengineering:pickaxe_steel",
+    "immersiveengineering:shovel_steel",
+    "immersiveengineering:sword_steel"
+  ]
+}

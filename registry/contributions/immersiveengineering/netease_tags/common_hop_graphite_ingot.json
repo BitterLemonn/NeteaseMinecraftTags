@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hop_graphite_ingot",
+  "items": [
+    "immersiveengineering:ingot_hop_graphite"
+  ]
+}

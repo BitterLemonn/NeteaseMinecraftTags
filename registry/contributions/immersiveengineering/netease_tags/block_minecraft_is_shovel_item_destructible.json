@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "minecraft:is_shovel_item_destructible",
+  "items": [
+    "immersiveengineering:grit_sand",
+    "immersiveengineering:sawdust",
+    "immersiveengineering:slag_gravel"
+  ]
+}

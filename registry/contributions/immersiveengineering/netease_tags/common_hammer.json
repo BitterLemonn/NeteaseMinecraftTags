@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hammer",
+  "items": [
+    "immersiveengineering:hammer"
+  ]
+}

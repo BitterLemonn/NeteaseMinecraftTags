@@ -28,6 +28,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:acetaldehyde_bucket",
+      "displayName": "乙醛桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:aluminum_block",
+      "displayName": "铝块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_block",
+      "displayName": "铝块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:aluminum_dust",
       "displayName": "铝粉",
       "aliases": [],
@@ -36,9 +63,54 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:aluminum_fence",
+      "displayName": "铝制栅栏",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_fence",
+      "displayName": "铝制栅栏",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:aluminum_ingot",
       "displayName": "铝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_nugget",
+      "displayName": "铝粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:aluminum_ore",
+      "displayName": "铝矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_ore",
+      "displayName": "铝矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -64,8 +136,44 @@
     },
     {
       "type": "item",
+      "identifier": "common:aluminum_rod",
+      "displayName": "铝杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:aluminum_sheetmetal",
+      "displayName": "铝板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_sheetmetal",
+      "displayName": "铝板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:aluminum_stick",
       "displayName": "铝棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_wire",
+      "displayName": "铝丝",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -165,6 +273,15 @@
       "displayName": "生物质碎屑",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:biodiesel_bucket",
+      "displayName": "生物柴油桶",
+      "aliases": [],
+      "category": "材料·基础材料",
       "description": "",
       "status": "draft"
     },
@@ -387,6 +504,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:chest_armor",
+      "displayName": "胸甲",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:chicken",
       "displayName": "鸡肉类",
       "aliases": [
@@ -416,10 +542,127 @@
     },
     {
       "type": "item",
+      "identifier": "common:coal_coke",
+      "displayName": "焦煤",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:coke_block",
+      "displayName": "焦炭块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:coke_block",
+      "displayName": "焦炭块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:coke_dust",
+      "displayName": "焦炭粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:concrete_bucket",
+      "displayName": "混凝土浆桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:concrete_dust",
       "displayName": "混凝土粉堆",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:constantan_block",
+      "displayName": "康铜块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_block",
+      "displayName": "康铜块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_dust",
+      "displayName": "康铜粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_ingot",
+      "displayName": "康铜锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_nugget",
+      "displayName": "康铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_plate",
+      "displayName": "康铜板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:constantan_sheetmetal",
+      "displayName": "康铜板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_sheetmetal",
+      "displayName": "康铜板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
       "description": "",
       "status": "draft"
     },
@@ -461,10 +704,37 @@
     },
     {
       "type": "item",
+      "identifier": "common:copper_nugget",
+      "displayName": "铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:copper_plate",
       "displayName": "铜板",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:copper_sheetmetal",
+      "displayName": "铜板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_sheetmetal",
+      "displayName": "铜板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
       "description": "",
       "status": "draft"
     },
@@ -474,6 +744,24 @@
       "displayName": "铜棒",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_wire",
+      "displayName": "铜丝",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:creosote_bucket",
+      "displayName": "杂酚油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -549,6 +837,42 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:cushion",
+      "displayName": "缓冲垫",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cushion",
+      "displayName": "缓冲垫",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:deepslate_ore",
+      "displayName": "深层矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:deepslate_ore",
+      "displayName": "深层矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:diamond",
       "displayName": "钻石",
@@ -574,6 +898,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:door",
+      "displayName": "通用门",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:door",
+      "displayName": "通用门",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:dough",
       "displayName": "面团",
@@ -585,6 +927,33 @@
       "category": "食材·谷物面点",
       "description": "面粉加水揉制成的通用面团半成品。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:drill_head",
+      "displayName": "钻头",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:duroplast",
+      "displayName": "热固性塑料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:duroplast",
+      "displayName": "热固性塑料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -615,6 +984,87 @@
       "status": "verified"
     },
     {
+      "type": "block",
+      "identifier": "common:electrum_block",
+      "displayName": "琥珀金块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_block",
+      "displayName": "琥珀金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_dust",
+      "displayName": "琥珀金粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_ingot",
+      "displayName": "琥珀金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_nugget",
+      "displayName": "琥珀金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_plate",
+      "displayName": "琥珀金板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:electrum_sheetmetal",
+      "displayName": "琥珀金板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_sheetmetal",
+      "displayName": "琥珀金板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_wire",
+      "displayName": "琥珀金丝",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:emerald",
       "displayName": "绿宝石",
@@ -636,6 +1086,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "绿宝石研磨制成的粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enchantable",
+      "displayName": "可附魔物品",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
       "status": "draft"
     },
     {
@@ -716,6 +1175,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:ethanol_bucket",
+      "displayName": "乙醇桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:evil_undead_dust",
       "displayName": "恶灵粉",
       "aliases": [],
@@ -733,6 +1201,69 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "羽毛类材料。",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:fence",
+      "displayName": "通用栅栏",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fence",
+      "displayName": "通用栅栏",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:fence_gate",
+      "displayName": "通用栅栏门",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fence_gate",
+      "displayName": "通用栅栏门",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fertilizer",
+      "displayName": "肥料",
+      "aliases": [],
+      "category": "农林·种子植物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:fiberboard",
+      "displayName": "纤维板",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fiberboard",
+      "displayName": "纤维板",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
       "status": "draft"
     },
     {
@@ -766,6 +1297,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:fluorescent_tube",
+      "displayName": "荧光灯管",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:foot_armor",
+      "displayName": "靴子",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:gem",
       "displayName": "通用宝石",
       "aliases": [
@@ -788,6 +1337,15 @@
       ],
       "category": "建材·方块与装饰",
       "description": "透明玻璃方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:glass",
+      "displayName": "玻璃",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -849,6 +1407,51 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:gold_sheetmetal",
+      "displayName": "金板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gold_sheetmetal",
+      "displayName": "金板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:graphite_electrode",
+      "displayName": "石墨电极",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:gravel",
+      "displayName": "通用沙砾",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gravel",
+      "displayName": "通用沙砾",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:green_dye",
       "displayName": "绿色染料",
@@ -862,6 +1465,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:grit_sand",
+      "displayName": "粗砂",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:grit_sand",
+      "displayName": "粗砂",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:gunpowder",
       "displayName": "火药",
@@ -871,6 +1492,33 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "火药类爆炸物与炼金原料。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hammer",
+      "displayName": "锤",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:hanging_sign",
+      "displayName": "悬挂式告示牌",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hanging_sign",
+      "displayName": "悬挂式告示牌",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
       "status": "draft"
     },
     {
@@ -892,6 +1540,87 @@
       "displayName": "聚乙烯板",
       "aliases": [],
       "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:head_armor",
+      "displayName": "头盔",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hemp_fabric",
+      "displayName": "麻布",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hemp_fiber",
+      "displayName": "麻纤维",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hemp_seed",
+      "displayName": "工业大麻种子",
+      "aliases": [],
+      "category": "农林·种子植物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:herbicide_bucket",
+      "displayName": "除草剂桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:high_power_biodiesel_bucket",
+      "displayName": "高能生物柴油桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hop_graphite_dust",
+      "displayName": "高定向石墨粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hop_graphite_ingot",
+      "displayName": "高定向石墨锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hop_graphite_plate",
+      "displayName": "高定向石墨板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
       "description": "",
       "status": "draft"
     },
@@ -994,6 +1723,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "艾瑟金属矿石方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ingot",
+      "displayName": "通用锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1127,6 +1865,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:iron_rod",
+      "displayName": "铁杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:iron_sheetmetal",
+      "displayName": "铁板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_sheetmetal",
+      "displayName": "铁板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:iron_stick",
       "displayName": "铁棒",
       "aliases": [],
@@ -1198,6 +1963,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:lead_block",
+      "displayName": "铅块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_block",
+      "displayName": "铅块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:lead_dust",
       "displayName": "铅粉",
@@ -1210,6 +1993,33 @@
       "type": "item",
       "identifier": "common:lead_ingot",
       "displayName": "铅锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_nugget",
+      "displayName": "铅粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:lead_ore",
+      "displayName": "铅矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_ore",
+      "displayName": "铅矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1234,11 +2044,38 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:lead_sheetmetal",
+      "displayName": "铅板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_sheetmetal",
+      "displayName": "铅板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:lead_sulfate_dust",
       "displayName": "硫酸铅粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_wire",
+      "displayName": "铅丝",
+      "aliases": [],
+      "category": "材料·金属与矿物",
       "description": "",
       "status": "draft"
     },
@@ -1270,6 +2107,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:leg_armor",
+      "displayName": "护腿",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:lettuce",
       "displayName": "生菜",
       "aliases": [
@@ -1281,6 +2127,15 @@
       "category": "食材·蔬果菌菇",
       "description": "生菜及同类绿叶沙拉蔬菜。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:light_bulb",
+      "displayName": "灯泡",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -1333,6 +2188,33 @@
       "status": "verified"
     },
     {
+      "type": "block",
+      "identifier": "common:metal",
+      "displayName": "通用金属方块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal",
+      "displayName": "金属材料",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_dust",
+      "displayName": "金属粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:metal_ingot",
       "displayName": "通用金属锭",
@@ -1344,6 +2226,42 @@
       ],
       "category": "材料·金属与矿物",
       "description": "通用金属锭聚合标签，嵌套引用原版与模组常见金属锭子标签。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_nugget",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_plate",
+      "displayName": "金属板材",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_rod",
+      "displayName": "通用金属杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_wire",
+      "displayName": "通用金属丝",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1414,6 +2332,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:netherite_nugget",
+      "displayName": "下界合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:netherite_rod",
+      "displayName": "下界合金杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:netherite_scrap_dust",
       "displayName": "下界合金碎片粉",
       "aliases": [
@@ -1438,6 +2374,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:nickel_block",
+      "displayName": "镍块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_block",
+      "displayName": "镍块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:nickel_dust",
       "displayName": "镍粉",
@@ -1457,10 +2411,64 @@
     },
     {
       "type": "item",
+      "identifier": "common:nickel_nugget",
+      "displayName": "镍粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:nickel_ore",
+      "displayName": "镍矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_ore",
+      "displayName": "镍矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:nickel_plate",
       "displayName": "镍板",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:nickel_sheetmetal",
+      "displayName": "镍板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_sheetmetal",
+      "displayName": "镍板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:niter_dust",
+      "displayName": "硝石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
       "description": "",
       "status": "draft"
     },
@@ -1477,6 +2485,15 @@
       "category": "食材·谷物面点",
       "description": "生面条及通用面条半成品食材。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nugget",
+      "displayName": "通用粒状材料",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -1506,6 +2523,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:ore",
+      "displayName": "通用矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:packed_ice_dust",
       "displayName": "浮冰粉",
       "aliases": [
@@ -1528,6 +2554,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:phenolic_resin_bucket",
+      "displayName": "酚醛树脂桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:pie",
       "displayName": "派类点心",
       "aliases": [
@@ -1537,6 +2572,33 @@
       ],
       "category": "食材·烘焙与乳品",
       "description": "各类烘焙派点心食物。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:plantoil_bucket",
+      "displayName": "植物油桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:plastic_plate",
+      "displayName": "塑料板",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:plate",
+      "displayName": "通用板材",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1601,6 +2663,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:potion_bucket",
+      "displayName": "药水桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:prismarine_crystal",
       "displayName": "海晶砂粒",
       "aliases": [
@@ -1657,6 +2728,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_aluminum_block",
+      "displayName": "粗铝块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_aluminum_block",
+      "displayName": "粗铝块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:raw_iesnium",
       "displayName": "粗艾瑟金属",
@@ -1703,6 +2792,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_lead_block",
+      "displayName": "粗铅块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_lead_block",
+      "displayName": "粗铅块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:raw_material",
       "displayName": "通用粗矿",
@@ -1719,6 +2826,24 @@
       "type": "item",
       "identifier": "common:raw_nickel",
       "displayName": "粗镍",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:raw_nickel_block",
+      "displayName": "粗镍块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_nickel_block",
+      "displayName": "粗镍块",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1815,6 +2940,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_uranium_block",
+      "displayName": "粗铀块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_uranium_block",
+      "displayName": "粗铀块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:red_dye",
       "displayName": "红色染料",
@@ -1838,6 +2981,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用红石粉物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:redstone_acid_bucket",
+      "displayName": "红石酸桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1879,6 +3031,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:rod",
+      "displayName": "通用杆件",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:rubber",
       "displayName": "粗橡胶",
       "aliases": [],
@@ -1909,10 +3070,64 @@
     },
     {
       "type": "item",
+      "identifier": "common:saw_blade",
+      "displayName": "圆锯片",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:sawdust",
       "displayName": "锯末",
       "aliases": [],
       "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:sawdust_block",
+      "displayName": "木屑块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sawdust_block",
+      "displayName": "木屑块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:scaffolding",
+      "displayName": "脚手架",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:scaffolding",
+      "displayName": "脚手架",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:screwdriver",
+      "displayName": "螺丝刀",
+      "aliases": [],
+      "category": "工具·实用器具",
       "description": "",
       "status": "draft"
     },
@@ -1929,6 +3144,69 @@
       "category": "农林·种子植物",
       "description": "可用于喂食鸡禽、榨油或农作物培育的通用种子集合。",
       "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "common:sheetmetal",
+      "displayName": "金属板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sheetmetal",
+      "displayName": "金属板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:sheetmetal_slab",
+      "displayName": "金属板块台阶",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sheetmetal_slab",
+      "displayName": "金属板块台阶",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:shield",
+      "displayName": "盾牌",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:sign",
+      "displayName": "告示牌",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sign",
+      "displayName": "告示牌",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -2027,9 +3305,45 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:silver_sheetmetal",
+      "displayName": "银板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:silver_sheetmetal",
+      "displayName": "银板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:silver_stick",
       "displayName": "银棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:singular_ore",
+      "displayName": "单产矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:singular_ore",
+      "displayName": "单产矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2072,6 +3386,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:slag",
+      "displayName": "矿渣",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:slag_brick",
+      "displayName": "矿渣砖",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:slag_brick",
+      "displayName": "矿渣砖",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:slime_ball",
       "displayName": "黏液球",
       "aliases": [
@@ -2106,6 +3447,42 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:stair",
+      "displayName": "通用楼梯",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:stair",
+      "displayName": "通用楼梯",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:steel_block",
+      "displayName": "钢块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_block",
+      "displayName": "钢块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:steel_dust",
       "displayName": "钢粉",
@@ -2115,9 +3492,36 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:steel_fence",
+      "displayName": "钢制栅栏",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_fence",
+      "displayName": "钢制栅栏",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:steel_ingot",
       "displayName": "钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_nugget",
+      "displayName": "钢粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2134,8 +3538,44 @@
     },
     {
       "type": "item",
+      "identifier": "common:steel_rod",
+      "displayName": "钢杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:steel_sheetmetal",
+      "displayName": "钢板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_sheetmetal",
+      "displayName": "钢板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:steel_stick",
       "displayName": "钢棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_wire",
+      "displayName": "钢丝",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2167,6 +3607,42 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:stone_ore",
+      "displayName": "石质矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:stone_ore",
+      "displayName": "石质矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:storage_block",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:storage_block",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:string",
       "displayName": "线",
@@ -2177,6 +3653,15 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "线类纺织与合成材料。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfur_dust",
+      "displayName": "硫粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2293,6 +3778,42 @@
     },
     {
       "type": "item",
+      "identifier": "common:tool",
+      "displayName": "通用工具",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:trapdoor",
+      "displayName": "通用活板门",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:trapdoor",
+      "displayName": "通用活板门",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:treated_wood_rod",
+      "displayName": "防腐木棍",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:ultraheatinum_ingot",
       "displayName": "耐热锭",
       "aliases": [],
@@ -2319,11 +3840,92 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:uranium_block",
+      "displayName": "铀块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_block",
+      "displayName": "铀块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:uranium_dust",
       "displayName": "铀粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_ingot",
+      "displayName": "铀锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_nugget",
+      "displayName": "铀粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:uranium_ore",
+      "displayName": "铀矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_ore",
+      "displayName": "铀矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_plate",
+      "displayName": "铀板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:uranium_sheetmetal",
+      "displayName": "铀板块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_sheetmetal",
+      "displayName": "铀板块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
       "description": "",
       "status": "draft"
     },
@@ -2382,6 +3984,42 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:window",
+      "displayName": "窗",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:window",
+      "displayName": "窗",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wire",
+      "displayName": "通用金属丝",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wire_cutter",
+      "displayName": "钢丝钳",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:wooden_chest",
       "displayName": "木质箱子",
@@ -2392,6 +4030,78 @@
       ],
       "category": "建材·方块与装饰",
       "description": "木质储物箱物品。",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:wooden_door",
+      "displayName": "木门",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wooden_door",
+      "displayName": "木门",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:wooden_fence",
+      "displayName": "木质栅栏",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wooden_fence",
+      "displayName": "木质栅栏",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:wooden_stair",
+      "displayName": "木质楼梯",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wooden_stair",
+      "displayName": "木质楼梯",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:wooden_trapdoor",
+      "displayName": "木质活板门",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wooden_trapdoor",
+      "displayName": "木质活板门",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2487,6 +4197,1050 @@
       "category": "原版方块·材质地貌",
       "description": "允许在其上方放置竹子的基岩版原生沙砾方块标签（沙砾、可疑的沙砾）。",
       "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:aluminum_scaffolding",
+      "displayName": "铝制脚手架",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:aluminum_scaffolding",
+      "displayName": "铝制脚手架",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:aluminum_scaffolding_slab",
+      "displayName": "铝制脚手架台阶",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:aluminum_scaffolding_slab",
+      "displayName": "铝制脚手架台阶",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:aluminum_scaffolding_stair",
+      "displayName": "铝制脚手架楼梯",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:aluminum_scaffolding_stair",
+      "displayName": "铝制脚手架楼梯",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:automaton",
+      "displayName": "机械狼",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:banner",
+      "displayName": "工业旗帜",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:banner",
+      "displayName": "工业旗帜",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:banner_pattern",
+      "displayName": "旗帜图案",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:blast_furnace",
+      "displayName": "高炉",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:blast_furnace",
+      "displayName": "高炉",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:blueprint",
+      "displayName": "工程蓝图",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:capacitor",
+      "displayName": "电容器",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:capacitor",
+      "displayName": "电容器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:casing",
+      "displayName": "空弹壳",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:catwalk",
+      "displayName": "检修走道",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:catwalk",
+      "displayName": "检修走道",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:catwalk_stair",
+      "displayName": "检修阶梯",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:catwalk_stair",
+      "displayName": "检修阶梯",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:chute",
+      "displayName": "溜槽",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:chute",
+      "displayName": "溜槽",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:circuit_breaker",
+      "displayName": "断路开关",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:circuit_breaker",
+      "displayName": "断路开关",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:circuit_logic",
+      "displayName": "逻辑电路材料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:circuit_pcb",
+      "displayName": "印刷电路板材料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:circuit_solder",
+      "displayName": "电路焊料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:clinker_brick",
+      "displayName": "烧结砖",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:clinker_brick",
+      "displayName": "烧结砖",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:coil_block",
+      "displayName": "线圈块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:coil_block",
+      "displayName": "线圈块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:concrete",
+      "displayName": "混凝土",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:concrete",
+      "displayName": "混凝土",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:connector_insulator",
+      "displayName": "接线器绝缘材料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:conveyor",
+      "displayName": "传送带",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:conveyor",
+      "displayName": "传送带",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:crate",
+      "displayName": "木箱",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:crate",
+      "displayName": "木箱",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:electronic_component",
+      "displayName": "电子元件",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:engineering_block",
+      "displayName": "工程块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:engineering_block",
+      "displayName": "工程块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:faraday_armor",
+      "displayName": "法拉第防护服",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:fluid_barrel",
+      "displayName": "储液桶",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:fluid_barrel",
+      "displayName": "储液桶",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:fluid_bucket",
+      "displayName": "流体桶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:furnace_brick",
+      "displayName": "炉砖",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:furnace_brick",
+      "displayName": "炉砖",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:generator_part",
+      "displayName": "发电设备零件",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:generator_part",
+      "displayName": "发电设备零件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:guide_book",
+      "displayName": "工程师手册",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:gun_part",
+      "displayName": "枪械零件",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:hammer",
+      "displayName": "工程师锤",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:hempcrete",
+      "displayName": "麻纤维混凝土",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:hempcrete",
+      "displayName": "麻纤维混凝土",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:lamp",
+      "displayName": "灯具",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:lamp",
+      "displayName": "灯具",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:logic_circuit",
+      "displayName": "逻辑电路",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:machine",
+      "displayName": "工程设备",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:machine",
+      "displayName": "工程设备",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:machine_part",
+      "displayName": "机械零件",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:maintenance_kit",
+      "displayName": "检修套件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:metal_ladder",
+      "displayName": "金属爬梯",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:metal_ladder",
+      "displayName": "金属爬梯",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:mineable_drill",
+      "displayName": "钻机可采掘方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:mineable_grinding_disk",
+      "displayName": "砂轮片可切割方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:mineable_hammer",
+      "displayName": "工程师锤加速挖掘方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:mineable_rockcutter",
+      "displayName": "切石锯片可切割方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:mineable_wirecutter",
+      "displayName": "钢丝钳加速挖掘方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:motor_buzzsaw",
+      "displayName": "手持圆锯",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:motor_drill",
+      "displayName": "手持钻机",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:portable_storage",
+      "displayName": "便携容器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:post",
+      "displayName": "电线杆",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:post",
+      "displayName": "电线杆",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:power_connector",
+      "displayName": "电力接线器",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:power_connector",
+      "displayName": "电力接线器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:press_mold",
+      "displayName": "冲压模具",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:recycling_ignored_components",
+      "displayName": "回收时忽略的零件",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:redstone_connector",
+      "displayName": "红石接线器",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:redstone_connector",
+      "displayName": "红石接线器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:relay",
+      "displayName": "继电器",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:relay",
+      "displayName": "继电器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:repairs_automaton",
+      "displayName": "机械狼修理材料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:revolver_ammunition",
+      "displayName": "左轮手枪弹药",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:shader",
+      "displayName": "皮肤",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:shader_bag",
+      "displayName": "皮肤奖励袋",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:slope",
+      "displayName": "斜坡",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:slope",
+      "displayName": "斜坡",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:sorter",
+      "displayName": "分选器",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:sorter",
+      "displayName": "分选器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:steel_armor",
+      "displayName": "钢制盔甲",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:steel_scaffolding",
+      "displayName": "钢制脚手架",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:steel_scaffolding",
+      "displayName": "钢制脚手架",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:steel_scaffolding_slab",
+      "displayName": "钢制脚手架台阶",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:steel_scaffolding_slab",
+      "displayName": "钢制脚手架台阶",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:steel_scaffolding_stair",
+      "displayName": "钢制脚手架楼梯",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:steel_scaffolding_stair",
+      "displayName": "钢制脚手架楼梯",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:steel_tool",
+      "displayName": "钢制工具",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:tool_part",
+      "displayName": "工具零件",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:tool_upgrade",
+      "displayName": "工具升级件",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:toolbox_tool",
+      "displayName": "工具箱工具",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:toolbox_wiring",
+      "displayName": "工具箱接线材料",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:transformer",
+      "displayName": "变压器",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:transformer",
+      "displayName": "变压器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:treated_wood",
+      "displayName": "防腐木板",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:treated_wood",
+      "displayName": "防腐木板",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:treated_wood_slab",
+      "displayName": "防腐木板台阶",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:treated_wood_slab",
+      "displayName": "防腐木板台阶",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:turret",
+      "displayName": "炮塔",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:turret",
+      "displayName": "炮塔",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:wallmount",
+      "displayName": "壁挂支架",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:wallmount",
+      "displayName": "壁挂支架",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "immersiveengineering:warning_sign",
+      "displayName": "警示牌",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:warning_sign",
+      "displayName": "警示牌",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:wearable",
+      "displayName": "可穿戴设备",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:wire_coil",
+      "displayName": "线卷",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "immersiveengineering:wirecutter",
+      "displayName": "钢丝钳",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -3977,6 +6731,677 @@
     }
   ],
   "itemLabels": {
+    "immersiveengineering:acetaldehyde_bucket": "乙醛桶",
+    "immersiveengineering:advanced_blast_furnace": "改良高炉",
+    "immersiveengineering:alloy_smelter": "合金窑",
+    "immersiveengineering:alloybrick": "合金窑砖",
+    "immersiveengineering:alu_catwalk": "铝制检修走道",
+    "immersiveengineering:alu_catwalk_stairs": "铝制检修阶梯",
+    "immersiveengineering:alu_fence": "铝制栅栏",
+    "immersiveengineering:alu_fence_gate": "铝制栅栏门",
+    "immersiveengineering:alu_post": "铝制电线杆",
+    "immersiveengineering:alu_scaffolding_grate_top": "铝制格栅脚手架",
+    "immersiveengineering:alu_scaffolding_standard": "铝制标准脚手架",
+    "immersiveengineering:alu_scaffolding_wooden_top": "铝制木面脚手架",
+    "immersiveengineering:alu_slope": "铝制斜坡",
+    "immersiveengineering:alu_wallmount": "铝制壁挂支架",
+    "immersiveengineering:alu_window": "铝制窗",
+    "immersiveengineering:aluminum_hanging_sign": "铝制悬挂式告示牌",
+    "immersiveengineering:aluminum_sign": "铝制告示牌",
+    "immersiveengineering:arc_furnace": "电弧炉",
+    "immersiveengineering:armor_faraday_boots": "法拉第防护靴",
+    "immersiveengineering:armor_faraday_chestplate": "法拉第防护服",
+    "immersiveengineering:armor_faraday_helmet": "法拉第防护头盔",
+    "immersiveengineering:armor_faraday_leggings": "法拉第防护裤",
+    "immersiveengineering:armor_steel_boots": "钢靴",
+    "immersiveengineering:armor_steel_chestplate": "钢胸甲",
+    "immersiveengineering:armor_steel_helmet": "钢头盔",
+    "immersiveengineering:armor_steel_leggings": "钢护腿",
+    "immersiveengineering:assembler": "自动装配机",
+    "immersiveengineering:auto_workbench": "自动工程台",
+    "immersiveengineering:axe_steel": "钢斧",
+    "immersiveengineering:balloon": "照明气球",
+    "immersiveengineering:banner_bevels": "工业旗帜（斜纹）",
+    "immersiveengineering:banner_hammer": "工业旗帜（工程锤）",
+    "immersiveengineering:banner_ornate": "工业旗帜（花饰）",
+    "immersiveengineering:banner_screwdriver": "工业旗帜（螺丝刀）",
+    "immersiveengineering:banner_treated_wood": "工业旗帜（防腐木）",
+    "immersiveengineering:banner_warning": "工业旗帜（警告）",
+    "immersiveengineering:banner_windmill": "工业旗帜（风车）",
+    "immersiveengineering:banner_wirecutter": "工业旗帜（钢丝钳）",
+    "immersiveengineering:banner_wolf": "工业旗帜（狼）",
+    "immersiveengineering:bannerpattern_bevels": "旗帜图案（斜纹）",
+    "immersiveengineering:bannerpattern_hammer": "旗帜图案（工程锤）",
+    "immersiveengineering:bannerpattern_ornate": "旗帜图案（花饰）",
+    "immersiveengineering:bannerpattern_screwdriver": "旗帜图案（螺丝刀）",
+    "immersiveengineering:bannerpattern_treated_wood": "旗帜图案（防腐木）",
+    "immersiveengineering:bannerpattern_warning": "旗帜图案（警告）",
+    "immersiveengineering:bannerpattern_windmill": "旗帜图案（风车）",
+    "immersiveengineering:bannerpattern_wirecutter": "旗帜图案（钢丝钳）",
+    "immersiveengineering:bannerpattern_wolf": "旗帜图案（狼）",
+    "immersiveengineering:basic_engineering": "基础工程块",
+    "immersiveengineering:biodiesel_bucket": "生物柴油桶",
+    "immersiveengineering:blast_furnace": "粗制高炉",
+    "immersiveengineering:blastbrick": "高炉砖",
+    "immersiveengineering:blastbrick_reinforced": "加固高炉砖",
+    "immersiveengineering:blastfurnace_preheater": "高炉预热器",
+    "immersiveengineering:blueprint": "工程蓝图（旧版）",
+    "immersiveengineering:blueprint_automatons": "工程蓝图·自动机械",
+    "immersiveengineering:blueprint_bannerpatterns": "工程蓝图·旗帜图案",
+    "immersiveengineering:blueprint_bullet": "工程蓝图·普通弹药",
+    "immersiveengineering:blueprint_components": "工程蓝图·零部件",
+    "immersiveengineering:blueprint_molds": "工程蓝图·冲压模具",
+    "immersiveengineering:blueprint_shelf": "蓝图架",
+    "immersiveengineering:blueprint_special_bullet": "工程蓝图·特种弹药",
+    "immersiveengineering:blueprint_warning_sign": "工程蓝图·警示牌",
+    "immersiveengineering:bottling_machine": "灌装机",
+    "immersiveengineering:breaker_switch": "闸刀开关",
+    "immersiveengineering:bucket_wheel": "斗轮",
+    "immersiveengineering:bullet_armor_piercing": "穿甲弹",
+    "immersiveengineering:bullet_buckshot": "鹿弹",
+    "immersiveengineering:bullet_casull": "卡苏尔弹",
+    "immersiveengineering:bullet_dragons_breath": "龙息弹",
+    "immersiveengineering:bullet_firework": "烟花弹",
+    "immersiveengineering:bullet_flare": "信号弹",
+    "immersiveengineering:bullet_he": "高爆弹",
+    "immersiveengineering:bullet_homing": "追踪弹",
+    "immersiveengineering:bullet_potion": "药水弹",
+    "immersiveengineering:bullet_silver": "银弹",
+    "immersiveengineering:bullet_wolfpack": "子母弹",
+    "immersiveengineering:bulwark_spawn_egg": "重甲兵刷怪蛋",
+    "immersiveengineering:buzzsaw": "手持圆锯",
+    "immersiveengineering:buzzsaw_grindingdisk": "手持圆锯",
+    "immersiveengineering:buzzsaw_rockcutter": "手持圆锯",
+    "immersiveengineering:cagelamp": "防护笼灯",
+    "immersiveengineering:capacitor_creative": "创造模式电容器",
+    "immersiveengineering:capacitor_hv": "高压电容器",
+    "immersiveengineering:capacitor_lv": "低压电容器",
+    "immersiveengineering:capacitor_mv": "中压电容器",
+    "immersiveengineering:charging_station": "充电站",
+    "immersiveengineering:chemthrower": "化学喷射器",
+    "immersiveengineering:chunk_loader": "区块加载器",
+    "immersiveengineering:chute_aluminum": "铝制溜槽",
+    "immersiveengineering:chute_colored_black": "黑色溜槽",
+    "immersiveengineering:chute_colored_blue": "蓝色溜槽",
+    "immersiveengineering:chute_colored_brown": "棕色溜槽",
+    "immersiveengineering:chute_colored_cyan": "青色溜槽",
+    "immersiveengineering:chute_colored_gray": "灰色溜槽",
+    "immersiveengineering:chute_colored_green": "绿色溜槽",
+    "immersiveengineering:chute_colored_light_blue": "淡蓝色溜槽",
+    "immersiveengineering:chute_colored_light_gray": "淡灰色溜槽",
+    "immersiveengineering:chute_colored_lime": "黄绿色溜槽",
+    "immersiveengineering:chute_colored_magenta": "品红色溜槽",
+    "immersiveengineering:chute_colored_orange": "橙色溜槽",
+    "immersiveengineering:chute_colored_pink": "粉红色溜槽",
+    "immersiveengineering:chute_colored_purple": "紫色溜槽",
+    "immersiveengineering:chute_colored_red": "红色溜槽",
+    "immersiveengineering:chute_colored_white": "白色溜槽",
+    "immersiveengineering:chute_colored_yellow": "黄色溜槽",
+    "immersiveengineering:chute_copper": "铜制溜槽",
+    "immersiveengineering:chute_iron": "铁制溜槽",
+    "immersiveengineering:chute_steel": "钢制溜槽",
+    "immersiveengineering:circuit_board": "电路板",
+    "immersiveengineering:circuit_table": "电路工作台",
+    "immersiveengineering:clinker_brick": "烧结砖",
+    "immersiveengineering:clinker_brick_quoin": "烧结砖墙角",
+    "immersiveengineering:clinker_brick_sill": "烧结砖窗台",
+    "immersiveengineering:cloche": "园艺玻璃罩",
+    "immersiveengineering:coal_coke": "焦煤",
+    "immersiveengineering:coil_hv": "高压线圈块",
+    "immersiveengineering:coil_lv": "低压线圈块",
+    "immersiveengineering:coil_mv": "中压线圈块",
+    "immersiveengineering:coke": "焦煤块",
+    "immersiveengineering:coke_oven": "焦炉",
+    "immersiveengineering:cokebrick": "焦炉砖",
+    "immersiveengineering:commando_spawn_egg": "突击队员刷怪蛋",
+    "immersiveengineering:component_electronic": "电子元件",
+    "immersiveengineering:component_electronic_adv": "高级电子元件",
+    "immersiveengineering:component_iron": "铁制机械零件",
+    "immersiveengineering:component_steel": "钢制机械零件",
+    "immersiveengineering:concrete": "工业混凝土",
+    "immersiveengineering:concrete_brick": "混凝土砖",
+    "immersiveengineering:concrete_brick_cracked": "裂纹混凝土砖",
+    "immersiveengineering:concrete_bucket": "混凝土浆桶",
+    "immersiveengineering:concrete_chiseled": "雕纹混凝土",
+    "immersiveengineering:concrete_leaded": "含铅混凝土",
+    "immersiveengineering:concrete_pillar": "混凝土柱",
+    "immersiveengineering:concrete_quarter": "四分之一混凝土板",
+    "immersiveengineering:concrete_reinforced": "钢筋混凝土",
+    "immersiveengineering:concrete_reinforced_tile": "钢筋混凝土瓷砖",
+    "immersiveengineering:concrete_sheet": "混凝土薄层",
+    "immersiveengineering:concrete_sprayed": "喷射混凝土",
+    "immersiveengineering:concrete_three_quarter": "四分之三混凝土板",
+    "immersiveengineering:concrete_tile": "混凝土瓷砖",
+    "immersiveengineering:connector_bundled": "集束红石接线器",
+    "immersiveengineering:connector_hv": "高压接线器",
+    "immersiveengineering:connector_hv_relay": "高压继电器",
+    "immersiveengineering:connector_lv": "低压接线器",
+    "immersiveengineering:connector_lv_relay": "低压继电器",
+    "immersiveengineering:connector_mv": "中压接线器",
+    "immersiveengineering:connector_mv_relay": "中压继电器",
+    "immersiveengineering:connector_probe": "红石探测接线器",
+    "immersiveengineering:connector_redstone": "红石接线器",
+    "immersiveengineering:connector_structural": "结构缆绳锚点",
+    "immersiveengineering:conveyor_basic": "传送带",
+    "immersiveengineering:conveyor_dropper": "下料传送带",
+    "immersiveengineering:conveyor_extract": "抽取传送带",
+    "immersiveengineering:conveyor_redstone": "红石控制传送带",
+    "immersiveengineering:conveyor_splitter": "分流传送带",
+    "immersiveengineering:conveyor_vertical": "垂直传送带",
+    "immersiveengineering:coresample": "岩芯样本",
+    "immersiveengineering:craftingtable": "工程师合成台",
+    "immersiveengineering:crate": "木箱",
+    "immersiveengineering:creosote_bucket": "杂酚油桶",
+    "immersiveengineering:crusher": "粉碎机",
+    "immersiveengineering:current_transformer": "电流互感器",
+    "immersiveengineering:current_transformer_cap": "电流互感器接线端",
+    "immersiveengineering:cushion": "缓冲垫",
+    "immersiveengineering:deepslate_ore_aluminum": "深层铝矿石",
+    "immersiveengineering:deepslate_ore_lead": "深层铅矿石",
+    "immersiveengineering:deepslate_ore_nickel": "深层镍矿石",
+    "immersiveengineering:deepslate_ore_silver": "深层银矿石",
+    "immersiveengineering:deepslate_ore_uranium": "深层铀矿石",
+    "immersiveengineering:diesel_generator": "柴油发电机",
+    "immersiveengineering:drill": "手持钻机",
+    "immersiveengineering:drill_iron_1": "手持钻机",
+    "immersiveengineering:drill_iron_2": "手持钻机",
+    "immersiveengineering:drill_iron_3": "手持钻机",
+    "immersiveengineering:drill_steel_0": "手持钻机",
+    "immersiveengineering:drill_steel_1": "手持钻机",
+    "immersiveengineering:drill_steel_2": "手持钻机",
+    "immersiveengineering:drill_steel_3": "手持钻机",
+    "immersiveengineering:drillhead_iron": "铁钻头",
+    "immersiveengineering:drillhead_steel": "钢钻头",
+    "immersiveengineering:duroplast": "热固性塑料块",
+    "immersiveengineering:dust_aluminum": "铝粉",
+    "immersiveengineering:dust_coke": "焦煤粉",
+    "immersiveengineering:dust_constantan": "康铜粉",
+    "immersiveengineering:dust_copper": "铜粉",
+    "immersiveengineering:dust_electrum": "琥珀金粉",
+    "immersiveengineering:dust_gold": "金粉",
+    "immersiveengineering:dust_hop_graphite": "高定向石墨粉",
+    "immersiveengineering:dust_iron": "铁粉",
+    "immersiveengineering:dust_lead": "铅粉",
+    "immersiveengineering:dust_nickel": "镍粉",
+    "immersiveengineering:dust_saltpeter": "硝石粉",
+    "immersiveengineering:dust_silver": "银粉",
+    "immersiveengineering:dust_steel": "钢粉",
+    "immersiveengineering:dust_sulfur": "硫粉",
+    "immersiveengineering:dust_uranium": "铀粉",
+    "immersiveengineering:dust_wood": "木屑",
+    "immersiveengineering:dynamo": "动能发电机",
+    "immersiveengineering:earmuffs": "隔音耳罩",
+    "immersiveengineering:electric_lantern": "电灯",
+    "immersiveengineering:electromagnet": "电磁铁",
+    "immersiveengineering:electron_tube": "电子管",
+    "immersiveengineering:empty_casing": "空弹壳",
+    "immersiveengineering:empty_shell": "空霰弹壳",
+    "immersiveengineering:ersatz_leather": "人造革",
+    "immersiveengineering:ethanol_bucket": "乙醇桶",
+    "immersiveengineering:excavator": "斗轮挖掘机",
+    "immersiveengineering:feedthrough": "穿墙套管",
+    "immersiveengineering:fermenter": "发酵罐",
+    "immersiveengineering:fertilizer": "肥料",
+    "immersiveengineering:fiberboard": "纤维板",
+    "immersiveengineering:floodlight": "探照灯",
+    "immersiveengineering:fluid_pipe": "流体管道",
+    "immersiveengineering:fluid_placer": "流体放置器",
+    "immersiveengineering:fluid_pump": "流体泵",
+    "immersiveengineering:fluid_sorter": "流体分选器",
+    "immersiveengineering:fluorescent_tube": "荧光灯管",
+    "immersiveengineering:furnace_heater": "熔炉加热器",
+    "immersiveengineering:fusilier_spawn_egg": "燧发枪手刷怪蛋",
+    "immersiveengineering:generator": "发电机组",
+    "immersiveengineering:glider": "滑翔翼",
+    "immersiveengineering:graphite_electrode": "石墨电极",
+    "immersiveengineering:grindingdisk": "砂轮片",
+    "immersiveengineering:grit_sand": "粗砂",
+    "immersiveengineering:gunpart_barrel": "枪管",
+    "immersiveengineering:gunpart_drum": "左轮弹巢",
+    "immersiveengineering:gunpart_hammer": "击锤",
+    "immersiveengineering:gunpowder_barrel": "火药桶",
+    "immersiveengineering:hammer": "工程师锤",
+    "immersiveengineering:hatch": "检修口",
+    "immersiveengineering:heavy_engineering": "重型工程块",
+    "immersiveengineering:hemp_fabric": "麻布",
+    "immersiveengineering:hemp_fiber": "麻纤维",
+    "immersiveengineering:hempcrete": "麻纤维混凝土",
+    "immersiveengineering:hempcrete_brick": "麻纤维混凝土砖",
+    "immersiveengineering:hempcrete_brick_cracked": "裂纹麻纤维混凝土砖",
+    "immersiveengineering:hempcrete_chiseled": "雕纹麻纤维混凝土",
+    "immersiveengineering:hempcrete_pillar": "麻纤维混凝土柱",
+    "immersiveengineering:herbicide_bucket": "除草剂桶",
+    "immersiveengineering:high_power_biodiesel_bucket": "高能生物柴油桶",
+    "immersiveengineering:hoe_steel": "钢锄",
+    "immersiveengineering:ingot_aluminum": "铝锭",
+    "immersiveengineering:ingot_constantan": "康铜锭",
+    "immersiveengineering:ingot_electrum": "琥珀金锭",
+    "immersiveengineering:ingot_hop_graphite": "高定向石墨锭",
+    "immersiveengineering:ingot_lead": "铅锭",
+    "immersiveengineering:ingot_nickel": "镍锭",
+    "immersiveengineering:ingot_silver": "银锭",
+    "immersiveengineering:ingot_steel": "钢锭",
+    "immersiveengineering:ingot_uranium": "铀锭",
+    "immersiveengineering:insulating_glass": "绝缘玻璃",
+    "immersiveengineering:item_batcher": "物品配批器",
+    "immersiveengineering:jerrycan": "便携油桶",
+    "immersiveengineering:lantern": "燃油灯",
+    "immersiveengineering:light_bulb": "灯泡",
+    "immersiveengineering:light_engineering": "轻型工程块",
+    "immersiveengineering:lightning_rod": "避雷装置",
+    "immersiveengineering:logic_circuit": "逻辑电路",
+    "immersiveengineering:logic_unit": "逻辑单元",
+    "immersiveengineering:machine_interface": "机器接口",
+    "immersiveengineering:maintenance_kit": "检修套件",
+    "immersiveengineering:maneuver_gear": "机动装置",
+    "immersiveengineering:manual": "工程师手册",
+    "immersiveengineering:metal_barrel": "金属储液桶",
+    "immersiveengineering:metal_ladder_alu": "铝护笼爬梯",
+    "immersiveengineering:metal_ladder_none": "金属爬梯",
+    "immersiveengineering:metal_ladder_steel": "钢护笼爬梯",
+    "immersiveengineering:metal_press": "金属冲压机",
+    "immersiveengineering:minecart_metalbarrel": "金属储液桶矿车",
+    "immersiveengineering:minecart_reinforcedcrate": "加固木箱矿车",
+    "immersiveengineering:minecart_woodenbarrel": "木制储液桶矿车",
+    "immersiveengineering:minecart_woodencrate": "木箱矿车",
+    "immersiveengineering:mixer": "搅拌机",
+    "immersiveengineering:mold_bullet_casing": "弹壳冲模",
+    "immersiveengineering:mold_gear": "齿轮冲模",
+    "immersiveengineering:mold_packing_4": "四格压缩模具",
+    "immersiveengineering:mold_packing_9": "九格压缩模具",
+    "immersiveengineering:mold_plate": "板材冲模",
+    "immersiveengineering:mold_rod": "棒材冲模",
+    "immersiveengineering:mold_unpacking": "拆分模具",
+    "immersiveengineering:mold_wire": "拉丝模具",
+    "immersiveengineering:nugget_aluminum": "铝粒",
+    "immersiveengineering:nugget_constantan": "康铜粒",
+    "immersiveengineering:nugget_copper": "铜粒",
+    "immersiveengineering:nugget_electrum": "琥珀金粒",
+    "immersiveengineering:nugget_lead": "铅粒",
+    "immersiveengineering:nugget_netherite": "下界合金粒",
+    "immersiveengineering:nugget_nickel": "镍粒",
+    "immersiveengineering:nugget_silver": "银粒",
+    "immersiveengineering:nugget_steel": "钢粒",
+    "immersiveengineering:nugget_uranium": "铀粒",
+    "immersiveengineering:ore_aluminum": "铝矿石",
+    "immersiveengineering:ore_lead": "铅矿石",
+    "immersiveengineering:ore_nickel": "镍矿石",
+    "immersiveengineering:ore_silver": "银矿石",
+    "immersiveengineering:ore_uranium": "铀矿石",
+    "immersiveengineering:phenolic_resin_bucket": "酚醛树脂桶",
+    "immersiveengineering:pickaxe_steel": "钢镐",
+    "immersiveengineering:pipe_valve": "管道阀门",
+    "immersiveengineering:plantoil_bucket": "植物油桶",
+    "immersiveengineering:plate_aluminum": "铝板",
+    "immersiveengineering:plate_constantan": "康铜板",
+    "immersiveengineering:plate_copper": "铜板",
+    "immersiveengineering:plate_duroplast": "热固性塑料板",
+    "immersiveengineering:plate_electrum": "琥珀金板",
+    "immersiveengineering:plate_gold": "金板",
+    "immersiveengineering:plate_hop_graphite": "高定向石墨板",
+    "immersiveengineering:plate_iron": "铁板",
+    "immersiveengineering:plate_lead": "铅板",
+    "immersiveengineering:plate_nickel": "镍板",
+    "immersiveengineering:plate_silver": "银板",
+    "immersiveengineering:plate_steel": "钢板",
+    "immersiveengineering:plate_uranium": "铀板",
+    "immersiveengineering:post_transformer": "杆上变压器",
+    "immersiveengineering:potion_bucket": "药水桶",
+    "immersiveengineering:powerpack": "背负式电源",
+    "immersiveengineering:radiator": "散热器",
+    "immersiveengineering:radio_tower": "无线电塔",
+    "immersiveengineering:railgun": "电磁轨道炮",
+    "immersiveengineering:raw_aluminum": "粗铝",
+    "immersiveengineering:raw_block_aluminum": "粗铝块",
+    "immersiveengineering:raw_block_lead": "粗铅块",
+    "immersiveengineering:raw_block_nickel": "粗镍块",
+    "immersiveengineering:raw_block_silver": "粗银块",
+    "immersiveengineering:raw_block_uranium": "粗铀块",
+    "immersiveengineering:raw_lead": "粗铅",
+    "immersiveengineering:raw_nickel": "粗镍",
+    "immersiveengineering:raw_silver": "粗银",
+    "immersiveengineering:raw_uranium": "粗铀",
+    "immersiveengineering:razor_wire": "刀片刺网",
+    "immersiveengineering:redstone_acid_bucket": "红石酸桶",
+    "immersiveengineering:redstone_breaker": "红石断路器",
+    "immersiveengineering:redstone_state_cell": "红石状态单元",
+    "immersiveengineering:redstone_switchboard": "红石配线板",
+    "immersiveengineering:redstone_timer": "红石定时器",
+    "immersiveengineering:refinery": "精炼厂",
+    "immersiveengineering:reinforced_crate": "加固木箱",
+    "immersiveengineering:reinforced_window": "加固窗",
+    "immersiveengineering:resonanz_engineering": "共振工程块",
+    "immersiveengineering:revolver": "左轮手枪",
+    "immersiveengineering:robot_wolf": "机械狼",
+    "immersiveengineering:rockcutter": "切石锯片",
+    "immersiveengineering:rs_engineering": "红石工程块",
+    "immersiveengineering:sample_drill": "岩芯取样钻",
+    "immersiveengineering:sawblade": "圆锯片",
+    "immersiveengineering:sawdust": "木屑块",
+    "immersiveengineering:sawmill": "锯木机",
+    "immersiveengineering:screwdriver": "螺丝刀",
+    "immersiveengineering:seed": "工业大麻种子",
+    "immersiveengineering:shader_acepride": "皮肤 · The Ace",
+    "immersiveengineering:shader_ancient": "皮肤 · Ancient",
+    "immersiveengineering:shader_angelsthesis": "皮肤 · Angel's Thesis",
+    "immersiveengineering:shader_argo": "皮肤 · Argo",
+    "immersiveengineering:shader_astartes": "皮肤 · Astartes",
+    "immersiveengineering:shader_bag_common": "常见皮肤奖励袋",
+    "immersiveengineering:shader_bag_epic": "史诗皮肤奖励袋",
+    "immersiveengineering:shader_bag_immersiveengineering_masterwork": "杰作皮肤奖励袋",
+    "immersiveengineering:shader_bag_rare": "稀有皮肤奖励袋",
+    "immersiveengineering:shader_bag_uncommon": "少见皮肤奖励袋",
+    "immersiveengineering:shader_banner": "皮肤旗帜",
+    "immersiveengineering:shader_banner_wall": "皮肤旗帜",
+    "immersiveengineering:shader_bipride": "皮肤 · Love them both",
+    "immersiveengineering:shader_chloris": "皮肤 · 克洛里斯",
+    "immersiveengineering:shader_crescentrose": "皮肤 · 新月玫瑰",
+    "immersiveengineering:shader_crimsonlotus": "皮肤 · Crimson Lotus",
+    "immersiveengineering:shader_darkfire": "皮肤 · Dark Fire",
+    "immersiveengineering:shader_dominator": "皮肤 · Dominator",
+    "immersiveengineering:shader_dragonsbreath": "皮肤 · Dragon's Breath",
+    "immersiveengineering:shader_enbypride": "皮肤 · NB",
+    "immersiveengineering:shader_erruption": "皮肤 · Erruption",
+    "immersiveengineering:shader_exia": "皮肤 · Exia",
+    "immersiveengineering:shader_eyas": "皮肤 · Eyas",
+    "immersiveengineering:shader_felix": "皮肤 · Felix",
+    "immersiveengineering:shader_fox": "皮肤 · Fox",
+    "immersiveengineering:shader_gaypride": "皮肤 · Boys love Boys",
+    "immersiveengineering:shader_glacis": "皮肤 · Glacis",
+    "immersiveengineering:shader_harrowed": "皮肤 · Harrowed",
+    "immersiveengineering:shader_hawk": "皮肤 · Hawk",
+    "immersiveengineering:shader_hollow": "皮肤 · Hollow",
+    "immersiveengineering:shader_ikelos": "皮肤 · IKELOS",
+    "immersiveengineering:shader_kindled": "皮肤 · The Kindled",
+    "immersiveengineering:shader_lesbianpride": "皮肤 · Girls love Girls",
+    "immersiveengineering:shader_locus": "皮肤 · Locus",
+    "immersiveengineering:shader_lususnaturae": "皮肤 · Lusus Naturae",
+    "immersiveengineering:shader_magnum": "皮肤 · Magnum",
+    "immersiveengineering:shader_massfusion": "皮肤 · Mass Fusion",
+    "immersiveengineering:shader_matrix": "皮肤 · Matrix",
+    "immersiveengineering:shader_microshark": "皮肤 · Microshark",
+    "immersiveengineering:shader_milo": "皮肤 · 倾诉",
+    "immersiveengineering:shader_n7": "皮肤 · N7",
+    "immersiveengineering:shader_netherforged": "皮肤 · Netherforged",
+    "immersiveengineering:shader_normandy": "皮肤 · Normandy",
+    "immersiveengineering:shader_omnitool": "皮肤 · OmniTool",
+    "immersiveengineering:shader_phoenix": "皮肤 · Phoenix",
+    "immersiveengineering:shader_qrow": "皮肤 · 克罗",
+    "immersiveengineering:shader_radiant": "皮肤 · Radiant",
+    "immersiveengineering:shader_regal": "皮肤 · Regal",
+    "immersiveengineering:shader_rosequartz": "皮肤 · Rosequartz",
+    "immersiveengineering:shader_sharkface": "皮肤 · Sharkface",
+    "immersiveengineering:shader_sponsor": "皮肤 · Sponsor",
+    "immersiveengineering:shader_stormflower": "皮肤 · 风暴之花",
+    "immersiveengineering:shader_sunstrike": "皮肤 · Sunstrike",
+    "immersiveengineering:shader_sutherland": "皮肤 · Sutherland",
+    "immersiveengineering:shader_taken": "皮肤 · Taken",
+    "immersiveengineering:shader_transpride": "皮肤 · Break the Cis-tem",
+    "immersiveengineering:shader_trident": "皮肤 · 三叉戟",
+    "immersiveengineering:shader_twili": "皮肤 · Twili",
+    "immersiveengineering:shader_usurper": "皮肤 · Usurper",
+    "immersiveengineering:shader_vanguard": "皮肤 · Vanguard",
+    "immersiveengineering:shader_vaulttec": "皮肤 · Vault-Tec",
+    "immersiveengineering:shader_waaagh": "皮肤 · WAAAGH!",
+    "immersiveengineering:shader_warbird": "皮肤 · Warbird",
+    "immersiveengineering:sheetmetal_aluminum": "铝板块",
+    "immersiveengineering:sheetmetal_colored_black": "黑色金属板块",
+    "immersiveengineering:sheetmetal_colored_blue": "蓝色金属板块",
+    "immersiveengineering:sheetmetal_colored_brown": "棕色金属板块",
+    "immersiveengineering:sheetmetal_colored_cyan": "青色金属板块",
+    "immersiveengineering:sheetmetal_colored_gray": "灰色金属板块",
+    "immersiveengineering:sheetmetal_colored_green": "绿色金属板块",
+    "immersiveengineering:sheetmetal_colored_light_blue": "淡蓝色金属板块",
+    "immersiveengineering:sheetmetal_colored_light_gray": "淡灰色金属板块",
+    "immersiveengineering:sheetmetal_colored_lime": "黄绿色金属板块",
+    "immersiveengineering:sheetmetal_colored_magenta": "品红色金属板块",
+    "immersiveengineering:sheetmetal_colored_orange": "橙色金属板块",
+    "immersiveengineering:sheetmetal_colored_pink": "粉红色金属板块",
+    "immersiveengineering:sheetmetal_colored_purple": "紫色金属板块",
+    "immersiveengineering:sheetmetal_colored_red": "红色金属板块",
+    "immersiveengineering:sheetmetal_colored_white": "白色金属板块",
+    "immersiveengineering:sheetmetal_colored_yellow": "黄色金属板块",
+    "immersiveengineering:sheetmetal_constantan": "康铜板块",
+    "immersiveengineering:sheetmetal_copper": "铜板块",
+    "immersiveengineering:sheetmetal_electrum": "琥珀金板块",
+    "immersiveengineering:sheetmetal_gold": "金板块",
+    "immersiveengineering:sheetmetal_iron": "铁板块",
+    "immersiveengineering:sheetmetal_lead": "铅板块",
+    "immersiveengineering:sheetmetal_nickel": "镍板块",
+    "immersiveengineering:sheetmetal_silver": "银板块",
+    "immersiveengineering:sheetmetal_steel": "钢板块",
+    "immersiveengineering:sheetmetal_uranium": "铀板块",
+    "immersiveengineering:shelf": "置物架",
+    "immersiveengineering:shield": "防暴盾",
+    "immersiveengineering:shovel_steel": "钢锹",
+    "immersiveengineering:silo": "筒仓",
+    "immersiveengineering:siren": "警报器",
+    "immersiveengineering:skyhook": "滑索钩",
+    "immersiveengineering:slab_alloybrick": "合金窑砖台阶",
+    "immersiveengineering:slab_alu_scaffolding_grate_top": "铝制格栅脚手架台阶",
+    "immersiveengineering:slab_alu_scaffolding_standard": "铝制标准脚手架台阶",
+    "immersiveengineering:slab_alu_scaffolding_wooden_top": "铝制木面脚手架台阶",
+    "immersiveengineering:slab_blastbrick": "高炉砖台阶",
+    "immersiveengineering:slab_blastbrick_reinforced": "加固高炉砖台阶",
+    "immersiveengineering:slab_clinker_brick": "烧结砖台阶",
+    "immersiveengineering:slab_coke": "焦煤块台阶",
+    "immersiveengineering:slab_cokebrick": "焦炉砖台阶",
+    "immersiveengineering:slab_concrete": "工业混凝土台阶",
+    "immersiveengineering:slab_concrete_brick": "混凝土砖台阶",
+    "immersiveengineering:slab_concrete_leaded": "含铅混凝土台阶",
+    "immersiveengineering:slab_concrete_reinforced": "钢筋混凝土台阶",
+    "immersiveengineering:slab_concrete_reinforced_tile": "钢筋混凝土瓷砖台阶",
+    "immersiveengineering:slab_concrete_tile": "混凝土瓷砖台阶",
+    "immersiveengineering:slab_hempcrete": "麻纤维混凝土台阶",
+    "immersiveengineering:slab_hempcrete_brick": "麻纤维混凝土砖台阶",
+    "immersiveengineering:slab_insulating_glass": "绝缘玻璃台阶",
+    "immersiveengineering:slab_sheetmetal_aluminum": "铝板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_black": "黑色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_blue": "蓝色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_brown": "棕色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_cyan": "青色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_gray": "灰色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_green": "绿色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_light_blue": "淡蓝色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_light_gray": "淡灰色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_lime": "黄绿色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_magenta": "品红色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_orange": "橙色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_pink": "粉红色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_purple": "紫色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_red": "红色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_white": "白色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_colored_yellow": "黄色金属板块台阶",
+    "immersiveengineering:slab_sheetmetal_constantan": "康铜板块台阶",
+    "immersiveengineering:slab_sheetmetal_copper": "铜板块台阶",
+    "immersiveengineering:slab_sheetmetal_electrum": "琥珀金板块台阶",
+    "immersiveengineering:slab_sheetmetal_gold": "金板块台阶",
+    "immersiveengineering:slab_sheetmetal_iron": "铁板块台阶",
+    "immersiveengineering:slab_sheetmetal_lead": "铅板块台阶",
+    "immersiveengineering:slab_sheetmetal_nickel": "镍板块台阶",
+    "immersiveengineering:slab_sheetmetal_silver": "银板块台阶",
+    "immersiveengineering:slab_sheetmetal_steel": "钢板块台阶",
+    "immersiveengineering:slab_sheetmetal_uranium": "铀板块台阶",
+    "immersiveengineering:slab_slag_brick": "矿渣砖台阶",
+    "immersiveengineering:slab_steel_scaffolding_grate_top": "钢制格栅脚手架台阶",
+    "immersiveengineering:slab_steel_scaffolding_standard": "钢制标准脚手架台阶",
+    "immersiveengineering:slab_steel_scaffolding_wooden_top": "钢制木面脚手架台阶",
+    "immersiveengineering:slab_storage_aluminum": "铝块台阶",
+    "immersiveengineering:slab_storage_constantan": "康铜块台阶",
+    "immersiveengineering:slab_storage_electrum": "琥珀金块台阶",
+    "immersiveengineering:slab_storage_lead": "铅块台阶",
+    "immersiveengineering:slab_storage_nickel": "镍块台阶",
+    "immersiveengineering:slab_storage_silver": "银块台阶",
+    "immersiveengineering:slab_storage_steel": "钢块台阶",
+    "immersiveengineering:slab_storage_uranium": "铀块台阶",
+    "immersiveengineering:slab_treated_wood_horizontal": "横纹防腐木板台阶",
+    "immersiveengineering:slab_treated_wood_packaged": "捆扎防腐木板台阶",
+    "immersiveengineering:slab_treated_wood_vertical": "竖纹防腐木板台阶",
+    "immersiveengineering:slag": "矿渣",
+    "immersiveengineering:slag_brick": "矿渣砖",
+    "immersiveengineering:slag_glass": "矿渣玻璃",
+    "immersiveengineering:slag_gravel": "矿渣碎石",
+    "immersiveengineering:sorter": "物品分选器",
+    "immersiveengineering:speedloader": "快速装弹器",
+    "immersiveengineering:squeezer": "榨油机",
+    "immersiveengineering:stairs_alu_scaffolding_grate_top": "铝制格栅脚手架楼梯",
+    "immersiveengineering:stairs_alu_scaffolding_standard": "铝制标准脚手架楼梯",
+    "immersiveengineering:stairs_alu_scaffolding_wooden_top": "铝制木面脚手架楼梯",
+    "immersiveengineering:stairs_clinker_brick": "烧结砖楼梯",
+    "immersiveengineering:stairs_concrete": "工业混凝土楼梯",
+    "immersiveengineering:stairs_concrete_brick": "混凝土砖楼梯",
+    "immersiveengineering:stairs_concrete_leaded": "含铅混凝土楼梯",
+    "immersiveengineering:stairs_concrete_tile": "混凝土瓷砖楼梯",
+    "immersiveengineering:stairs_hempcrete": "麻纤维混凝土楼梯",
+    "immersiveengineering:stairs_hempcrete_brick": "麻纤维混凝土砖楼梯",
+    "immersiveengineering:stairs_slag_brick": "矿渣砖楼梯",
+    "immersiveengineering:stairs_steel_scaffolding_grate_top": "钢制格栅脚手架楼梯",
+    "immersiveengineering:stairs_steel_scaffolding_standard": "钢制标准脚手架楼梯",
+    "immersiveengineering:stairs_steel_scaffolding_wooden_top": "钢制木面脚手架楼梯",
+    "immersiveengineering:stairs_treated_wood_horizontal": "横纹防腐木板楼梯",
+    "immersiveengineering:stairs_treated_wood_packaged": "捆扎防腐木板楼梯",
+    "immersiveengineering:stairs_treated_wood_vertical": "竖纹防腐木板楼梯",
+    "immersiveengineering:steel_catwalk": "钢制检修走道",
+    "immersiveengineering:steel_catwalk_stairs": "钢制检修阶梯",
+    "immersiveengineering:steel_door": "钢制门",
+    "immersiveengineering:steel_fence": "钢制栅栏",
+    "immersiveengineering:steel_fence_gate": "钢制栅栏门",
+    "immersiveengineering:steel_hanging_sign": "钢制悬挂式告示牌",
+    "immersiveengineering:steel_post": "钢制电线杆",
+    "immersiveengineering:steel_scaffolding_grate_top": "钢制格栅脚手架",
+    "immersiveengineering:steel_scaffolding_standard": "钢制标准脚手架",
+    "immersiveengineering:steel_scaffolding_wooden_top": "钢制木面脚手架",
+    "immersiveengineering:steel_sign": "钢制告示牌",
+    "immersiveengineering:steel_slope": "钢制斜坡",
+    "immersiveengineering:steel_trapdoor": "钢制活板门",
+    "immersiveengineering:steel_wallmount": "钢制壁挂支架",
+    "immersiveengineering:steel_window": "钢制窗",
+    "immersiveengineering:stick_aluminum": "铝杆",
+    "immersiveengineering:stick_iron": "铁杆",
+    "immersiveengineering:stick_netherite": "下界合金杆",
+    "immersiveengineering:stick_steel": "钢杆",
+    "immersiveengineering:stick_treated": "防腐木棍",
+    "immersiveengineering:storage_aluminum": "铝块",
+    "immersiveengineering:storage_constantan": "康铜块",
+    "immersiveengineering:storage_electrum": "琥珀金块",
+    "immersiveengineering:storage_lead": "铅块",
+    "immersiveengineering:storage_nickel": "镍块",
+    "immersiveengineering:storage_silver": "银块",
+    "immersiveengineering:storage_steel": "钢块",
+    "immersiveengineering:storage_uranium": "铀块",
+    "immersiveengineering:strip_curtain": "条形门帘",
+    "immersiveengineering:survey_tools": "地质勘探工具",
+    "immersiveengineering:sword_steel": "钢剑",
+    "immersiveengineering:tank": "储液罐",
+    "immersiveengineering:tesla_coil": "特斯拉线圈",
+    "immersiveengineering:thermoelectric_generator": "温差发电机",
+    "immersiveengineering:toolbox": "工具箱",
+    "immersiveengineering:toolbox_block": "工程师工具箱",
+    "immersiveengineering:toolupgrade_buzzsaw_spareblades": "圆锯备用锯片架",
+    "immersiveengineering:toolupgrade_chemthrower_focus": "喷射器聚焦喷嘴",
+    "immersiveengineering:toolupgrade_chemthrower_multitank": "喷射器多联储罐",
+    "immersiveengineering:toolupgrade_drill_capacity": "钻机扩容油箱",
+    "immersiveengineering:toolupgrade_drill_damage": "钻机强化组件",
+    "immersiveengineering:toolupgrade_drill_fortune": "钻机时运组件",
+    "immersiveengineering:toolupgrade_drill_lube": "钻机润滑装置",
+    "immersiveengineering:toolupgrade_drill_waterproof": "钻机防水组件",
+    "immersiveengineering:toolupgrade_powerpack_antenna": "背负式电源天线",
+    "immersiveengineering:toolupgrade_powerpack_induction": "背负式电源感应线圈",
+    "immersiveengineering:toolupgrade_powerpack_magnet": "背负式电源磁吸组件",
+    "immersiveengineering:toolupgrade_powerpack_tesla": "背负式电源特斯拉组件",
+    "immersiveengineering:toolupgrade_railgun_capacitors": "轨道炮电容组",
+    "immersiveengineering:toolupgrade_railgun_scope": "轨道炮瞄准镜",
+    "immersiveengineering:toolupgrade_revolver_bayonet": "左轮手枪刺刀",
+    "immersiveengineering:toolupgrade_revolver_electro": "左轮手枪电击组件",
+    "immersiveengineering:toolupgrade_revolver_magazine": "左轮手枪扩容弹巢",
+    "immersiveengineering:toolupgrade_shield_flash": "防暴盾闪光组件",
+    "immersiveengineering:toolupgrade_shield_magnet": "防暴盾磁吸组件",
+    "immersiveengineering:toolupgrade_shield_shock": "防暴盾电击组件",
+    "immersiveengineering:toolupgrade_skyhook_insulation": "滑索钩绝缘套",
+    "immersiveengineering:toolupgrade_skyhook_mace": "滑索钩重锤",
+    "immersiveengineering:toolupgrade_skyhook_slope": "滑索钩爬坡组件",
+    "immersiveengineering:transformer": "变压器",
+    "immersiveengineering:transformer_cap": "变压器接线端",
+    "immersiveengineering:transformer_coil": "变压器绕组",
+    "immersiveengineering:transformer_hv": "高压变压器",
+    "immersiveengineering:transformer_hv_cap": "高压变压器接线端",
+    "immersiveengineering:transformer_hv_coil": "高压变压器绕组",
+    "immersiveengineering:treated_catwalk": "防腐木检修走道",
+    "immersiveengineering:treated_catwalk_stairs": "防腐木检修阶梯",
+    "immersiveengineering:treated_door": "防腐木门",
+    "immersiveengineering:treated_door_framed": "镶框防腐木门",
+    "immersiveengineering:treated_fence": "防腐木栅栏",
+    "immersiveengineering:treated_fence_gate": "防腐木栅栏门",
+    "immersiveengineering:treated_post": "防腐木电线杆",
+    "immersiveengineering:treated_scaffold": "防腐木脚手架",
+    "immersiveengineering:treated_trapdoor": "防腐木活板门",
+    "immersiveengineering:treated_trapdoor_framed": "镶框防腐木活板门",
+    "immersiveengineering:treated_wallmount": "防腐木壁挂支架",
+    "immersiveengineering:treated_window": "防腐木窗",
+    "immersiveengineering:treated_wood_hanging_sign": "防腐木悬挂式告示牌",
+    "immersiveengineering:treated_wood_horizontal": "横纹防腐木板",
+    "immersiveengineering:treated_wood_packaged": "捆扎防腐木板",
+    "immersiveengineering:treated_wood_sign": "防腐木告示牌",
+    "immersiveengineering:treated_wood_vertical": "竖纹防腐木板",
+    "immersiveengineering:turntable": "转台",
+    "immersiveengineering:turret_chem": "化学喷射炮塔",
+    "immersiveengineering:turret_gun": "机枪炮塔",
+    "immersiveengineering:voltmeter": "电压表",
+    "immersiveengineering:wall_clinker_brick": "烧结砖墙",
+    "immersiveengineering:wall_concrete": "工业混凝土墙",
+    "immersiveengineering:wall_concrete_brick": "混凝土砖墙",
+    "immersiveengineering:wall_concrete_leaded": "含铅混凝土墙",
+    "immersiveengineering:wall_concrete_tile": "混凝土瓷砖墙",
+    "immersiveengineering:wall_hempcrete": "麻纤维混凝土墙",
+    "immersiveengineering:wall_hempcrete_brick": "麻纤维混凝土砖墙",
+    "immersiveengineering:wall_slag_brick": "矿渣砖墙",
+    "immersiveengineering:warning_sign_arrow_double_down": "警示牌（双箭头向下）",
+    "immersiveengineering:warning_sign_arrow_double_left": "警示牌（双箭头向左）",
+    "immersiveengineering:warning_sign_arrow_double_right": "警示牌（双箭头向右）",
+    "immersiveengineering:warning_sign_arrow_double_up": "警示牌（双箭头向上）",
+    "immersiveengineering:warning_sign_arrow_down": "警示牌（向下）",
+    "immersiveengineering:warning_sign_arrow_left": "警示牌（向左）",
+    "immersiveengineering:warning_sign_arrow_right": "警示牌（向右）",
+    "immersiveengineering:warning_sign_arrow_up": "警示牌（向上）",
+    "immersiveengineering:warning_sign_attention": "警示牌（注意危险）",
+    "immersiveengineering:warning_sign_cat": "警示牌（当心猫）",
+    "immersiveengineering:warning_sign_cold": "警示牌（当心低温）",
+    "immersiveengineering:warning_sign_creeper": "警示牌（当心苦力怕）",
+    "immersiveengineering:warning_sign_ear_defenders": "警示牌（佩戴护耳器）",
+    "immersiveengineering:warning_sign_electric": "警示牌（当心触电）",
+    "immersiveengineering:warning_sign_falling": "警示牌（当心坠落）",
+    "immersiveengineering:warning_sign_fire": "警示牌（当心火灾）",
+    "immersiveengineering:warning_sign_hot": "警示牌（当心高温）",
+    "immersiveengineering:warning_sign_magnet": "警示牌（当心强磁场）",
+    "immersiveengineering:warning_sign_shrieker": "警示牌（当心尖啸体）",
+    "immersiveengineering:warning_sign_sound": "警示牌（当心噪声）",
+    "immersiveengineering:warning_sign_turret": "警示牌（当心炮塔）",
+    "immersiveengineering:warning_sign_villager": "警示牌（当心村民）",
+    "immersiveengineering:warning_sign_warden": "警示牌（当心监守者）",
+    "immersiveengineering:watermill": "水轮",
+    "immersiveengineering:waterwheel_segment": "水轮扇段",
+    "immersiveengineering:windmill": "风车",
+    "immersiveengineering:windmill_blade": "风车叶片",
+    "immersiveengineering:windmill_sail": "风车帆布",
+    "immersiveengineering:wire_aluminum": "铝丝",
+    "immersiveengineering:wire_copper": "铜丝",
+    "immersiveengineering:wire_electrum": "琥珀金丝",
+    "immersiveengineering:wire_lead": "铅丝",
+    "immersiveengineering:wire_steel": "钢丝",
+    "immersiveengineering:wirecoil_copper": "低压铜线卷",
+    "immersiveengineering:wirecoil_copper_ins": "低压绝缘铜线卷",
+    "immersiveengineering:wirecoil_electrum": "中压琥珀金线卷",
+    "immersiveengineering:wirecoil_electrum_ins": "中压绝缘琥珀金线卷",
+    "immersiveengineering:wirecoil_redstone": "红石线卷",
+    "immersiveengineering:wirecoil_steel": "高压钢缆卷",
+    "immersiveengineering:wirecoil_structure_rope": "麻绳卷",
+    "immersiveengineering:wirecoil_structure_steel": "结构钢索卷",
+    "immersiveengineering:wirecutter": "钢丝钳",
+    "immersiveengineering:wooden_barrel": "木制储液桶",
+    "immersiveengineering:wooden_grip": "木制握把",
+    "immersiveengineering:workbench": "工程师工作台",
+    "immersiveengineering:worn_crate": "木箱",
+    "immersiveengineering:worn_reinforced_crate": "加固木箱",
     "kaleidoscope_cookery:cooked_cow_offal": "熟牛杂",
     "kaleidoscope_cookery:cooked_lamb_chops": "熟羊排",
     "kaleidoscope_cookery:cooked_meatball": "熟肉丸",

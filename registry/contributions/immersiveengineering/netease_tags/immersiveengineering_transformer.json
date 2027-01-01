@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:transformer",
+  "items": [
+    "immersiveengineering:post_transformer",
+    "immersiveengineering:transformer",
+    "immersiveengineering:transformer_hv"
+  ]
+}

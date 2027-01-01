@@ -1,0 +1,14 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:press_mold",
+  "items": [
+    "immersiveengineering:mold_bullet_casing",
+    "immersiveengineering:mold_gear",
+    "immersiveengineering:mold_packing_4",
+    "immersiveengineering:mold_packing_9",
+    "immersiveengineering:mold_plate",
+    "immersiveengineering:mold_rod",
+    "immersiveengineering:mold_unpacking",
+    "immersiveengineering:mold_wire"
+  ]
+}

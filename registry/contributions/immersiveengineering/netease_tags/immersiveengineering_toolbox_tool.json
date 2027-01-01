@@ -1,0 +1,26 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:toolbox_tool",
+  "items": [
+    "immersiveengineering:axe_steel",
+    "immersiveengineering:buzzsaw",
+    "immersiveengineering:chemthrower",
+    "immersiveengineering:drill",
+    "immersiveengineering:earmuffs",
+    "immersiveengineering:hammer",
+    "immersiveengineering:hoe_steel",
+    "immersiveengineering:manual",
+    "immersiveengineering:pickaxe_steel",
+    "immersiveengineering:railgun",
+    "immersiveengineering:revolver",
+    "immersiveengineering:screwdriver",
+    "immersiveengineering:shield",
+    "immersiveengineering:shovel_steel",
+    "immersiveengineering:skyhook",
+    "immersiveengineering:speedloader",
+    "immersiveengineering:survey_tools",
+    "immersiveengineering:sword_steel",
+    "immersiveengineering:voltmeter",
+    "immersiveengineering:wirecutter"
+  ]
+}

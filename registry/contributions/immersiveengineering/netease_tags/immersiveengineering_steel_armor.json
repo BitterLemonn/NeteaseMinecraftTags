@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:steel_armor",
+  "items": [
+    "immersiveengineering:armor_steel_boots",
+    "immersiveengineering:armor_steel_chestplate",
+    "immersiveengineering:armor_steel_helmet",
+    "immersiveengineering:armor_steel_leggings"
+  ]
+}

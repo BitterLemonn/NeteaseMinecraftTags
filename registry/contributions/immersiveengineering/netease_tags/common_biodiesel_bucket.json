@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:biodiesel_bucket",
+  "items": [
+    "immersiveengineering:biodiesel_bucket"
+  ]
+}

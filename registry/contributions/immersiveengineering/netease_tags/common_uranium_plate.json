@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_plate",
+  "items": [
+    "immersiveengineering:plate_uranium"
+  ]
+}

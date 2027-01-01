@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iron_plate",
+  "items": [
+    "immersiveengineering:plate_iron"
+  ]
+}

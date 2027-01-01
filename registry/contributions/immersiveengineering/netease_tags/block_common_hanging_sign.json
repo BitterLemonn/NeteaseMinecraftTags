@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "common:hanging_sign",
+  "items": [
+    "immersiveengineering:aluminum_hanging_sign",
+    "immersiveengineering:steel_hanging_sign",
+    "immersiveengineering:treated_wood_hanging_sign"
+  ]
+}

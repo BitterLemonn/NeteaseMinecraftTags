@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "common:sign",
+  "items": [
+    "immersiveengineering:aluminum_sign",
+    "immersiveengineering:steel_sign",
+    "immersiveengineering:treated_wood_sign"
+  ]
+}

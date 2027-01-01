@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:raw_uranium_block",
+  "items": [
+    "immersiveengineering:raw_block_uranium"
+  ]
+}

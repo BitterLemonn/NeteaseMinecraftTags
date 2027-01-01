@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:catwalk_stair",
+  "items": [
+    "immersiveengineering:alu_catwalk_stairs",
+    "immersiveengineering:steel_catwalk_stairs",
+    "immersiveengineering:treated_catwalk_stairs"
+  ]
+}

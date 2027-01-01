@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:mineable_wirecutter",
+  "items": [
+    "immersiveengineering:razor_wire"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:electrum_block",
+  "items": [
+    "immersiveengineering:storage_electrum"
+  ]
+}

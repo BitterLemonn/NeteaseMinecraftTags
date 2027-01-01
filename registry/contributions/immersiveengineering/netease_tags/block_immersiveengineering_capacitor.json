@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:capacitor",
+  "items": [
+    "immersiveengineering:capacitor_creative",
+    "immersiveengineering:capacitor_hv",
+    "immersiveengineering:capacitor_lv",
+    "immersiveengineering:capacitor_mv"
+  ]
+}

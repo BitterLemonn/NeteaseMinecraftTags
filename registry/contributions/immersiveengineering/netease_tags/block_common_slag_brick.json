@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:slag_brick",
+  "items": [
+    "immersiveengineering:slag_brick"
+  ]
+}

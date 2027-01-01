@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:wooden_door",
+  "items": [
+    "immersiveengineering:treated_door",
+    "immersiveengineering:treated_door_framed"
+  ]
+}

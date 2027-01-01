@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:connector_insulator",
+  "items": [
+    "immersiveengineering:duroplast"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_nugget",
+  "items": [
+    "immersiveengineering:nugget_lead"
+  ]
+}

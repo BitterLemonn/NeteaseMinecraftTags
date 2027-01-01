@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:coil_block",
+  "items": [
+    "immersiveengineering:coil_hv",
+    "immersiveengineering:coil_lv",
+    "immersiveengineering:coil_mv"
+  ]
+}

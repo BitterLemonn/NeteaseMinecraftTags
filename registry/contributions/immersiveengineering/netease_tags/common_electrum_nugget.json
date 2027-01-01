@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:electrum_nugget",
+  "items": [
+    "immersiveengineering:nugget_electrum"
+  ]
+}

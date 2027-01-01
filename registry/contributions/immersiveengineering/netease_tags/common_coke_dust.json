@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:coke_dust",
+  "items": [
+    "immersiveengineering:dust_coke"
+  ]
+}

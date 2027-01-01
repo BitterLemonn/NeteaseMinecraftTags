@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:generator_part",
+  "items": [
+    "immersiveengineering:generator",
+    "immersiveengineering:radiator"
+  ]
+}

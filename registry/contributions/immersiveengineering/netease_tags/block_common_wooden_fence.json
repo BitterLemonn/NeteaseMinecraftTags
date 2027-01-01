@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:wooden_fence",
+  "items": [
+    "immersiveengineering:treated_fence"
+  ]
+}
