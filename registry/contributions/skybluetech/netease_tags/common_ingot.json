@@ -1,0 +1,25 @@
+{
+  "type": "item",
+  "identifier": "common:ingot",
+  "items": [
+    "skybluetech:aluminum_ingot",
+    "skybluetech:alumite_ingot",
+    "skybluetech:bronze_ingot",
+    "skybluetech:cupronickel_ingot",
+    "skybluetech:enhanced_alloy_ingot",
+    "skybluetech:invar_ingot",
+    "skybluetech:lead_ingot",
+    "skybluetech:light_skyblue_ingot",
+    "skybluetech:nickel_ingot",
+    "skybluetech:palladium_ingot",
+    "skybluetech:platinum_ingot",
+    "skybluetech:refined_iron_ingot",
+    "skybluetech:silver_ingot",
+    "skybluetech:soldering_ingot",
+    "skybluetech:steel_ingot",
+    "skybluetech:superconduct_ingot",
+    "skybluetech:tin_ingot",
+    "skybluetech:titanium_ingot",
+    "skybluetech:ultraheatinum_ingot"
+  ]
+}

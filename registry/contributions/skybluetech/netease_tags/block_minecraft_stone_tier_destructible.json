@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "minecraft:stone_tier_destructible",
+  "items": [
+    "skybluetech:lead_block",
+    "skybluetech:nickel_block",
+    "skybluetech:tin_block"
+  ]
+}

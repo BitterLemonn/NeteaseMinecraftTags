@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:lead_ore",
+  "items": [
+    "skybluetech:deepslate_lead_ore",
+    "skybluetech:lead_ore"
+  ]
+}

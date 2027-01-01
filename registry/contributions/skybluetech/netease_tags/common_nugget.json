@@ -1,0 +1,25 @@
+{
+  "type": "item",
+  "identifier": "common:nugget",
+  "items": [
+    "skybluetech:aluminum_nugget",
+    "skybluetech:alumite_nugget",
+    "skybluetech:bronze_nugget",
+    "skybluetech:cupronickel_nugget",
+    "skybluetech:enhanced_alloy_nugget",
+    "skybluetech:invar_nugget",
+    "skybluetech:lead_nugget",
+    "skybluetech:light_skyblue_nugget",
+    "skybluetech:nickel_nugget",
+    "skybluetech:palladium_nugget",
+    "skybluetech:platinum_nugget",
+    "skybluetech:refined_iron_nugget",
+    "skybluetech:silver_nugget",
+    "skybluetech:soldering_nugget",
+    "skybluetech:steel_nugget",
+    "skybluetech:superconduct_nugget",
+    "skybluetech:tin_nugget",
+    "skybluetech:titanium_nugget",
+    "skybluetech:ultraheatinum_nugget"
+  ]
+}

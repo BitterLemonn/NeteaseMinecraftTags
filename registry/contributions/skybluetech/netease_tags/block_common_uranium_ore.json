@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:uranium_ore",
+  "items": [
+    "skybluetech:deepslate_uranium_ore",
+    "skybluetech:uranium_ore"
+  ]
+}

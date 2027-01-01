@@ -1,0 +1,14 @@
+{
+  "type": "item",
+  "identifier": "common:raw_material",
+  "items": [
+    "skybluetech:raw_aluminum",
+    "skybluetech:raw_lead",
+    "skybluetech:raw_nickel",
+    "skybluetech:raw_platinum",
+    "skybluetech:raw_silver",
+    "skybluetech:raw_tin",
+    "skybluetech:raw_titanium",
+    "skybluetech:raw_uranium"
+  ]
+}

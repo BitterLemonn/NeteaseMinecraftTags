@@ -1,0 +1,29 @@
+{
+  "type": "block",
+  "identifier": "common:storage_block",
+  "items": [
+    "skybluetech:aluminum_block",
+    "skybluetech:alumite_block",
+    "skybluetech:bronze_block",
+    "skybluetech:cupronickel_block",
+    "skybluetech:enhanced_alloy_block",
+    "skybluetech:invar_block",
+    "skybluetech:lead_block",
+    "skybluetech:light_skyblue_block",
+    "skybluetech:nickel_block",
+    "skybluetech:platinum_block",
+    "skybluetech:raw_lead_block",
+    "skybluetech:raw_nickel_block",
+    "skybluetech:raw_platinum_block",
+    "skybluetech:raw_silver_block",
+    "skybluetech:raw_tin_block",
+    "skybluetech:refined_iron_block",
+    "skybluetech:silver_block",
+    "skybluetech:soldering_block",
+    "skybluetech:steel_block",
+    "skybluetech:superconduct_block",
+    "skybluetech:tin_block",
+    "skybluetech:titanium_block",
+    "skybluetech:ultraheatinum_block"
+  ]
+}

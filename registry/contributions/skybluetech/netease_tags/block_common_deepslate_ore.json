@@ -1,0 +1,12 @@
+{
+  "type": "block",
+  "identifier": "common:deepslate_ore",
+  "items": [
+    "skybluetech:deepslate_lead_ore",
+    "skybluetech:deepslate_nickel_ore",
+    "skybluetech:deepslate_platinum_ore",
+    "skybluetech:deepslate_silver_ore",
+    "skybluetech:deepslate_tin_ore",
+    "skybluetech:deepslate_uranium_ore"
+  ]
+}

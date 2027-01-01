@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tin_rod",
+  "items": [
+    "skybluetech:tin_stick"
+  ]
+}
