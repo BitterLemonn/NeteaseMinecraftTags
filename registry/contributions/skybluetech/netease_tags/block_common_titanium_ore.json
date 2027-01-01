@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:titanium_ore",
+  "items": [
+    "skybluetech:titanium_ore"
+  ]
+}

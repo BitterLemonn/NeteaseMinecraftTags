@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:silver_rod",
+  "items": [
+    "skybluetech:silver_stick"
+  ]
+}

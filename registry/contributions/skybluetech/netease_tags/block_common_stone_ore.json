@@ -1,0 +1,14 @@
+{
+  "type": "block",
+  "identifier": "common:stone_ore",
+  "items": [
+    "skybluetech:aluminum_ore",
+    "skybluetech:lead_ore",
+    "skybluetech:nickel_ore",
+    "skybluetech:platinum_ore",
+    "skybluetech:silver_ore",
+    "skybluetech:tin_ore",
+    "skybluetech:titanium_ore",
+    "skybluetech:uranium_ore"
+  ]
+}

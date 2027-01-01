@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:ultraheatinum_block",
+  "items": [
+    "skybluetech:ultraheatinum_block"
+  ]
+}

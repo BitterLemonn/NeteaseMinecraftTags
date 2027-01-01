@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "minecraft:diamond_tier_destructible",
+  "items": [
+    "skybluetech:platinum_block"
+  ]
+}

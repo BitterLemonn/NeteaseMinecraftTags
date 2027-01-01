@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:light_skyblue_block",
+  "items": [
+    "skybluetech:light_skyblue_block"
+  ]
+}

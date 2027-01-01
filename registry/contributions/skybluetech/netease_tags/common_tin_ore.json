@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:tin_ore",
+  "items": [
+    "skybluetech:deepslate_tin_ore",
+    "skybluetech:tin_ore"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:soldering_block",
+  "items": [
+    "skybluetech:soldering_block"
+  ]
+}

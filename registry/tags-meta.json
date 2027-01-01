@@ -27,6 +27,24 @@
       "status": "verified"
     },
     {
+      "type": "block",
+      "identifier": "common:aluminum_block",
+      "displayName": "铝块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_block",
+      "displayName": "铝块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:aluminum_dust",
       "displayName": "铝粉",
@@ -39,6 +57,33 @@
       "type": "item",
       "identifier": "common:aluminum_ingot",
       "displayName": "铝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_nugget",
+      "displayName": "铝粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:aluminum_ore",
+      "displayName": "铝矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:aluminum_ore",
+      "displayName": "铝矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -64,8 +109,26 @@
     },
     {
       "type": "item",
-      "identifier": "common:aluminum_stick",
-      "displayName": "铝棒",
+      "identifier": "common:aluminum_rod",
+      "displayName": "铝杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:alumite_block",
+      "displayName": "耐酸铝块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:alumite_block",
+      "displayName": "耐酸铝块",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -84,6 +147,15 @@
       "type": "item",
       "identifier": "common:alumite_ingot",
       "displayName": "耐酸铝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:alumite_nugget",
+      "displayName": "耐酸铝粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -269,6 +341,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:bronze_block",
+      "displayName": "青铜块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_block",
+      "displayName": "青铜块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:bronze_dust",
       "displayName": "青铜粉",
@@ -288,6 +378,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:bronze_nugget",
+      "displayName": "青铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bronze_plate",
       "displayName": "青铜板",
       "aliases": [],
@@ -297,8 +396,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:bronze_stick",
-      "displayName": "青铜棒",
+      "identifier": "common:bronze_rod",
+      "displayName": "青铜杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -470,8 +569,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:copper_stick",
-      "displayName": "铜棒",
+      "identifier": "common:copper_rod",
+      "displayName": "铜杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -513,6 +612,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:cupronickel_block",
+      "displayName": "白铜块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cupronickel_block",
+      "displayName": "白铜块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:cupronickel_dust",
       "displayName": "白铜粉",
@@ -532,6 +649,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:cupronickel_nugget",
+      "displayName": "白铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:cupronickel_plate",
       "displayName": "白铜板",
       "aliases": [],
@@ -541,8 +667,26 @@
     },
     {
       "type": "item",
-      "identifier": "common:cupronickel_stick",
-      "displayName": "白铜棒",
+      "identifier": "common:cupronickel_rod",
+      "displayName": "白铜杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:deepslate_ore",
+      "displayName": "深层矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:deepslate_ore",
+      "displayName": "深层矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -688,9 +832,36 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:enhanced_alloy_block",
+      "displayName": "强化合金块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enhanced_alloy_block",
+      "displayName": "强化合金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:enhanced_alloy_ingot",
       "displayName": "强化合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enhanced_alloy_nugget",
+      "displayName": "强化合金粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -707,8 +878,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:enhanced_alloy_stick",
-      "displayName": "强化合金棒",
+      "identifier": "common:enhanced_alloy_rod",
+      "displayName": "强化合金杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -998,6 +1169,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:ingot",
+      "displayName": "通用锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:invar_block",
+      "displayName": "殷钢块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_block",
+      "displayName": "殷钢块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:invar_dust",
       "displayName": "殷钢粉",
       "aliases": [],
@@ -1009,6 +1207,15 @@
       "type": "item",
       "identifier": "common:invar_ingot",
       "displayName": "殷钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_nugget",
+      "displayName": "殷钢粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1034,8 +1241,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:invar_stick",
-      "displayName": "殷钢棒",
+      "identifier": "common:invar_rod",
+      "displayName": "殷钢杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1127,8 +1334,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:iron_stick",
-      "displayName": "铁棒",
+      "identifier": "common:iron_rod",
+      "displayName": "铁杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1198,6 +1405,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:lead_block",
+      "displayName": "铅块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_block",
+      "displayName": "铅块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:lead_dust",
       "displayName": "铅粉",
@@ -1210,6 +1435,33 @@
       "type": "item",
       "identifier": "common:lead_ingot",
       "displayName": "铅锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_nugget",
+      "displayName": "铅粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:lead_ore",
+      "displayName": "铅矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_ore",
+      "displayName": "铅矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1283,9 +1535,36 @@
       "status": "verified"
     },
     {
+      "type": "block",
+      "identifier": "common:light_skyblue_block",
+      "displayName": "轻质蔚蓝块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:light_skyblue_block",
+      "displayName": "轻质蔚蓝块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:light_skyblue_ingot",
       "displayName": "轻质蔚蓝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:light_skyblue_nugget",
+      "displayName": "轻质蔚蓝粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1344,6 +1623,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "通用金属锭聚合标签，嵌套引用原版与模组常见金属锭子标签。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_nugget",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1438,6 +1726,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:nickel_block",
+      "displayName": "镍块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_block",
+      "displayName": "镍块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:nickel_dust",
       "displayName": "镍粉",
@@ -1450,6 +1756,33 @@
       "type": "item",
       "identifier": "common:nickel_ingot",
       "displayName": "镍锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_nugget",
+      "displayName": "镍粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:nickel_ore",
+      "displayName": "镍矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_ore",
+      "displayName": "镍矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1480,6 +1813,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:nugget",
+      "displayName": "通用粒状材料",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:obsidian_dust",
       "displayName": "黑曜石粉",
       "aliases": [
@@ -1506,6 +1848,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:ore",
+      "displayName": "通用矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:packed_ice_dust",
       "displayName": "浮冰粉",
       "aliases": [
@@ -1528,6 +1879,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:palladium_nugget",
+      "displayName": "钯粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:pie",
       "displayName": "派类点心",
       "aliases": [
@@ -1537,6 +1897,33 @@
       ],
       "category": "食材·烘焙与乳品",
       "description": "各类烘焙派点心食物。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:plate",
+      "displayName": "通用板材",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:platinum_block",
+      "displayName": "铂块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_block",
+      "displayName": "铂块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1559,6 +1946,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:platinum_nugget",
+      "displayName": "铂粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:platinum_ore",
+      "displayName": "铂矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_ore",
+      "displayName": "铂矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:platinum_plate",
       "displayName": "铂板",
       "aliases": [],
@@ -1568,8 +1982,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:platinum_stick",
-      "displayName": "铂棒",
+      "identifier": "common:platinum_rod",
+      "displayName": "铂杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1703,6 +2117,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_lead_block",
+      "displayName": "粗铅块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_lead_block",
+      "displayName": "粗铅块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:raw_material",
       "displayName": "通用粗矿",
@@ -1725,6 +2157,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_nickel_block",
+      "displayName": "粗镍块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_nickel_block",
+      "displayName": "粗镍块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:raw_paper",
       "displayName": "原纸",
@@ -1737,6 +2187,24 @@
       "type": "item",
       "identifier": "common:raw_platinum",
       "displayName": "粗铂",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:raw_platinum_block",
+      "displayName": "粗铂块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_platinum_block",
+      "displayName": "粗铂块",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1797,6 +2265,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_tin_block",
+      "displayName": "粗锡块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_tin_block",
+      "displayName": "粗锡块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:raw_titanium",
       "displayName": "粗钛",
@@ -1841,9 +2327,36 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:refined_iron_block",
+      "displayName": "精锻铁块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_iron_block",
+      "displayName": "精锻铁块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:refined_iron_ingot",
       "displayName": "精锻铁锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_iron_nugget",
+      "displayName": "精锻铁粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1876,6 +2389,15 @@
       "category": "食材·谷物面点",
       "description": "大米/稻谷类主食原料。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:rod",
+      "displayName": "通用杆件",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -2028,8 +2550,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:silver_stick",
-      "displayName": "银棒",
+      "identifier": "common:silver_rod",
+      "displayName": "银杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2084,9 +2606,36 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:soldering_block",
+      "displayName": "焊锡块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soldering_block",
+      "displayName": "焊锡块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:soldering_ingot",
       "displayName": "焊锡锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soldering_nugget",
+      "displayName": "焊锡粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2103,6 +2652,24 @@
       ],
       "category": "材料·金属与矿物",
       "description": "神秘学魔灵同调宝石物品。",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:steel_block",
+      "displayName": "钢块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_block",
+      "displayName": "钢块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2125,6 +2692,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:steel_nugget",
+      "displayName": "钢粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:steel_plate",
       "displayName": "钢板",
       "aliases": [],
@@ -2134,8 +2710,8 @@
     },
     {
       "type": "item",
-      "identifier": "common:steel_stick",
-      "displayName": "钢棒",
+      "identifier": "common:steel_rod",
+      "displayName": "钢杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2167,6 +2743,42 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:stone_ore",
+      "displayName": "石质矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:stone_ore",
+      "displayName": "石质矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:storage_block",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:storage_block",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:string",
       "displayName": "线",
@@ -2180,9 +2792,36 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:superconduct_block",
+      "displayName": "超导块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:superconduct_block",
+      "displayName": "超导块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:superconduct_ingot",
       "displayName": "超导锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:superconduct_nugget",
+      "displayName": "超导粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2199,8 +2838,26 @@
     },
     {
       "type": "item",
-      "identifier": "common:superconduct_stick",
-      "displayName": "超导棒",
+      "identifier": "common:superconduct_rod",
+      "displayName": "超导杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:tin_block",
+      "displayName": "锡块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_block",
+      "displayName": "锡块",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2226,6 +2883,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:tin_nugget",
+      "displayName": "锡粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:tin_ore",
+      "displayName": "锡矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_ore",
+      "displayName": "锡矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:tin_plate",
       "displayName": "锡板",
       "aliases": [],
@@ -2235,8 +2919,26 @@
     },
     {
       "type": "item",
-      "identifier": "common:tin_stick",
-      "displayName": "锡棒",
+      "identifier": "common:tin_rod",
+      "displayName": "锡杆",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:titanium_block",
+      "displayName": "钛块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:titanium_block",
+      "displayName": "钛块",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2255,6 +2957,33 @@
       "type": "item",
       "identifier": "common:titanium_ingot",
       "displayName": "钛锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:titanium_nugget",
+      "displayName": "钛粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:titanium_ore",
+      "displayName": "钛矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:titanium_ore",
+      "displayName": "钛矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2292,9 +3021,36 @@
       "status": "verified"
     },
     {
+      "type": "block",
+      "identifier": "common:ultraheatinum_block",
+      "displayName": "耐热块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ultraheatinum_block",
+      "displayName": "耐热块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:ultraheatinum_ingot",
       "displayName": "耐热锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ultraheatinum_nugget",
+      "displayName": "耐热粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2324,6 +3080,24 @@
       "displayName": "铀粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:uranium_ore",
+      "displayName": "铀矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_ore",
+      "displayName": "铀矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
       "description": "",
       "status": "draft"
     },

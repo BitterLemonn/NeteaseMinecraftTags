@@ -1,0 +1,26 @@
+{
+  "type": "item",
+  "identifier": "common:plate",
+  "items": [
+    "skybluetech:aluminum_plate",
+    "skybluetech:alumite_plate",
+    "skybluetech:bronze_plate",
+    "skybluetech:copper_plate",
+    "skybluetech:cupronickel_plate",
+    "skybluetech:enhanced_alloy_plate",
+    "skybluetech:gold_plate",
+    "skybluetech:hdpe_plate",
+    "skybluetech:invar_plate",
+    "skybluetech:iron_plate",
+    "skybluetech:lead_plate",
+    "skybluetech:nickel_plate",
+    "skybluetech:platinum_plate",
+    "skybluetech:silver_plate",
+    "skybluetech:skyblue_plate",
+    "skybluetech:steel_plate",
+    "skybluetech:superconduct_plate",
+    "skybluetech:tin_plate",
+    "skybluetech:titanium_plate",
+    "skybluetech:ultraheatinum_plate"
+  ]
+}

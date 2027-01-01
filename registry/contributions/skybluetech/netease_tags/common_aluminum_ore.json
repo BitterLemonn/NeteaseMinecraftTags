@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:aluminum_ore",
+  "items": [
+    "skybluetech:aluminum_ore"
+  ]
+}

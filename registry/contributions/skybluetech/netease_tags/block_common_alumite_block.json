@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:alumite_block",
+  "items": [
+    "skybluetech:alumite_block"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:cupronickel_block",
+  "items": [
+    "skybluetech:cupronickel_block"
+  ]
+}
