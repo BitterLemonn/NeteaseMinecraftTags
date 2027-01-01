@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:salt_dust",
+  "identifier": "common:salt",
   "items": [
     "modern_industrialization:salt_dust"
   ]

@@ -3948,15 +3948,6 @@
       "status": "draft"
     },
     {
-      "type": "item",
-      "identifier": "common:salt_dust",
-      "displayName": "盐粉",
-      "aliases": [],
-      "category": "材料·研磨粉末",
-      "description": "",
-      "status": "draft"
-    },
-    {
       "type": "block",
       "identifier": "common:salt_ore",
       "displayName": "盐矿石",
