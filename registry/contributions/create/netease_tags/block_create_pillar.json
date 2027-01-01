@@ -1,0 +1,20 @@
+{
+  "type": "block",
+  "identifier": "create:pillar",
+  "items": [
+    "create:andesite_pillar",
+    "create:asurine_pillar",
+    "create:calcite_pillar",
+    "create:crimsite_pillar",
+    "create:deepslate_pillar",
+    "create:diorite_pillar",
+    "create:dripstone_pillar",
+    "create:granite_pillar",
+    "create:limestone_pillar",
+    "create:ochrum_pillar",
+    "create:scorchia_pillar",
+    "create:scoria_pillar",
+    "create:tuff_pillar",
+    "create:veridium_pillar"
+  ]
+}

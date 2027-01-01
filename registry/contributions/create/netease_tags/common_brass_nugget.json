@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:brass_nugget",
+  "items": [
+    "create:brass_nugget"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "create:vertical_connected",
+  "items": [
+    "create:ornate_iron_window",
+    "create:vertical_framed_glass"
+  ]
+}

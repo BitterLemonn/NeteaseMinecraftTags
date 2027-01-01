@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "create:iron_plate",
+  "items": [
+    "create:iron_sheet"
+  ]
+}

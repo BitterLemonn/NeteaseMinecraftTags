@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "minecraft:transformable_items",
+  "items": [
+    "create:copper_backtank",
+    "create:copper_diving_boots",
+    "create:copper_diving_helmet"
+  ]
+}

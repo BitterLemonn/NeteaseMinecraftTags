@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "create:wheat_flour",
+  "items": [
+    "create:wheat_flour"
+  ]
+}

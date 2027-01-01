@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:zinc_nugget",
+  "items": [
+    "create:zinc_nugget"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:copper_sheet",
+  "items": [
+    "create:copper_sheet"
+  ]
+}

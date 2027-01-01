@@ -134,6 +134,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:andesite_alloy",
+      "displayName": "安山合金",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bed",
       "displayName": "床",
       "aliases": [
@@ -257,6 +266,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:brass_ingot",
+      "displayName": "黄铜锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:brass_nugget",
+      "displayName": "黄铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:brick",
       "displayName": "红砖",
       "aliases": [
@@ -301,6 +328,15 @@
       "displayName": "青铜棒",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:button",
+      "displayName": "按钮",
+      "aliases": [],
+      "category": "建材·方块与装饰",
       "description": "",
       "status": "draft"
     },
@@ -416,6 +452,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:cobblestone",
+      "displayName": "圆石类方块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:concrete_dust",
       "displayName": "混凝土粉堆",
       "aliases": [],
@@ -462,6 +507,15 @@
     {
       "type": "item",
       "identifier": "common:copper_plate",
+      "displayName": "铜板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_sheet",
       "displayName": "铜板",
       "aliases": [],
       "category": "材料·金属与矿物",
@@ -791,6 +845,15 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:glass_panes",
+      "displayName": "玻璃板与窗格",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:glowstone_dust",
       "displayName": "荧石粉",
@@ -842,6 +905,15 @@
     {
       "type": "item",
       "identifier": "common:gold_plate",
+      "displayName": "金板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:golden_plate",
       "displayName": "金板",
       "aliases": [],
       "category": "材料·金属与矿物",
@@ -1348,6 +1420,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:metal_nugget",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_plate",
+      "displayName": "金属板材",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:milk_bucket",
       "displayName": "奶桶",
       "aliases": [
@@ -1398,6 +1488,15 @@
       ],
       "category": "农林·种子植物",
       "description": "下界疣酿造与种植材料。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nether_wart_block",
+      "displayName": "疣块",
+      "aliases": [],
+      "category": "农林·种子植物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1879,6 +1978,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:root",
+      "displayName": "树根",
+      "aliases": [],
+      "category": "农林·种子植物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:rubber",
       "displayName": "粗橡胶",
       "aliases": [],
@@ -2103,6 +2211,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "神秘学魔灵同调宝石物品。",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:stairs",
+      "displayName": "通用楼梯方块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2370,6 +2487,15 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:walls",
+      "displayName": "墙方块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:wheat",
       "displayName": "小麦",
@@ -2379,6 +2505,15 @@
       ],
       "category": "食材·谷物面点",
       "description": "跨模组通用小麦谷物物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wheat_flour",
+      "displayName": "小麦粉",
+      "aliases": [],
+      "category": "食材·谷物面点",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2405,6 +2540,303 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "黄色系染料物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:zinc_ingot",
+      "displayName": "锌锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:zinc_nugget",
+      "displayName": "锌粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:andesite_alloy",
+      "displayName": "安山合金",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "create:bars",
+      "displayName": "栏杆",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:brass_ingot",
+      "displayName": "黄铜锭",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:brass_nugget",
+      "displayName": "黄铜粒",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:can_polish",
+      "displayName": "可抛光物品",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:copper_sheet",
+      "displayName": "铜板",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:dough",
+      "displayName": "面团",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "create:dyed_table_cloths",
+      "displayName": "染色桌布方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:dyed_table_cloths",
+      "displayName": "染色桌布物品",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:golden_plate",
+      "displayName": "金板",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:iron_plate",
+      "displayName": "铁板",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:metal_ingot",
+      "displayName": "金属锭",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:metal_nugget",
+      "displayName": "金属粒",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:metal_plate",
+      "displayName": "金属板材",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "create:pillar",
+      "displayName": "石柱",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:precision_mechanism",
+      "displayName": "精密构件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:pulpifiable",
+      "displayName": "制浆原料",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:sand_paper",
+      "displayName": "砂纸",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:seats",
+      "displayName": "坐垫",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:sleepers",
+      "displayName": "轨枕材料",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:stripped_logs_and_woods",
+      "displayName": "去皮原木与木质材料",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "create:table_cloths",
+      "displayName": "桌布方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:table_cloths",
+      "displayName": "桌布物品",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "create:toolboxes",
+      "displayName": "工具箱",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:track_nuggets",
+      "displayName": "列车轨道用金属粒",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:valve_handles",
+      "displayName": "阀门手轮",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "create:vertical_connected",
+      "displayName": "可竖向连接的窗与玻璃",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:wheat_flour",
+      "displayName": "小麦粉",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "create:wrench_pickup",
+      "displayName": "可用扳手拾取的方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:zinc_ingot",
+      "displayName": "锌锭",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "create:zinc_nugget",
+      "displayName": "锌粒",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2446,6 +2878,15 @@
       "category": "原版方块·材质地貌",
       "description": "允许世界生成时在其上方长出树木（并替换为泥土），同时允许放置竹子、枯萎的灌木、粉红色花簇、甘蔗和野花。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "farmersdelight:dough",
+      "displayName": "面团",
+      "aliases": [],
+      "category": "食材·谷物面点",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
