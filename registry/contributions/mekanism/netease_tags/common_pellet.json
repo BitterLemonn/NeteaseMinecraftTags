@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "common:pellet",
+  "items": [
+    "mekanism:pellet_antimatter",
+    "mekanism:pellet_plutonium",
+    "mekanism:pellet_polonium"
+  ]
+}

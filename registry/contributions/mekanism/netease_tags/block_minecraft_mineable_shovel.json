@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "minecraft:mineable_shovel",
+  "items": [
+    "mekanism:block_salt"
+  ]
+}

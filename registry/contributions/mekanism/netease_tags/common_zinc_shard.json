@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:zinc_shard",
+  "items": [
+    "mekanism:shard_zinc"
+  ]
+}

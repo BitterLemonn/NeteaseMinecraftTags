@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:buckets_heavy_water",
+  "items": [
+    "mekanism:heavy_water_bucket"
+  ]
+}

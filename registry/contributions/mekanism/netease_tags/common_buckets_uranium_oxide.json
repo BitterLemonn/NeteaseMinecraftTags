@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:buckets_uranium_oxide",
+  "items": [
+    "mekanism:uranium_oxide_bucket"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "item",
+  "identifier": "common:dust",
+  "items": [
+    "mekanism:dust_bronze",
+    "mekanism:dust_charcoal",
+    "mekanism:dust_coal",
+    "mekanism:dust_copper",
+    "mekanism:dust_diamond",
+    "mekanism:dust_emerald",
+    "mekanism:dust_fluorite",
+    "mekanism:dust_gold",
+    "mekanism:dust_iron",
+    "mekanism:dust_lapis_lazuli",
+    "mekanism:dust_lead",
+    "mekanism:dust_lithium",
+    "mekanism:dust_netherite",
+    "mekanism:dust_obsidian",
+    "mekanism:dust_osmium",
+    "mekanism:dust_platinum",
+    "mekanism:dust_quartz",
+    "mekanism:dust_refined_obsidian",
+    "mekanism:dust_sculk",
+    "mekanism:dust_steel",
+    "mekanism:dust_sulfur",
+    "mekanism:dust_tin",
+    "mekanism:dust_uranium",
+    "mekanism:dust_volcanite",
+    "mekanism:dust_zinc",
+    "mekanism:salt",
+    "mekanism:sawdust"
+  ]
+}

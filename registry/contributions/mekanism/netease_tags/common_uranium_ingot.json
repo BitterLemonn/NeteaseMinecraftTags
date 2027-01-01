@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_ingot",
+  "items": [
+    "mekanism:ingot_uranium"
+  ]
+}

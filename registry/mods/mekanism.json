@@ -1,0 +1,10 @@
+{
+  "modId": "mekanism",
+  "name": "通用机械 (Mekanism)",
+  "author": "社区开发者",
+  "description": "通用机械的物品与方块标签，涵盖矿石、金属、矿物加工产物、流体桶、控制电路和装备模块等。",
+  "repoUrl": "",
+  "neteaseUrl": "",
+  "verified": false,
+  "isVanilla": false
+}

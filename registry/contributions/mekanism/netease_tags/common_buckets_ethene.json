@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:buckets_ethene",
+  "items": [
+    "mekanism:ethene_bucket"
+  ]
+}

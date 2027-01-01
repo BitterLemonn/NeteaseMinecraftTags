@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:osmium_ore",
+  "items": [
+    "mekanism:deepslate_osmium_ore",
+    "mekanism:osmium_ore"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:carbon_enriched",
+  "items": [
+    "mekanism:enriched_carbon"
+  ]
+}

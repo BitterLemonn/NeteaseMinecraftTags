@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:antimatter_pellet",
+  "items": [
+    "mekanism:pellet_antimatter"
+  ]
+}

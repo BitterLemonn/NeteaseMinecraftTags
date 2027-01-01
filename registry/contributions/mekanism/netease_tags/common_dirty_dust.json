@@ -1,0 +1,17 @@
+{
+  "type": "item",
+  "identifier": "common:dirty_dust",
+  "items": [
+    "mekanism:dirty_dust_copper",
+    "mekanism:dirty_dust_gold",
+    "mekanism:dirty_dust_iron",
+    "mekanism:dirty_dust_lead",
+    "mekanism:dirty_dust_osmium",
+    "mekanism:dirty_dust_platinum",
+    "mekanism:dirty_dust_sculk",
+    "mekanism:dirty_dust_tin",
+    "mekanism:dirty_dust_uranium",
+    "mekanism:dirty_dust_volcanite",
+    "mekanism:dirty_dust_zinc"
+  ]
+}

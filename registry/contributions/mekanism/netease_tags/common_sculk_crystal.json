@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sculk_crystal",
+  "items": [
+    "mekanism:crystal_sculk"
+  ]
+}

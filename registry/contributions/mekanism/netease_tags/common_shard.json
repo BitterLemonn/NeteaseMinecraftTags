@@ -1,0 +1,17 @@
+{
+  "type": "item",
+  "identifier": "common:shard",
+  "items": [
+    "mekanism:shard_copper",
+    "mekanism:shard_gold",
+    "mekanism:shard_iron",
+    "mekanism:shard_lead",
+    "mekanism:shard_osmium",
+    "mekanism:shard_platinum",
+    "mekanism:shard_sculk",
+    "mekanism:shard_tin",
+    "mekanism:shard_uranium",
+    "mekanism:shard_volcanite",
+    "mekanism:shard_zinc"
+  ]
+}

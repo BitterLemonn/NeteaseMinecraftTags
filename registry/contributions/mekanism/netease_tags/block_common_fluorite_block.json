@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:fluorite_block",
+  "items": [
+    "mekanism:block_fluorite"
+  ]
+}

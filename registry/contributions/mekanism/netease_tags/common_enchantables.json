@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "common:enchantables",
+  "items": [
+    "mekanism:hazmat_boots",
+    "mekanism:hazmat_gown",
+    "mekanism:hazmat_mask",
+    "mekanism:hazmat_pants",
+    "mekanism:hdpe_elytra"
+  ]
+}

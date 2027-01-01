@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:refined_glowstone_nugget",
+  "items": [
+    "mekanism:nugget_refined_glowstone"
+  ]
+}

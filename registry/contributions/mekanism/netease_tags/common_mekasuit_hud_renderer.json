@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:mekasuit_hud_renderer",
+  "items": [
+    "mekanism:mekasuit_helmet"
+  ]
+}

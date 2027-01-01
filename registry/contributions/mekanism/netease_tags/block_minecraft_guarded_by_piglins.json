@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "minecraft:guarded_by_piglins",
+  "items": [
+    "mekanism:block_refined_glowstone"
+  ]
+}

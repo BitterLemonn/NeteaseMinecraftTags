@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:bronze_block",
+  "items": [
+    "mekanism:block_bronze"
+  ]
+}

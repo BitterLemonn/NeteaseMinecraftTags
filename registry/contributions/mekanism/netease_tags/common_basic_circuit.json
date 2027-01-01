@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:basic_circuit",
+  "items": [
+    "mekanism:basic_control_circuit"
+  ]
+}

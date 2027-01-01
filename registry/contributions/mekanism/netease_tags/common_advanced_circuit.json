@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:advanced_circuit",
+  "items": [
+    "mekanism:advanced_control_circuit"
+  ]
+}

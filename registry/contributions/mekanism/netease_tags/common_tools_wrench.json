@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:tools_wrench",
+  "items": [
+    "mekanism:configurator",
+    "mekanism:configurator_empty",
+    "mekanism:configurator_rotate",
+    "mekanism:configurator_wrench"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "item",
+  "identifier": "common:crystal",
+  "items": [
+    "mekanism:crystal_copper",
+    "mekanism:crystal_gold",
+    "mekanism:crystal_iron",
+    "mekanism:crystal_lead",
+    "mekanism:crystal_osmium",
+    "mekanism:crystal_platinum",
+    "mekanism:crystal_sculk",
+    "mekanism:crystal_tin",
+    "mekanism:crystal_uranium",
+    "mekanism:crystal_volcanite",
+    "mekanism:crystal_zinc"
+  ]
+}

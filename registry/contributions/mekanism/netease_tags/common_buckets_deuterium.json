@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:buckets_deuterium",
+  "items": [
+    "mekanismgenerators:deuterium_bucket"
+  ]
+}

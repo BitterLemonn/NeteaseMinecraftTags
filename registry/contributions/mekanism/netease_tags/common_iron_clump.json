@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iron_clump",
+  "items": [
+    "mekanism:clump_iron"
+  ]
+}

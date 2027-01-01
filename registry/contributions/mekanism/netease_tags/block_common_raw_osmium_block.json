@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:raw_osmium_block",
+  "items": [
+    "mekanism:block_raw_osmium"
+  ]
+}

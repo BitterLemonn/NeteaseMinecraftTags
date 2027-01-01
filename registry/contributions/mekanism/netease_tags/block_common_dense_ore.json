@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:dense_ore",
+  "items": [
+    "mekanism:deepslate_fluorite_ore",
+    "mekanism:fluorite_ore"
+  ]
+}

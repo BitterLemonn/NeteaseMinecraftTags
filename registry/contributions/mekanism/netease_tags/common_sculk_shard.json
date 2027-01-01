@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sculk_shard",
+  "items": [
+    "mekanism:shard_sculk"
+  ]
+}

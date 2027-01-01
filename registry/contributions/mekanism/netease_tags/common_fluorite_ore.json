@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:fluorite_ore",
+  "items": [
+    "mekanism:deepslate_fluorite_ore",
+    "mekanism:fluorite_ore"
+  ]
+}

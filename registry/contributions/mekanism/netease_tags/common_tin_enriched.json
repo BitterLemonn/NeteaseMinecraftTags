@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tin_enriched",
+  "items": [
+    "mekanism:enriched_tin"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "block",
+  "identifier": "common:stone_ore",
+  "items": [
+    "mekanism:fluorite_ore",
+    "mekanism:lead_ore",
+    "mekanism:osmium_ore",
+    "mekanism:tin_ore",
+    "mekanism:uranium_ore"
+  ]
+}

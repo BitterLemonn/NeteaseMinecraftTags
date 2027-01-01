@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:buckets_sodium",
+  "items": [
+    "mekanism:sodium_bucket"
+  ]
+}

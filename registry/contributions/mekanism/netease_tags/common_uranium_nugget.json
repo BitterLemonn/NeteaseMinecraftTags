@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_nugget",
+  "items": [
+    "mekanism:nugget_uranium"
+  ]
+}

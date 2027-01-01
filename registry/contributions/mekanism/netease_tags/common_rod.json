@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:rod",
+  "items": [
+    "mekanism:hdpe_stick"
+  ]
+}

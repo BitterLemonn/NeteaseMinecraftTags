@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hidden_from_recipe_viewers",
+  "items": [
+    "mekanism:bounding_block"
+  ]
+}

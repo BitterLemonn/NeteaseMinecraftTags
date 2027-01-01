@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:gold_enriched",
+  "items": [
+    "mekanism:enriched_gold"
+  ]
+}

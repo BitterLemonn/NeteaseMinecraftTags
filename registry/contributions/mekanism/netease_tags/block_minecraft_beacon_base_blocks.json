@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "minecraft:beacon_base_blocks",
+  "items": [
+    "mekanism:block_refined_glowstone"
+  ]
+}

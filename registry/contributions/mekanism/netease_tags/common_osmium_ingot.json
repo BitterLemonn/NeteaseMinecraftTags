@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:osmium_ingot",
+  "items": [
+    "mekanism:ingot_osmium"
+  ]
+}

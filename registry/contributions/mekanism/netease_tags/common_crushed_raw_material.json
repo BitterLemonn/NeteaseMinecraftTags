@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:crushed_raw_material",
+  "items": [
+    "mekanism:crushed_raw_lead",
+    "mekanism:crushed_raw_osmium",
+    "mekanism:crushed_raw_tin",
+    "mekanism:crushed_raw_uranium"
+  ]
+}

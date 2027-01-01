@@ -1,0 +1,14 @@
+{
+  "type": "item",
+  "identifier": "common:singular_ore",
+  "items": [
+    "mekanism:deepslate_lead_ore",
+    "mekanism:deepslate_osmium_ore",
+    "mekanism:deepslate_tin_ore",
+    "mekanism:deepslate_uranium_ore",
+    "mekanism:lead_ore",
+    "mekanism:osmium_ore",
+    "mekanism:tin_ore",
+    "mekanism:uranium_ore"
+  ]
+}

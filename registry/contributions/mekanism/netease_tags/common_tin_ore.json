@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:tin_ore",
+  "items": [
+    "mekanism:deepslate_tin_ore",
+    "mekanism:tin_ore"
+  ]
+}

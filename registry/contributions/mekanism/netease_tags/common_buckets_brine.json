@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:buckets_brine",
+  "items": [
+    "mekanism:brine_bucket"
+  ]
+}

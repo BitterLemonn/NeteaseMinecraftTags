@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bio_fuel_block",
+  "items": [
+    "mekanism:block_bio_fuel"
+  ]
+}

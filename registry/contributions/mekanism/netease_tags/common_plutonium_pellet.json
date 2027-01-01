@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:plutonium_pellet",
+  "items": [
+    "mekanism:pellet_plutonium"
+  ]
+}
