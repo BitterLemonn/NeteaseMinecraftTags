@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:jacaranda_wood",
+  "items": [
+    "more_biomes:jacaranda_wood",
+    "more_biomes:stripped_jacaranda_wood"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:breadfruit_wood",
+  "items": [
+    "more_biomes:breadfruit_wood",
+    "more_biomes:stripped_breadfruit_wood"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_hoe",
+  "items": [
+    "more_biomes:amethyst_hoe",
+    "more_biomes:bronze_hoe",
+    "more_biomes:ender_alloy_hoe",
+    "more_biomes:hallowed_bone_dragon_hoe",
+    "more_biomes:platinum_hoe",
+    "more_biomes:pumpkin_nightmare_hoe",
+    "more_biomes:sculk_hoe",
+    "more_biomes:shulker_hoe",
+    "more_biomes:tin_hoe",
+    "more_biomes:volcanite_hoe"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:ender_log",
+  "items": [
+    "more_biomes:ender_hollow_log",
+    "more_biomes:ender_log",
+    "more_biomes:stripped_ender_log"
+  ]
+}

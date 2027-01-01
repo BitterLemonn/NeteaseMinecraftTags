@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:korean_pine_wood",
+  "items": [
+    "more_biomes:korean_pine_wood",
+    "more_biomes:stripped_korean_pine_wood"
+  ]
+}

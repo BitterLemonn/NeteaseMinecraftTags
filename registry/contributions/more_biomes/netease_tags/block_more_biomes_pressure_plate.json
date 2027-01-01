@@ -1,0 +1,28 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:pressure_plate",
+  "items": [
+    "more_biomes:breadfruit_pressure_plate",
+    "more_biomes:breadfruit_pressure_plate_pressed",
+    "more_biomes:cloudwood_pressure_plate",
+    "more_biomes:cloudwood_pressure_plate_pressed",
+    "more_biomes:ender_pressure_plate",
+    "more_biomes:ender_pressure_plate_pressed",
+    "more_biomes:ephedra_pressure_plate",
+    "more_biomes:ephedra_pressure_plate_pressed",
+    "more_biomes:fir_pressure_plate",
+    "more_biomes:fir_pressure_plate_pressed",
+    "more_biomes:jacaranda_pressure_plate",
+    "more_biomes:jacaranda_pressure_plate_pressed",
+    "more_biomes:korean_pine_pressure_plate",
+    "more_biomes:korean_pine_pressure_plate_pressed",
+    "more_biomes:maple_pressure_plate",
+    "more_biomes:maple_pressure_plate_pressed",
+    "more_biomes:populus_alba_pressure_plate",
+    "more_biomes:populus_alba_pressure_plate_pressed",
+    "more_biomes:shulker_pressure_plate",
+    "more_biomes:shulker_pressure_plate_pressed",
+    "more_biomes:wisteria_pressure_plate",
+    "more_biomes:wisteria_pressure_plate_pressed"
+  ]
+}

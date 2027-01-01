@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:cloudwood_wood",
+  "items": [
+    "more_biomes:cloudwood_wood",
+    "more_biomes:stripped_cloudwood_wood"
+  ]
+}

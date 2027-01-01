@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "grass",
+  "items": [
+    "more_biomes:mossy_black_sand"
+  ]
+}

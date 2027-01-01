@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:cloudwood_log",
+  "items": [
+    "more_biomes:cloudwood_hollow_log",
+    "more_biomes:cloudwood_log",
+    "more_biomes:stripped_cloudwood_log"
+  ]
+}

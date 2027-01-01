@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:ephedra_wood",
+  "items": [
+    "more_biomes:ephedra_wood",
+    "more_biomes:stripped_ephedra_wood"
+  ]
+}
