@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:antimony_block",
+  "items": [
+    "modern_industrialization:antimony_block"
+  ]
+}

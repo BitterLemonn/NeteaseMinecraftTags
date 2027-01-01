@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:cadmium_ingot",
+  "items": [
+    "modern_industrialization:cadmium_ingot"
+  ]
+}

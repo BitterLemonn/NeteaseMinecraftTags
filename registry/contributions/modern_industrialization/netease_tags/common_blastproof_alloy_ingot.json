@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:blastproof_alloy_ingot",
+  "items": [
+    "modern_industrialization:blastproof_alloy_ingot"
+  ]
+}

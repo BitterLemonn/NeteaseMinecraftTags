@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iridium_ore",
+  "items": [
+    "modern_industrialization:iridium_ore"
+  ]
+}

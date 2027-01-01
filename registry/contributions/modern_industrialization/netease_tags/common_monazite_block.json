@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:monazite_block",
+  "items": [
+    "modern_industrialization:monazite_block"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:antimony_ore",
+  "items": [
+    "modern_industrialization:antimony_ore",
+    "modern_industrialization:deepslate_antimony_ore"
+  ]
+}

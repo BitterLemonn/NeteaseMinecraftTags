@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:neodymium_block",
+  "items": [
+    "modern_industrialization:neodymium_block"
+  ]
+}

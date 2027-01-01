@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_tiny_dust",
+  "items": [
+    "modern_industrialization:uranium_tiny_dust"
+  ]
+}

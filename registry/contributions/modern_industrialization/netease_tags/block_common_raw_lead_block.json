@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:raw_lead_block",
+  "items": [
+    "modern_industrialization:raw_lead_block"
+  ]
+}

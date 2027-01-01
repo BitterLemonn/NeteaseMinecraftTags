@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:annealed_copper_block",
+  "items": [
+    "modern_industrialization:annealed_copper_block"
+  ]
+}

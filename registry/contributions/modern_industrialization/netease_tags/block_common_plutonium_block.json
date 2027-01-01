@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:plutonium_block",
+  "items": [
+    "modern_industrialization:plutonium_block"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bronze_ingot",
+  "items": [
+    "modern_industrialization:bronze_ingot"
+  ]
+}

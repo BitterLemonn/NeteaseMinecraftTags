@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "minecraft:transformable_items",
+  "items": [
+    "modern_industrialization:diamond_hammer"
+  ]
+}

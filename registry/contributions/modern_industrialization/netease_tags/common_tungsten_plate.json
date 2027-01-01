@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tungsten_plate",
+  "items": [
+    "modern_industrialization:tungsten_plate"
+  ]
+}

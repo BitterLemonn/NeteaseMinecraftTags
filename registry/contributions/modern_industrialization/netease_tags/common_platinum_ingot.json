@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:platinum_ingot",
+  "items": [
+    "modern_industrialization:platinum_ingot"
+  ]
+}

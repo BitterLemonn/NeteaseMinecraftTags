@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:plutonium_dust",
+  "items": [
+    "modern_industrialization:plutonium_dust"
+  ]
+}

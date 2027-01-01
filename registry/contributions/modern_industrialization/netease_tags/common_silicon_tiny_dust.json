@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:silicon_tiny_dust",
+  "items": [
+    "modern_industrialization:silicon_tiny_dust"
+  ]
+}

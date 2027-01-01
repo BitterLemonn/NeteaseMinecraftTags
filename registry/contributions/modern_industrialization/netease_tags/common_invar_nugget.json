@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:invar_nugget",
+  "items": [
+    "modern_industrialization:invar_nugget"
+  ]
+}

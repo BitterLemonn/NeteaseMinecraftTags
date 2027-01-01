@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:copper_gear",
+  "items": [
+    "modern_industrialization:copper_gear"
+  ]
+}

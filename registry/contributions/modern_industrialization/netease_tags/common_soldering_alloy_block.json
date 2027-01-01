@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:soldering_alloy_block",
+  "items": [
+    "modern_industrialization:soldering_alloy_block"
+  ]
+}

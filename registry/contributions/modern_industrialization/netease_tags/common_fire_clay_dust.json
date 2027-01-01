@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:fire_clay_dust",
+  "items": [
+    "modern_industrialization:fire_clay_dust"
+  ]
+}

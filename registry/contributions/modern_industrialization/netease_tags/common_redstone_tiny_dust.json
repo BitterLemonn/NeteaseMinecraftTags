@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:redstone_tiny_dust",
+  "items": [
+    "modern_industrialization:redstone_tiny_dust"
+  ]
+}

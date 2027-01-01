@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:lignite_coal_ore",
+  "items": [
+    "modern_industrialization:deepslate_lignite_coal_ore",
+    "modern_industrialization:lignite_coal_ore"
+  ]
+}

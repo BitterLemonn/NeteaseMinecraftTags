@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tin_rod",
+  "items": [
+    "modern_industrialization:tin_rod"
+  ]
+}

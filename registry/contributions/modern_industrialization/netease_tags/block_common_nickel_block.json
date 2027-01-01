@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:nickel_block",
+  "items": [
+    "modern_industrialization:nickel_block"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:invar_block",
+  "items": [
+    "modern_industrialization:invar_block"
+  ]
+}

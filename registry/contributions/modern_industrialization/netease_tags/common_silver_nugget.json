@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:silver_nugget",
+  "items": [
+    "modern_industrialization:silver_nugget"
+  ]
+}

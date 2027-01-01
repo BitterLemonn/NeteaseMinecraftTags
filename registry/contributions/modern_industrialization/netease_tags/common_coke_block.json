@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:coke_block",
+  "items": [
+    "modern_industrialization:coke_block"
+  ]
+}

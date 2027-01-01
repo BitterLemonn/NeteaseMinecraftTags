@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:titanium_plate",
+  "items": [
+    "modern_industrialization:titanium_plate"
+  ]
+}

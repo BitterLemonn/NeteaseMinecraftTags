@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tin_block",
+  "items": [
+    "modern_industrialization:tin_block"
+  ]
+}

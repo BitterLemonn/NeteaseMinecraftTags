@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:emerald_plate",
+  "items": [
+    "modern_industrialization:emerald_plate"
+  ]
+}

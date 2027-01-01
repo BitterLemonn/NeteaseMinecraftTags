@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:tools_melee_weapon",
+  "items": [
+    "modern_industrialization:diesel_chainsaw",
+    "modern_industrialization:quantum_sword"
+  ]
+}

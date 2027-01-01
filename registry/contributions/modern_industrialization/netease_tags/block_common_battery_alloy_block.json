@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:battery_alloy_block",
+  "items": [
+    "modern_industrialization:battery_alloy_block"
+  ]
+}

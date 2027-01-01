@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:blastproof_alloy_plate",
+  "items": [
+    "modern_industrialization:blastproof_alloy_plate"
+  ]
+}

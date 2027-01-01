@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:quartz_tiny_dust",
+  "items": [
+    "modern_industrialization:quartz_tiny_dust"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:aluminum_plate",
+  "items": [
+    "modern_industrialization:aluminum_plate"
+  ]
+}

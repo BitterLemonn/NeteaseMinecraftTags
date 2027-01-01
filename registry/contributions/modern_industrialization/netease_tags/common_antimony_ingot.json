@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:antimony_ingot",
+  "items": [
+    "modern_industrialization:antimony_ingot"
+  ]
+}

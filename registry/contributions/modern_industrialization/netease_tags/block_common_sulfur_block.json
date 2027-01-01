@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:sulfur_block",
+  "items": [
+    "modern_industrialization:sulfur_block"
+  ]
+}

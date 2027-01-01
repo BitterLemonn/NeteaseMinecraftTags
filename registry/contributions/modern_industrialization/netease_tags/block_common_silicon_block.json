@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:silicon_block",
+  "items": [
+    "modern_industrialization:silicon_block"
+  ]
+}

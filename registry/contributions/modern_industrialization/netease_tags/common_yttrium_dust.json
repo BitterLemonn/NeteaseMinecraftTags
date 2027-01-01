@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:yttrium_dust",
+  "items": [
+    "modern_industrialization:yttrium_dust"
+  ]
+}

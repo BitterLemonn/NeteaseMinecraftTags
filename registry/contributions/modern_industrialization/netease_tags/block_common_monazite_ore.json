@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:monazite_ore",
+  "items": [
+    "modern_industrialization:deepslate_monazite_ore",
+    "modern_industrialization:monazite_ore"
+  ]
+}

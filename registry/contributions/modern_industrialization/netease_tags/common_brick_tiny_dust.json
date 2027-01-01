@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:brick_tiny_dust",
+  "items": [
+    "modern_industrialization:brick_tiny_dust"
+  ]
+}

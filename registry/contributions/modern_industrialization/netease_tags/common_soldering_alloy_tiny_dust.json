@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:soldering_alloy_tiny_dust",
+  "items": [
+    "modern_industrialization:soldering_alloy_tiny_dust"
+  ]
+}

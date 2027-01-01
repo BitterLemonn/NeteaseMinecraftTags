@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:diamond_dust",
+  "items": [
+    "modern_industrialization:diamond_dust"
+  ]
+}

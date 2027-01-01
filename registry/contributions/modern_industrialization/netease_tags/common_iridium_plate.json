@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iridium_plate",
+  "items": [
+    "modern_industrialization:iridium_plate"
+  ]
+}
