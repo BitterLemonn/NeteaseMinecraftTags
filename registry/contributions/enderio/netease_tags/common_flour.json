@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "enderio:dust_wheat",
+  "identifier": "common:flour",
   "items": [
     "enderio:dust_wheat"
   ]

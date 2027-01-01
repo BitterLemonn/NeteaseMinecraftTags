@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "enderio:crafting_fluid_tank",
-  "items": [
-    "enderio:modern_fluid_tank"
-  ]
-}

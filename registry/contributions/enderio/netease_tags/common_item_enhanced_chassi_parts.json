@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_enhanced_chassi_parts",
-  "items": [
-    "enderio:enhanced_chassi_parts"
-  ]
-}

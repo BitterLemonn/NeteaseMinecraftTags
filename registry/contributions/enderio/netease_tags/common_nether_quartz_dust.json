@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:nether_quartz_dust",
-  "items": [
-    "enderio:powder_quartz"
-  ]
-}

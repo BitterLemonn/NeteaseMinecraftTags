@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_skull",
-  "items": [
-    "enderio:block_enderman_skull"
-  ]
-}

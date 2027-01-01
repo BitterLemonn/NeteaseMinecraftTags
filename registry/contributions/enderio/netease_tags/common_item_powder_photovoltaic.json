@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_powder_photovoltaic",
-  "items": [
-    "enderio:powder_photovoltaic"
-  ]
-}

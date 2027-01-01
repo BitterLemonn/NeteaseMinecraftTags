@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_conduit_binder",
-  "items": [
-    "enderio:conduit_binder"
-  ]
-}

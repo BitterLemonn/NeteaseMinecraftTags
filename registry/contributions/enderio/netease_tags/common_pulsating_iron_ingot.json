@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:pulsating_iron_ingot",
-  "items": [
-    "enderio:ingot_pulsating_iron"
-  ]
-}

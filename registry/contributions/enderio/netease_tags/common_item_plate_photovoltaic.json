@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_plate_photovoltaic",
-  "items": [
-    "enderio:plate_photovoltaic"
-  ]
-}

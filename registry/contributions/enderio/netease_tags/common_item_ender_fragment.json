@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_ender_fragment",
-  "items": [
-    "enderio:ender_fragment"
-  ]
-}

@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "enderio:item_wireless_dish",
-  "items": [
-    "enderio:dish"
-  ]
-}

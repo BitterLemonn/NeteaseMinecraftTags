@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_clayed_glowstone",
-  "items": [
-    "enderio:clayed_glowstone"
-  ]
-}

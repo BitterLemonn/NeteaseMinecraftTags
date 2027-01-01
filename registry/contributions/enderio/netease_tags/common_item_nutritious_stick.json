@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_nutritious_stick",
-  "items": [
-    "enderio:nutritious_stick"
-  ]
-}

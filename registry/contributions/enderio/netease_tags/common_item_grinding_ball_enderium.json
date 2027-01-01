@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_grinding_ball_enderium",
-  "items": [
-    "enderio:grinding_ball_enderium"
-  ]
-}

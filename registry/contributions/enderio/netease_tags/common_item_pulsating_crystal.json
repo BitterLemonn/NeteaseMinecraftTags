@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "common:item_pulsating_crystal",
-  "items": [
-    "enderio:pulsating_crystal"
-  ]
-}

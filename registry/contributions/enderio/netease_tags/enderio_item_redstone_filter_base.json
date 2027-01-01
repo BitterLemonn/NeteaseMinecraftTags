@@ -1,7 +1,0 @@
-{
-  "type": "item",
-  "identifier": "enderio:item_redstone_filter_base",
-  "items": [
-    "enderio:redstone_filter_base"
-  ]
-}
