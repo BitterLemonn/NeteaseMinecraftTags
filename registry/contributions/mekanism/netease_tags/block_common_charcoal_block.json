@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:charcoal_block",
+  "items": [
+    "mekanism:block_charcoal"
+  ]
+}

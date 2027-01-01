@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:volcanite_clump",
+  "items": [
+    "mekanism:clump_volcanite"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:raw_uranium",
+  "items": [
+    "mekanism:raw_uranium"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "type": "item",
+  "identifier": "common:clump",
+  "items": [
+    "mekanism:clump_copper",
+    "mekanism:clump_gold",
+    "mekanism:clump_iron",
+    "mekanism:clump_lead",
+    "mekanism:clump_osmium",
+    "mekanism:clump_platinum",
+    "mekanism:clump_sculk",
+    "mekanism:clump_tin",
+    "mekanism:clump_uranium",
+    "mekanism:clump_volcanite",
+    "mekanism:clump_zinc"
+  ]
+}

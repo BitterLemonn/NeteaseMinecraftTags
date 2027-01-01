@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_food",
+  "items": [
+    "mekanism:nutritional_paste_bucket"
+  ]
+}

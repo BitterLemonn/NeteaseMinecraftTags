@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "common:tools",
+  "items": [
+    "mekanism:atomic_disassembler",
+    "mekanism:configurator",
+    "mekanism:configurator_empty",
+    "mekanism:configurator_rotate",
+    "mekanism:configurator_wrench",
+    "mekanism:meka_tool"
+  ]
+}

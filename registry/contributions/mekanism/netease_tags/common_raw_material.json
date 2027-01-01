@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:raw_material",
+  "items": [
+    "mekanism:raw_lead",
+    "mekanism:raw_osmium",
+    "mekanism:raw_tin",
+    "mekanism:raw_uranium"
+  ]
+}

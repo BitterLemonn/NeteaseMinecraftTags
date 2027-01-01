@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sculk_clump",
+  "items": [
+    "mekanism:clump_sculk"
+  ]
+}

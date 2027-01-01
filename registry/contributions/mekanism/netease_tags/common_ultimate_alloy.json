@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ultimate_alloy",
+  "items": [
+    "mekanism:alloy_atomic"
+  ]
+}

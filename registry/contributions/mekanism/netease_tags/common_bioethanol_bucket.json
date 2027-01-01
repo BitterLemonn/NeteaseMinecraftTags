@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bioethanol_bucket",
+  "items": [
+    "mekanismgenerators:bioethanol_bucket"
+  ]
+}

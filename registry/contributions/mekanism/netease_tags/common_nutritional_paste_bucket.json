@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:nutritional_paste_bucket",
+  "items": [
+    "mekanism:nutritional_paste_bucket"
+  ]
+}

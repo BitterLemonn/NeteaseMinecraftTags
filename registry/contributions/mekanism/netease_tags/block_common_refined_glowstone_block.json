@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:refined_glowstone_block",
+  "items": [
+    "mekanism:block_refined_glowstone"
+  ]
+}

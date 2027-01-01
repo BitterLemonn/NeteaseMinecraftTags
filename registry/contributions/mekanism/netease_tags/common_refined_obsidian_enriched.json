@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:refined_obsidian_enriched",
+  "items": [
+    "mekanism:enriched_refined_obsidian"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:oxygen_bucket",
+  "items": [
+    "mekanism:oxygen_bucket"
+  ]
+}

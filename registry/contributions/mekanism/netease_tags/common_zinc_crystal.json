@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:zinc_crystal",
+  "items": [
+    "mekanism:crystal_zinc"
+  ]
+}

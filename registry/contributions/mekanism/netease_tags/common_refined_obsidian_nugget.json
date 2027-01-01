@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:refined_obsidian_nugget",
+  "items": [
+    "mekanism:nugget_refined_obsidian"
+  ]
+}

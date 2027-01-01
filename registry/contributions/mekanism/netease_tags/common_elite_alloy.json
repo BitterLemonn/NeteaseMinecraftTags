@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:elite_alloy",
+  "items": [
+    "mekanism:alloy_reinforced"
+  ]
+}

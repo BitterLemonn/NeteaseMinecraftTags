@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bronze_ingot",
+  "items": [
+    "mekanism:ingot_bronze"
+  ]
+}

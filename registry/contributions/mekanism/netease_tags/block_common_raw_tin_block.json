@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:raw_tin_block",
+  "items": [
+    "mekanism:block_raw_tin"
+  ]
+}

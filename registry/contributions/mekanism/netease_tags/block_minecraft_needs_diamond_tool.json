@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "minecraft:needs_diamond_tool",
+  "items": [
+    "mekanism:block_refined_obsidian"
+  ]
+}

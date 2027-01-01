@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:osmium_clump",
+  "items": [
+    "mekanism:clump_osmium"
+  ]
+}

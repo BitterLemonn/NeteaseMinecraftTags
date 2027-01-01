@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "common:alloy",
+  "items": [
+    "mekanism:alloy_atomic",
+    "mekanism:alloy_infused",
+    "mekanism:alloy_reinforced"
+  ]
+}

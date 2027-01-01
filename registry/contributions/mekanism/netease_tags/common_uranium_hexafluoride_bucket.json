@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_hexafluoride_bucket",
+  "items": [
+    "mekanism:uranium_hexafluoride_bucket"
+  ]
+}

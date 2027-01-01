@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:elite_circuit",
+  "items": [
+    "mekanism:elite_control_circuit"
+  ]
+}

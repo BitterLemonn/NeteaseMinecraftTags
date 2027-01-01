@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:steam_bucket",
+  "items": [
+    "mekanism:steam_bucket"
+  ]
+}

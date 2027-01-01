@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:refined_obsidian_block",
+  "items": [
+    "mekanism:block_refined_obsidian"
+  ]
+}

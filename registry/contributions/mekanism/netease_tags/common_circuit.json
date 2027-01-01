@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:circuit",
+  "items": [
+    "mekanism:advanced_control_circuit",
+    "mekanism:basic_control_circuit",
+    "mekanism:elite_control_circuit",
+    "mekanism:ultimate_control_circuit"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_clump",
+  "items": [
+    "mekanism:clump_lead"
+  ]
+}

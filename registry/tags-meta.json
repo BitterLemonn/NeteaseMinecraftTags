@@ -28,6 +28,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:advanced_alloy",
+      "displayName": "高级合金",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:advanced_circuit",
+      "displayName": "高级控制电路",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:alloy",
+      "displayName": "通用合金",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:aluminum_dust",
       "displayName": "铝粉",
       "aliases": [],
@@ -134,6 +161,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:antimatter_pellet",
+      "displayName": "反物质球",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:armors",
+      "displayName": "护甲",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:basic_circuit",
+      "displayName": "基础控制电路",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bed",
       "displayName": "床",
       "aliases": [
@@ -165,6 +219,42 @@
       "displayName": "生物质碎屑",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bio_fuel",
+      "displayName": "生物燃料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:bio_fuel_block",
+      "displayName": "生物燃料块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bio_fuel_block",
+      "displayName": "生物燃料块",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bioethanol_bucket",
+      "displayName": "生物乙醇桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -270,6 +360,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:brine_bucket",
+      "displayName": "盐水桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:bronze_block",
+      "displayName": "青铜块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_block",
+      "displayName": "青铜块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bronze_dust",
       "displayName": "青铜粉",
       "aliases": [],
@@ -281,6 +398,15 @@
       "type": "item",
       "identifier": "common:bronze_ingot",
       "displayName": "青铜锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_nugget",
+      "displayName": "青铜粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -374,6 +500,42 @@
     },
     {
       "type": "item",
+      "identifier": "common:carbon_enriched",
+      "displayName": "富集碳",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:charcoal_block",
+      "displayName": "木炭块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:charcoal_block",
+      "displayName": "木炭块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:charcoal_dust",
+      "displayName": "木炭粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:chest",
       "displayName": "通用储物箱",
       "aliases": [
@@ -416,10 +578,55 @@
     },
     {
       "type": "item",
+      "identifier": "common:chlorine_bucket",
+      "displayName": "氯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:circuit",
+      "displayName": "控制电路",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:clump",
+      "displayName": "矿物碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:coal_dust",
+      "displayName": "煤粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:concrete_dust",
       "displayName": "混凝土粉堆",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:configurators",
+      "displayName": "配置工具",
+      "aliases": [],
+      "category": "工具·实用器具",
       "description": "",
       "status": "draft"
     },
@@ -433,6 +640,24 @@
       ],
       "category": "材料·金属与矿物",
       "description": "铜金属存储方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_clump",
+      "displayName": "铜碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_crystal",
+      "displayName": "铜晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -463,6 +688,15 @@
       "type": "item",
       "identifier": "common:copper_plate",
       "displayName": "铜板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_shard",
+      "displayName": "铜碎片",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -502,6 +736,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:crushed_raw_material",
+      "displayName": "粉碎粗矿",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:crying_obsidian",
       "displayName": "哭泣的黑曜石",
       "aliases": [
@@ -510,6 +753,15 @@
       ],
       "category": "建材·方块与装饰",
       "description": "哭泣的黑曜石方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:crystal",
+      "displayName": "矿物晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -549,6 +801,51 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:deepslate_ore",
+      "displayName": "深层矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:deepslate_ore",
+      "displayName": "深层矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:dense_ore",
+      "displayName": "高产矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dense_ore",
+      "displayName": "高产矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:deuterium_bucket",
+      "displayName": "氘桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:diamond",
       "displayName": "钻石",
@@ -562,6 +859,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:diamond_dust",
+      "displayName": "钻石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:diamond_enriched",
+      "displayName": "富集钻石",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:dirt",
       "displayName": "通用泥土",
       "aliases": [
@@ -571,6 +886,114 @@
       ],
       "category": "建材·方块与装饰",
       "description": "泥土、砂土、灰化土、草方块、泥巴、菌丝、苔藓块等土质方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_copper_dust",
+      "displayName": "污浊铜粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_dust",
+      "displayName": "污浊粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_gold_dust",
+      "displayName": "污浊金粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_iron_dust",
+      "displayName": "污浊铁粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_lead_dust",
+      "displayName": "污浊铅粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_osmium_dust",
+      "displayName": "污浊锇粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_platinum_dust",
+      "displayName": "污浊铂粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_sculk_dust",
+      "displayName": "污浊幽匿粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_tin_dust",
+      "displayName": "污浊锡粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_uranium_dust",
+      "displayName": "污浊铀粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_volcanite_dust",
+      "displayName": "污浊燧炎粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dirty_zinc_dust",
+      "displayName": "污浊锌粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -616,6 +1039,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:elite_alloy",
+      "displayName": "精英合金",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:elite_circuit",
+      "displayName": "精英控制电路",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:emerald",
       "displayName": "绿宝石",
       "aliases": [
@@ -636,6 +1077,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "绿宝石研磨制成的粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enchantables",
+      "displayName": "可附魔物品",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
       "status": "draft"
     },
     {
@@ -716,6 +1166,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:enriched_material",
+      "displayName": "富集材料",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ethene_bucket",
+      "displayName": "液态乙烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:evil_undead_dust",
       "displayName": "恶灵粉",
       "aliases": [],
@@ -763,6 +1231,87 @@
       "category": "食材·谷物面点",
       "description": "各类谷物研磨而成的通用面粉原料。",
       "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "common:fluorite_block",
+      "displayName": "氟石块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fluorite_block",
+      "displayName": "氟石块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fluorite_dust",
+      "displayName": "氟石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fluorite_gem",
+      "displayName": "氟石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:fluorite_ore",
+      "displayName": "氟石矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fluorite_ore",
+      "displayName": "氟石矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:fuel",
+      "displayName": "燃料",
+      "aliases": [],
+      "category": "方块·燃料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fuel",
+      "displayName": "燃料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fusion_fuel_bucket",
+      "displayName": "液态氘氚燃料桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -817,6 +1366,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:gold_clump",
+      "displayName": "金碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gold_crystal",
+      "displayName": "金晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:gold_dust",
       "displayName": "金粉",
       "aliases": [
@@ -825,6 +1392,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "跨模组通用金矿/金锭研磨粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gold_enriched",
+      "displayName": "富集金",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -843,6 +1419,15 @@
       "type": "item",
       "identifier": "common:gold_plate",
       "displayName": "金板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gold_shard",
+      "displayName": "金碎片",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -892,6 +1477,51 @@
       "displayName": "聚乙烯板",
       "aliases": [],
       "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:heavy_water_bucket",
+      "displayName": "重水桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hidden_from_recipe_viewers",
+      "displayName": "配方查看器隐藏物品",
+      "aliases": [],
+      "category": "配方·展示",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hydrofluoric_acid_bucket",
+      "displayName": "液态氢氟酸桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hydrogen_bucket",
+      "displayName": "氢桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hydrogen_chloride_bucket",
+      "displayName": "液态氯化氢桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -1064,6 +1694,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:iron_clump",
+      "displayName": "铁碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_crystal",
+      "displayName": "铁晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:iron_dust",
       "displayName": "铁粉",
       "aliases": [
@@ -1120,6 +1768,15 @@
       "type": "item",
       "identifier": "common:iron_plate",
       "displayName": "铁板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_shard",
+      "displayName": "铁碎片",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1198,6 +1855,42 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:lead_block",
+      "displayName": "铅块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_block",
+      "displayName": "铅块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_clump",
+      "displayName": "铅碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_crystal",
+      "displayName": "铅晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:lead_dust",
       "displayName": "铅粉",
@@ -1217,6 +1910,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:lead_nugget",
+      "displayName": "铅粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:lead_ore",
+      "displayName": "铅矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_ore",
+      "displayName": "铅矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:lead_oxide_dust",
       "displayName": "氧化铅粉",
       "aliases": [],
@@ -1228,6 +1948,15 @@
       "type": "item",
       "identifier": "common:lead_plate",
       "displayName": "铅板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_shard",
+      "displayName": "铅碎片",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1293,6 +2022,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:lithium_bucket",
+      "displayName": "液态锂桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lithium_dust",
+      "displayName": "锂粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:magma",
       "displayName": "岩浆块",
       "aliases": [
@@ -1334,6 +2081,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:mekasuit_hud_renderer",
+      "displayName": "MekaSuit 抬头显示装备",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:metal_ingot",
       "displayName": "通用金属锭",
       "aliases": [
@@ -1348,6 +2104,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:metal_nugget",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:milk_bucket",
       "displayName": "奶桶",
       "aliases": [
@@ -1358,6 +2123,15 @@
       ],
       "category": "食材·烘焙与乳品",
       "description": "可用于烘焙、饮用或清除效果的奶桶物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:muffling_center",
+      "displayName": "降噪升级中心材料",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1480,6 +2254,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:nutritional_paste_bucket",
+      "displayName": "营养糊剂桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:obsidian_dust",
       "displayName": "黑曜石粉",
       "aliases": [
@@ -1506,6 +2289,114 @@
     },
     {
       "type": "item",
+      "identifier": "common:ore",
+      "displayName": "通用矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:osmium_block",
+      "displayName": "锇块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_block",
+      "displayName": "锇块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_clump",
+      "displayName": "锇碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_crystal",
+      "displayName": "锇晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_dust",
+      "displayName": "锇粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_ingot",
+      "displayName": "锇锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_nugget",
+      "displayName": "锇粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:osmium_ore",
+      "displayName": "锇矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_ore",
+      "displayName": "锇矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:osmium_shard",
+      "displayName": "锇碎片",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:oxygen_bucket",
+      "displayName": "氧桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:packed_ice_dust",
       "displayName": "浮冰粉",
       "aliases": [
@@ -1528,6 +2419,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:pellet",
+      "displayName": "材料球",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:personal_storage",
+      "displayName": "私人储物容器",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:pie",
       "displayName": "派类点心",
       "aliases": [
@@ -1537,6 +2446,33 @@
       ],
       "category": "食材·烘焙与乳品",
       "description": "各类烘焙派点心食物。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:plastic_rod",
+      "displayName": "塑料棒",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_clump",
+      "displayName": "铂碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_crystal",
+      "displayName": "铂晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1568,6 +2504,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:platinum_shard",
+      "displayName": "铂碎片",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:platinum_stick",
       "displayName": "铂棒",
       "aliases": [],
@@ -1577,8 +2522,26 @@
     },
     {
       "type": "item",
+      "identifier": "common:plutonium_pellet",
+      "displayName": "钚球",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:polished_diamond",
       "displayName": "精制钻石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:polonium_pellet",
+      "displayName": "钋球",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1649,6 +2612,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:quartz_dust",
+      "displayName": "石英粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:raw_aluminum",
       "displayName": "粗铝",
       "aliases": [],
@@ -1703,6 +2675,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_lead_block",
+      "displayName": "粗铅块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_lead_block",
+      "displayName": "粗铅块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:raw_material",
       "displayName": "通用粗矿",
@@ -1719,6 +2709,33 @@
       "type": "item",
       "identifier": "common:raw_nickel",
       "displayName": "粗镍",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_osmium",
+      "displayName": "粗锇",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:raw_osmium_block",
+      "displayName": "粗锇块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_osmium_block",
+      "displayName": "粗锇块",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1797,6 +2814,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:raw_tin_block",
+      "displayName": "粗锡块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_tin_block",
+      "displayName": "粗锡块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:raw_titanium",
       "displayName": "粗钛",
@@ -1809,6 +2844,24 @@
       "type": "item",
       "identifier": "common:raw_uranium",
       "displayName": "粗铀",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:raw_uranium_block",
+      "displayName": "粗铀块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_uranium_block",
+      "displayName": "粗铀块",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1842,8 +2895,107 @@
     },
     {
       "type": "item",
+      "identifier": "common:redstone_enriched",
+      "displayName": "富集红石",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:refined_glowstone_block",
+      "displayName": "强化荧石块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_glowstone_block",
+      "displayName": "强化荧石块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_glowstone_ingot",
+      "displayName": "强化荧石锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_glowstone_nugget",
+      "displayName": "强化荧石粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:refined_iron_ingot",
       "displayName": "精锻铁锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:refined_obsidian_block",
+      "displayName": "强化黑曜石块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_obsidian_block",
+      "displayName": "强化黑曜石块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_obsidian_dust",
+      "displayName": "强化黑曜石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_obsidian_enriched",
+      "displayName": "富集强化黑曜石",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_obsidian_ingot",
+      "displayName": "强化黑曜石锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_obsidian_nugget",
+      "displayName": "强化黑曜石粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1879,6 +3031,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:rod",
+      "displayName": "高密度聚乙烯棍",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:rubber",
       "displayName": "粗橡胶",
       "aliases": [],
@@ -1892,6 +3053,15 @@
       "displayName": "盐",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:salt_dust",
+      "displayName": "盐粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
       "description": "",
       "status": "draft"
     },
@@ -1918,6 +3088,42 @@
     },
     {
       "type": "item",
+      "identifier": "common:sculk_clump",
+      "displayName": "幽匿碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sculk_crystal",
+      "displayName": "幽匿晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sculk_dust",
+      "displayName": "幽匿粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sculk_shard",
+      "displayName": "幽匿碎片",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:seed",
       "displayName": "通用种子",
       "aliases": [
@@ -1929,6 +3135,15 @@
       "category": "农林·种子植物",
       "description": "可用于喂食鸡禽、榨油或农作物培育的通用种子集合。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:shard",
+      "displayName": "矿物碎片",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -2036,6 +3251,24 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:singular_ore",
+      "displayName": "单产矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:singular_ore",
+      "displayName": "单产矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:skyblue_plate",
       "displayName": "蔚蓝板",
@@ -2085,6 +3318,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:sodium_bucket",
+      "displayName": "液态钠桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:soldering_ingot",
       "displayName": "焊锡锭",
       "aliases": [],
@@ -2107,6 +3349,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:steam_bucket",
+      "displayName": "蒸汽桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:steel_block",
+      "displayName": "钢块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_block",
+      "displayName": "钢块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:steel_dust",
       "displayName": "钢粉",
       "aliases": [],
@@ -2118,6 +3387,15 @@
       "type": "item",
       "identifier": "common:steel_ingot",
       "displayName": "钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_nugget",
+      "displayName": "钢粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2167,6 +3445,42 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:stone_ore",
+      "displayName": "石质矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:stone_ore",
+      "displayName": "石质矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:storage_block",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:storage_block",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:string",
       "displayName": "线",
@@ -2177,6 +3491,42 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "线类纺织与合成材料。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfur_dioxide_bucket",
+      "displayName": "液态二氧化硫桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfur_dust",
+      "displayName": "硫粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfur_trioxide_bucket",
+      "displayName": "液态三氧化硫桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfuric_acid_bucket",
+      "displayName": "硫酸桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2208,10 +3558,64 @@
     },
     {
       "type": "item",
+      "identifier": "common:superheated_sodium_bucket",
+      "displayName": "液态过热钠桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:tin_block",
+      "displayName": "锡块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_block",
+      "displayName": "锡块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_clump",
+      "displayName": "锡碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_crystal",
+      "displayName": "锡晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:tin_dust",
       "displayName": "锡粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_enriched",
+      "displayName": "富集锡",
+      "aliases": [],
+      "category": "材料·工业元件",
       "description": "",
       "status": "draft"
     },
@@ -2226,8 +3630,44 @@
     },
     {
       "type": "item",
+      "identifier": "common:tin_nugget",
+      "displayName": "锡粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:tin_ore",
+      "displayName": "锡矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_ore",
+      "displayName": "锡矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:tin_plate",
       "displayName": "锡板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_shard",
+      "displayName": "锡碎片",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2293,6 +3733,60 @@
     },
     {
       "type": "item",
+      "identifier": "common:tools",
+      "displayName": "工具",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tools_mining_tool",
+      "displayName": "挖掘工具",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tools_wrench",
+      "displayName": "扳手",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tritium_bucket",
+      "displayName": "氚桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ultimate_alloy",
+      "displayName": "终极合金",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ultimate_circuit",
+      "displayName": "终极控制电路",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:ultraheatinum_ingot",
       "displayName": "耐热锭",
       "aliases": [],
@@ -2320,10 +3814,118 @@
     },
     {
       "type": "item",
+      "identifier": "common:unit",
+      "displayName": "装备模块单元",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:uranium_block",
+      "displayName": "铀块",
+      "aliases": [],
+      "category": "方块·金属与存储块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_block",
+      "displayName": "铀块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_clump",
+      "displayName": "铀碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_crystal",
+      "displayName": "铀晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:uranium_dust",
       "displayName": "铀粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_hexafluoride_bucket",
+      "displayName": "液态六氟化铀桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_ingot",
+      "displayName": "铀锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_nugget",
+      "displayName": "铀粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:uranium_ore",
+      "displayName": "铀矿石",
+      "aliases": [],
+      "category": "方块·矿物地质",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_ore",
+      "displayName": "铀矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_oxide_bucket",
+      "displayName": "液态氧化铀桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:uranium_shard",
+      "displayName": "铀碎片",
+      "aliases": [],
+      "category": "材料·金属与矿物",
       "description": "",
       "status": "draft"
     },
@@ -2341,6 +3943,42 @@
       "category": "食材·蔬果菌菇",
       "description": "通用蔬菜聚合标签，默认嵌套番茄、生菜、辣椒标签并收录原版胡萝卜、马铃薯、甜菜根。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:volcanite_clump",
+      "displayName": "燧炎碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:volcanite_crystal",
+      "displayName": "燧炎晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:volcanite_dust",
+      "displayName": "燧炎粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:volcanite_shard",
+      "displayName": "燧炎碎片",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -2383,6 +4021,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:wood_dust",
+      "displayName": "木粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:wooden_chest",
       "displayName": "木质箱子",
       "aliases": [
@@ -2405,6 +4052,42 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "黄色系染料物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:zinc_clump",
+      "displayName": "锌碎块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:zinc_crystal",
+      "displayName": "锌晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:zinc_dust",
+      "displayName": "锌粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:zinc_shard",
+      "displayName": "锌碎片",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2579,6 +4262,24 @@
       "category": "原版物品·交通与装饰",
       "description": "基岩版原生旗帜物品标签（minecraft:banner）。",
       "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "minecraft:beacon_base_blocks",
+      "displayName": "信标基座方块",
+      "aliases": [],
+      "category": "方块·结构与交互",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "minecraft:beacon_payment_items",
+      "displayName": "信标激活材料",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "通用机械行为包在物品组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -2798,6 +4499,15 @@
       "category": "原版物品·盔甲与等级",
       "description": "标记金质材质等级的工具、武器与护甲装备。",
       "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "minecraft:guarded_by_piglins",
+      "displayName": "猪灵守卫的方块",
+      "aliases": [],
+      "category": "方块·结构与交互",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -3278,6 +4988,24 @@
       "status": "verified"
     },
     {
+      "type": "block",
+      "identifier": "minecraft:mineable_pickaxe",
+      "displayName": "适合用镐挖掘的方块",
+      "aliases": [],
+      "category": "方块·工具挖掘",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "minecraft:mineable_shovel",
+      "displayName": "适合用锹挖掘的方块",
+      "aliases": [],
+      "category": "方块·工具挖掘",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "minecraft:mushrooms_for_stew",
       "displayName": "炖蘑菇煲原料",
@@ -3316,6 +5044,24 @@
       "status": "verified"
     },
     {
+      "type": "block",
+      "identifier": "minecraft:needs_diamond_tool",
+      "displayName": "需要钻石工具的方块",
+      "aliases": [],
+      "category": "方块·工具挖掘",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "minecraft:needs_stone_tool",
+      "displayName": "需要石质工具的方块",
+      "aliases": [],
+      "category": "方块·工具挖掘",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "minecraft:netherite_tier",
       "displayName": "下界合金装备等级",
@@ -3328,6 +5074,24 @@
       "category": "原版物品·盔甲与等级",
       "description": "标记下界合金材质等级的工具、武器与护甲装备。",
       "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "minecraft:overworld_carver_replaceables",
+      "displayName": "主世界地形雕刻可替换方块",
+      "aliases": [],
+      "category": "方块·结构与交互",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "minecraft:piglin_loved",
+      "displayName": "猪灵喜爱的物品",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "通用机械行为包在物品组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -3367,6 +5131,15 @@
       "category": "原版物品·交通与装饰",
       "description": "基岩版原生全木种告示牌与悬挂式告示牌物品集合。",
       "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "minecraft:snaps_goat_horn",
+      "displayName": "能撞落山羊角的方块",
+      "aliases": [],
+      "category": "方块·结构与交互",
+      "description": "通用机械行为包在方块组件中声明的标签，不代表基岩版原生标签清单。",
+      "status": "draft"
     },
     {
       "type": "item",

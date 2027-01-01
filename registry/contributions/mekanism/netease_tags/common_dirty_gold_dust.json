@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:dirty_gold_dust",
+  "items": [
+    "mekanism:dirty_dust_gold"
+  ]
+}

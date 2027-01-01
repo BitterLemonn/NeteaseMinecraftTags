@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:fusion_fuel_bucket",
+  "items": [
+    "mekanismgenerators:fusion_fuel_bucket"
+  ]
+}

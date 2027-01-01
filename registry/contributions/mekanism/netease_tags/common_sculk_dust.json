@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sculk_dust",
+  "items": [
+    "mekanism:dust_sculk"
+  ]
+}

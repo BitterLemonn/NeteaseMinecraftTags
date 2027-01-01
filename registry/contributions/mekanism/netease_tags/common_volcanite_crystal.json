@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:volcanite_crystal",
+  "items": [
+    "mekanism:crystal_volcanite"
+  ]
+}

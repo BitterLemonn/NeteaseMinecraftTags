@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:tools_mining_tool",
+  "items": [
+    "mekanism:atomic_disassembler",
+    "mekanism:meka_tool"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "common:enriched_material",
+  "items": [
+    "mekanism:enriched_carbon",
+    "mekanism:enriched_diamond",
+    "mekanism:enriched_gold",
+    "mekanism:enriched_redstone",
+    "mekanism:enriched_refined_obsidian",
+    "mekanism:enriched_tin"
+  ]
+}

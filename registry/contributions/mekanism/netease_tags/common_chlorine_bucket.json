@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:chlorine_bucket",
+  "items": [
+    "mekanism:chlorine_bucket"
+  ]
+}

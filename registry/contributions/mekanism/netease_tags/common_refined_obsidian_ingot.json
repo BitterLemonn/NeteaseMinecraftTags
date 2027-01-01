@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:refined_obsidian_ingot",
+  "items": [
+    "mekanism:ingot_refined_obsidian"
+  ]
+}

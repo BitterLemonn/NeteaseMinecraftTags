@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_ore",
+  "items": [
+    "mekanism:deepslate_uranium_ore",
+    "mekanism:uranium_ore"
+  ]
+}

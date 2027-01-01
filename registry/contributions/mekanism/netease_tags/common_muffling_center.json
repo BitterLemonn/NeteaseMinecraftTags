@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:muffling_center",
+  "items": [
+    "mekanism:fluorite_gem",
+    "mekanism:ingot_lead",
+    "mekanism:ingot_osmium",
+    "mekanism:ingot_tin"
+  ]
+}

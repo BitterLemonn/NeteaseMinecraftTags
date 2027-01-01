@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:fluorite_gem",
+  "items": [
+    "mekanism:fluorite_gem"
+  ]
+}

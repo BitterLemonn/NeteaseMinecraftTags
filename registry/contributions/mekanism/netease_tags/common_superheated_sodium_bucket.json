@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:superheated_sodium_bucket",
+  "items": [
+    "mekanism:superheated_sodium_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sulfur_trioxide_bucket",
+  "items": [
+    "mekanism:sulfur_trioxide_bucket"
+  ]
+}

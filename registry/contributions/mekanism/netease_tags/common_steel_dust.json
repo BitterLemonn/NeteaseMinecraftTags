@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:steel_dust",
+  "items": [
+    "mekanism:dust_steel"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hydrofluoric_acid_bucket",
+  "items": [
+    "mekanism:hydrofluoric_acid_bucket"
+  ]
+}

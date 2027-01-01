@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lithium_dust",
+  "items": [
+    "mekanism:dust_lithium"
+  ]
+}
