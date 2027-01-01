@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:gear",
+  "items": [
+    "enderio:gear_darksteel",
+    "enderio:gear_energized",
+    "enderio:gear_iron",
+    "enderio:gear_vibrant"
+  ]
+}

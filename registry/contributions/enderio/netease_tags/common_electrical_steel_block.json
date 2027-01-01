@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:electrical_steel_block",
+  "items": [
+    "enderio:block_electrical_steel"
+  ]
+}

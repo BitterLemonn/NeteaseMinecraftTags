@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:vibrant_alloy_nugget",
+  "items": [
+    "enderio:nugget_vibrant_alloy"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:grains_of_vibrancy_dust",
+  "items": [
+    "enderio:vibrant_powder"
+  ]
+}

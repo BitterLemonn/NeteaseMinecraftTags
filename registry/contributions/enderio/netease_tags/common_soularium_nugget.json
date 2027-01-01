@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:soularium_nugget",
+  "items": [
+    "enderio:nugget_soularium"
+  ]
+}

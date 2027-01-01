@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:construction_alloy_nugget",
+  "items": [
+    "enderio:nugget_construction_alloy"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:experience_bucket",
+  "items": [
+    "enderio:modern_xp_juice_bucket"
+  ]
+}

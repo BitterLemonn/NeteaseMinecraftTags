@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:cloud_seed_concentrated_bucket",
+  "items": [
+    "enderio:bucket_cloud_seed_concentrated",
+    "enderio:modern_cloud_seed_concentrated_bucket"
+  ]
+}

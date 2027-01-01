@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ender_crystal_gem",
+  "items": [
+    "enderio:ender_crystal"
+  ]
+}

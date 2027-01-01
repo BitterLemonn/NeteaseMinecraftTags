@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:redstone_alloy_nugget",
+  "items": [
+    "enderio:nugget_redstone_alloy"
+  ]
+}

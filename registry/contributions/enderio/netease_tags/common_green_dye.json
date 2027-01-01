@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:green_dye",
+  "items": [
+    "enderio:organic_green_dye"
+  ]
+}

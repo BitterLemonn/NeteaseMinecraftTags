@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:liquid_darkness_bucket",
+  "items": [
+    "enderio:modern_liquid_darkness_bucket"
+  ]
+}

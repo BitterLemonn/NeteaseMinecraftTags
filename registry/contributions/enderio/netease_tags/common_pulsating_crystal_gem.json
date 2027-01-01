@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:pulsating_crystal_gem",
+  "items": [
+    "enderio:pulsating_crystal"
+  ]
+}

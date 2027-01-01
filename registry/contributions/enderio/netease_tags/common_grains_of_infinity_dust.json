@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:grains_of_infinity_dust",
+  "items": [
+    "enderio:powder_infinity"
+  ]
+}

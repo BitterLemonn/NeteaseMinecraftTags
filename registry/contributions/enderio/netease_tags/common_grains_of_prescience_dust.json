@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:grains_of_prescience_dust",
+  "items": [
+    "enderio:precient_powder"
+  ]
+}

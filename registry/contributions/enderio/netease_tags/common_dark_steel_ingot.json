@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:dark_steel_ingot",
+  "items": [
+    "enderio:ingot_dark_steel"
+  ]
+}

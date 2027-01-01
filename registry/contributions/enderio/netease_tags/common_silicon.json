@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:silicon",
+  "items": [
+    "enderio:silicon"
+  ]
+}
