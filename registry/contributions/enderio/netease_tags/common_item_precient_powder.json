@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_precient_powder",
+  "items": [
+    "enderio:precient_powder"
+  ]
+}

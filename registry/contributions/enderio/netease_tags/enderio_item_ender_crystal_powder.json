@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:item_ender_crystal_powder",
+  "items": [
+    "enderio:ender_crystal_powder"
+  ]
+}

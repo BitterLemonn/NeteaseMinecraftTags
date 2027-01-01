@@ -1,0 +1,23 @@
+{
+  "type": "item",
+  "identifier": "enderio:recolor_holy_dark_fused_glass",
+  "items": [
+    "enderio:modern_clear_glass_dp",
+    "enderio:modern_clear_glass_dp_black",
+    "enderio:modern_clear_glass_dp_blue",
+    "enderio:modern_clear_glass_dp_brown",
+    "enderio:modern_clear_glass_dp_cyan",
+    "enderio:modern_clear_glass_dp_gray",
+    "enderio:modern_clear_glass_dp_green",
+    "enderio:modern_clear_glass_dp_light_blue",
+    "enderio:modern_clear_glass_dp_light_gray",
+    "enderio:modern_clear_glass_dp_lime",
+    "enderio:modern_clear_glass_dp_magenta",
+    "enderio:modern_clear_glass_dp_orange",
+    "enderio:modern_clear_glass_dp_pink",
+    "enderio:modern_clear_glass_dp_purple",
+    "enderio:modern_clear_glass_dp_red",
+    "enderio:modern_clear_glass_dp_white",
+    "enderio:modern_clear_glass_dp_yellow"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:gear_dark",
+  "items": [
+    "enderio:gear_darksteel"
+  ]
+}

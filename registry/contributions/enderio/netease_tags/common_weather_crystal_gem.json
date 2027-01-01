@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:weather_crystal_gem",
+  "items": [
+    "enderio:weather_crystal"
+  ]
+}

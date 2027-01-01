@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:compressed1x_dust_bedrock",
+  "items": [
+    "enderio:block_infinity"
+  ]
+}

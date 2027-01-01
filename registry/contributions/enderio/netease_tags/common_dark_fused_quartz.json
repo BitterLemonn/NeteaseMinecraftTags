@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:dark_fused_quartz",
+  "items": [
+    "enderio:modern_fused_quartz_d",
+    "enderio:modern_fused_quartz_d_black",
+    "enderio:modern_fused_quartz_d_blue",
+    "enderio:modern_fused_quartz_d_brown",
+    "enderio:modern_fused_quartz_d_cyan",
+    "enderio:modern_fused_quartz_d_gray",
+    "enderio:modern_fused_quartz_d_green",
+    "enderio:modern_fused_quartz_d_light_blue",
+    "enderio:modern_fused_quartz_d_light_gray",
+    "enderio:modern_fused_quartz_d_lime",
+    "enderio:modern_fused_quartz_d_magenta",
+    "enderio:modern_fused_quartz_d_orange",
+    "enderio:modern_fused_quartz_d_pink",
+    "enderio:modern_fused_quartz_d_purple",
+    "enderio:modern_fused_quartz_d_red",
+    "enderio:modern_fused_quartz_d_yellow"
+  ]
+}

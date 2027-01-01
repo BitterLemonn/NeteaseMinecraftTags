@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:item_infinity_rod",
+  "items": [
+    "enderio:infinity_rod"
+  ]
+}

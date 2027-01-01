@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:redstone_alloy_ingot",
+  "items": [
+    "enderio:ingot_redstone_alloy"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tool_shears",
+  "items": [
+    "enderio:item_dark_steel_shears"
+  ]
+}

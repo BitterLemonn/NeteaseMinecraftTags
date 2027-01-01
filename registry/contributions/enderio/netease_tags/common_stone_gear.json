@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:stone_gear",
+  "items": [
+    "enderio:gear_stone"
+  ]
+}

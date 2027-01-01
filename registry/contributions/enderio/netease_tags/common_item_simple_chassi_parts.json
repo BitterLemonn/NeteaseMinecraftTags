@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_simple_chassi_parts",
+  "items": [
+    "enderio:simple_chassi_parts"
+  ]
+}

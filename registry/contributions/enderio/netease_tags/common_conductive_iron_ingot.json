@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:conductive_iron_ingot",
+  "items": [
+    "enderio:modern_conductive_alloy_ingot"
+  ]
+}

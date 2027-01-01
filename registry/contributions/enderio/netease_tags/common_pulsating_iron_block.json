@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:pulsating_iron_block",
+  "items": [
+    "enderio:modern_pulsating_alloy_block"
+  ]
+}

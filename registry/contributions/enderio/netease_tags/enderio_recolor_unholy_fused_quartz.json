@@ -1,0 +1,23 @@
+{
+  "type": "item",
+  "identifier": "enderio:recolor_unholy_fused_quartz",
+  "items": [
+    "enderio:modern_fused_quartz_m",
+    "enderio:modern_fused_quartz_m_black",
+    "enderio:modern_fused_quartz_m_blue",
+    "enderio:modern_fused_quartz_m_brown",
+    "enderio:modern_fused_quartz_m_cyan",
+    "enderio:modern_fused_quartz_m_gray",
+    "enderio:modern_fused_quartz_m_green",
+    "enderio:modern_fused_quartz_m_light_blue",
+    "enderio:modern_fused_quartz_m_light_gray",
+    "enderio:modern_fused_quartz_m_lime",
+    "enderio:modern_fused_quartz_m_magenta",
+    "enderio:modern_fused_quartz_m_orange",
+    "enderio:modern_fused_quartz_m_pink",
+    "enderio:modern_fused_quartz_m_purple",
+    "enderio:modern_fused_quartz_m_red",
+    "enderio:modern_fused_quartz_m_white",
+    "enderio:modern_fused_quartz_m_yellow"
+  ]
+}

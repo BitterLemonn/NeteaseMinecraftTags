@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ball_end_steel",
+  "items": [
+    "enderio:ball_end_steel"
+  ]
+}

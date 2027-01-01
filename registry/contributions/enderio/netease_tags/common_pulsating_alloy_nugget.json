@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:pulsating_alloy_nugget",
+  "items": [
+    "enderio:nugget_pulsating_iron"
+  ]
+}

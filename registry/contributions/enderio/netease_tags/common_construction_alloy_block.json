@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:construction_alloy_block",
+  "items": [
+    "enderio:block_construction_alloy"
+  ]
+}

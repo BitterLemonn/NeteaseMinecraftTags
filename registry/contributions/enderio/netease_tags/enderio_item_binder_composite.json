@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:item_binder_composite",
+  "items": [
+    "enderio:binder_composite"
+  ]
+}

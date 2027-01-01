@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:block_glass_hardened_white",
+  "items": [
+    "enderio:modern_fused_quartz"
+  ]
+}

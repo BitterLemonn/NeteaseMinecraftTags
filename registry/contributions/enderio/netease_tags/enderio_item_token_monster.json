@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:item_token_monster",
+  "items": [
+    "enderio:token_monster"
+  ]
+}

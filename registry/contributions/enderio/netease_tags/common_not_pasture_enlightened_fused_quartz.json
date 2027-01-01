@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:not_pasture_enlightened_fused_quartz",
+  "items": [
+    "enderio:modern_fused_quartz_ena",
+    "enderio:modern_fused_quartz_ena_black",
+    "enderio:modern_fused_quartz_ena_blue",
+    "enderio:modern_fused_quartz_ena_brown",
+    "enderio:modern_fused_quartz_ena_cyan",
+    "enderio:modern_fused_quartz_ena_gray",
+    "enderio:modern_fused_quartz_ena_green",
+    "enderio:modern_fused_quartz_ena_light_blue",
+    "enderio:modern_fused_quartz_ena_light_gray",
+    "enderio:modern_fused_quartz_ena_lime",
+    "enderio:modern_fused_quartz_ena_magenta",
+    "enderio:modern_fused_quartz_ena_orange",
+    "enderio:modern_fused_quartz_ena_pink",
+    "enderio:modern_fused_quartz_ena_purple",
+    "enderio:modern_fused_quartz_ena_red",
+    "enderio:modern_fused_quartz_ena_yellow"
+  ]
+}

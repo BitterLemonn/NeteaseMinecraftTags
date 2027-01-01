@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:item_confusing_dust",
+  "items": [
+    "enderio:confusing_dust"
+  ]
+}

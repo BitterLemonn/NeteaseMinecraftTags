@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iron_infinity_gear",
+  "items": [
+    "enderio:gear_iron"
+  ]
+}

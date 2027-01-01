@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:holy_enlightened_fused_glass",
+  "items": [
+    "enderio:modern_clear_glass_ep",
+    "enderio:modern_clear_glass_ep_black",
+    "enderio:modern_clear_glass_ep_blue",
+    "enderio:modern_clear_glass_ep_brown",
+    "enderio:modern_clear_glass_ep_cyan",
+    "enderio:modern_clear_glass_ep_gray",
+    "enderio:modern_clear_glass_ep_green",
+    "enderio:modern_clear_glass_ep_light_blue",
+    "enderio:modern_clear_glass_ep_light_gray",
+    "enderio:modern_clear_glass_ep_lime",
+    "enderio:modern_clear_glass_ep_magenta",
+    "enderio:modern_clear_glass_ep_orange",
+    "enderio:modern_clear_glass_ep_pink",
+    "enderio:modern_clear_glass_ep_purple",
+    "enderio:modern_clear_glass_ep_red",
+    "enderio:modern_clear_glass_ep_yellow"
+  ]
+}

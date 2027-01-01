@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:wood_gear",
+  "items": [
+    "enderio:gear_wood"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:dye_enhanced_machine",
+  "items": [
+    "enderio:enhanced_machine_dye"
+  ]
+}

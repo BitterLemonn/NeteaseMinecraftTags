@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:skull_ender_resonator",
+  "items": [
+    "enderio:skull_ender_resonator"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:item_weather_crystal",
+  "items": [
+    "enderio:weather_crystal"
+  ]
+}

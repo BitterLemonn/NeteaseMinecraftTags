@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:block_glass_black",
+  "items": [
+    "enderio:modern_clear_glass_black"
+  ]
+}

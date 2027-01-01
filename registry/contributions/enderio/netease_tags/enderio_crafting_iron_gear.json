@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:crafting_iron_gear",
+  "items": [
+    "enderio:gear_iron"
+  ]
+}

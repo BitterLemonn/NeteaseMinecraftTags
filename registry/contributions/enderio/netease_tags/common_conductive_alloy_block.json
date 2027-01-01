@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:conductive_alloy_block",
+  "items": [
+    "enderio:modern_conductive_alloy_block"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:nugget_enderpearl",
+  "items": [
+    "enderio:powder_ender"
+  ]
+}

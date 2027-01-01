@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:not_pasture_dark_fused_glass",
+  "items": [
+    "enderio:modern_clear_glass_dna",
+    "enderio:modern_clear_glass_dna_black",
+    "enderio:modern_clear_glass_dna_blue",
+    "enderio:modern_clear_glass_dna_brown",
+    "enderio:modern_clear_glass_dna_cyan",
+    "enderio:modern_clear_glass_dna_gray",
+    "enderio:modern_clear_glass_dna_green",
+    "enderio:modern_clear_glass_dna_light_blue",
+    "enderio:modern_clear_glass_dna_light_gray",
+    "enderio:modern_clear_glass_dna_lime",
+    "enderio:modern_clear_glass_dna_magenta",
+    "enderio:modern_clear_glass_dna_orange",
+    "enderio:modern_clear_glass_dna_pink",
+    "enderio:modern_clear_glass_dna_purple",
+    "enderio:modern_clear_glass_dna_red",
+    "enderio:modern_clear_glass_dna_yellow"
+  ]
+}

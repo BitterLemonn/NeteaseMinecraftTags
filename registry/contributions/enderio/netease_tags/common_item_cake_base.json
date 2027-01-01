@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_cake_base",
+  "items": [
+    "enderio:cake_base"
+  ]
+}

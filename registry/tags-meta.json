@@ -134,6 +134,96 @@
     },
     {
       "type": "item",
+      "identifier": "common:ball_conductive_iron",
+      "displayName": "导电合金磨珠",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_construction_alloy",
+      "displayName": "铁合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_dark_steel",
+      "displayName": "玄钢研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_electrical_steel",
+      "displayName": "电工钢研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_end_steel",
+      "displayName": "末地钢研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_energetic_alloy",
+      "displayName": "充能合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_pulsating_iron",
+      "displayName": "脉冲铁研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_redstone_alloy",
+      "displayName": "红石合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_soularium",
+      "displayName": "魂金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ball_vibrant_alloy",
+      "displayName": "振动合金磨珠",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bed",
       "displayName": "床",
       "aliases": [
@@ -143,6 +233,15 @@
       ],
       "category": "建材·方块与装饰",
       "description": "各类颜色的床物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bedrock_dust",
+      "displayName": "无限粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -165,6 +264,15 @@
       "displayName": "生物质碎屑",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:black_dye",
+      "displayName": "黑色染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
       "description": "",
       "status": "draft"
     },
@@ -203,6 +311,321 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "烈焰棒材料与燃料。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass",
+      "displayName": "玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_black",
+      "displayName": "黑色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_blue",
+      "displayName": "蓝色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_brown",
+      "displayName": "棕色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_colorless",
+      "displayName": "无色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_cyan",
+      "displayName": "青色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_gray",
+      "displayName": "灰色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_green",
+      "displayName": "绿色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened",
+      "displayName": "硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_black",
+      "displayName": "黑色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_blue",
+      "displayName": "蓝色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_brown",
+      "displayName": "棕色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_cyan",
+      "displayName": "青色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_gray",
+      "displayName": "灰色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_green",
+      "displayName": "绿色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_light_blue",
+      "displayName": "淡蓝色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_light_gray",
+      "displayName": "淡灰色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_lime",
+      "displayName": "黄绿色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_magenta",
+      "displayName": "品红色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_orange",
+      "displayName": "橙色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_pink",
+      "displayName": "粉红色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_purple",
+      "displayName": "紫色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_red",
+      "displayName": "红色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_white",
+      "displayName": "白色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_hardened_yellow",
+      "displayName": "黄色硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_light_blue",
+      "displayName": "淡蓝色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_light_gray",
+      "displayName": "淡灰色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_lime",
+      "displayName": "黄绿色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_magenta",
+      "displayName": "品红色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_orange",
+      "displayName": "橙色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_pink",
+      "displayName": "粉红色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_purple",
+      "displayName": "紫色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_red",
+      "displayName": "红色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_white",
+      "displayName": "白色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:block_glass_yellow",
+      "displayName": "黄色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
       "status": "draft"
     },
     {
@@ -270,6 +693,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:brick_nether_glazed_ingot",
+      "displayName": "上釉下界砖",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bronze_dust",
       "displayName": "青铜粉",
       "aliases": [],
@@ -301,6 +733,15 @@
       "displayName": "青铜棒",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:brown_dye",
+      "displayName": "棕色染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
       "description": "",
       "status": "draft"
     },
@@ -374,6 +815,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:chains",
+      "displayName": "链条",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:chest",
       "displayName": "通用储物箱",
       "aliases": [
@@ -416,10 +866,127 @@
     },
     {
       "type": "item",
+      "identifier": "common:coal_dust",
+      "displayName": "煤粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:compressed1x_dust_bedrock",
+      "displayName": "无限粉末块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:compressed2x_dust_bedrock",
+      "displayName": "二重压缩无限粉末块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:compressed3x_dust_bedrock",
+      "displayName": "三重压缩无限粉末块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:concrete_dust",
       "displayName": "混凝土粉堆",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:conductive_alloy_block",
+      "displayName": "导电合金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:conductive_alloy_ingot",
+      "displayName": "导电合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:conductive_alloy_nugget",
+      "displayName": "导电合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:conductive_iron_block",
+      "displayName": "导电铁块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:conductive_iron_ingot",
+      "displayName": "导电铁锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:conductive_iron_nugget",
+      "displayName": "导电铁粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:construction_alloy_block",
+      "displayName": "铁合金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:construction_alloy_ingot",
+      "displayName": "铁合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:construction_alloy_nugget",
+      "displayName": "铁合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
       "description": "",
       "status": "draft"
     },
@@ -550,6 +1117,69 @@
     },
     {
       "type": "item",
+      "identifier": "common:dark_fused_glass",
+      "displayName": "遮光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dark_fused_quartz",
+      "displayName": "遮光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dark_gear",
+      "displayName": "玄钢齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dark_steel_block",
+      "displayName": "玄钢块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dark_steel_gear",
+      "displayName": "玄钢齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dark_steel_ingot",
+      "displayName": "玄钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dark_steel_nugget",
+      "displayName": "玄钢粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:diamond",
       "displayName": "钻石",
       "aliases": [
@@ -602,6 +1232,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:dusts",
+      "displayName": "通用粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:egg",
       "displayName": "蛋类",
       "aliases": [
@@ -613,6 +1252,33 @@
       "category": "食材·肉蛋水产",
       "description": "可用于烘焙与料理的各类禽蛋、海龟蛋及煎蛋。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrical_steel_block",
+      "displayName": "电工钢块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrical_steel_ingot",
+      "displayName": "电工钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrical_steel_nugget",
+      "displayName": "电工钢粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -636,6 +1302,33 @@
       ],
       "category": "材料·研磨粉末",
       "description": "绿宝石研磨制成的粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:end_steel_block",
+      "displayName": "末地钢块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:end_steel_ingot",
+      "displayName": "末地钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:end_steel_nugget",
+      "displayName": "末地钢粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -677,6 +1370,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:ender_crystal_gem",
+      "displayName": "末影晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:ender_pearl",
       "displayName": "末影珍珠",
       "aliases": [
@@ -685,6 +1387,60 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "末影珍珠物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ender_pearl_dust",
+      "displayName": "末影珍珠粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enderpearl_nugget",
+      "displayName": "末影珍珠粉",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:energetic_alloy_block",
+      "displayName": "充能合金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:energetic_alloy_ingot",
+      "displayName": "充能合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:energetic_alloy_nugget",
+      "displayName": "充能合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:energized_gear",
+      "displayName": "充能双金属齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -709,6 +1465,42 @@
       "type": "item",
       "identifier": "common:enhanced_alloy_stick",
       "displayName": "强化合金棒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enhanced_machine_dye",
+      "displayName": "增强机器染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enlightened_fused_glass",
+      "displayName": "荧光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enlightened_fused_quartz",
+      "displayName": "荧光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enticing_crystal_gem",
+      "displayName": "诱引晶体",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -766,6 +1558,42 @@
     },
     {
       "type": "item",
+      "identifier": "common:fused_glass",
+      "displayName": "熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fused_quartz",
+      "displayName": "熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gear",
+      "displayName": "通用齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gears",
+      "displayName": "通用齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:gem",
       "displayName": "通用宝石",
       "aliases": [
@@ -780,6 +1608,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:gems",
+      "displayName": "通用宝石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:glass",
       "displayName": "玻璃",
       "aliases": [
@@ -788,6 +1625,42 @@
       ],
       "category": "建材·方块与装饰",
       "description": "透明玻璃方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:glass_blocks_clear",
+      "displayName": "纯净玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:glass_blocks_dark_fused_quartz",
+      "displayName": "暗色石英玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:glass_blocks_enlighted_fused_quartz",
+      "displayName": "荧光石英玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:glass_blocks_fused_quartz",
+      "displayName": "石英玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
       "status": "draft"
     },
     {
@@ -850,6 +1723,51 @@
     },
     {
       "type": "item",
+      "identifier": "common:grains_of_infinity_dust",
+      "displayName": "无限粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:grains_of_pizeallity_dust",
+      "displayName": "脉冲晶体粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:grains_of_prescience_dust",
+      "displayName": "预知粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:grains_of_the_end_dust",
+      "displayName": "末影晶体粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:grains_of_vibrancy_dust",
+      "displayName": "振动粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:green_dye",
       "displayName": "绿色染料",
       "aliases": [
@@ -892,6 +1810,60 @@
       "displayName": "聚乙烯板",
       "aliases": [],
       "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:holy_dark_fused_glass",
+      "displayName": "神圣遮光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:holy_dark_fused_quartz",
+      "displayName": "神圣遮光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:holy_enlightened_fused_glass",
+      "displayName": "神圣荧光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:holy_enlightened_fused_quartz",
+      "displayName": "神圣荧光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:holy_fused_glass",
+      "displayName": "神圣熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:holy_fused_quartz",
+      "displayName": "神圣熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
       "description": "",
       "status": "draft"
     },
@@ -998,6 +1970,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:ingots",
+      "displayName": "通用金属锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:invar_dust",
       "displayName": "殷钢粉",
       "aliases": [],
@@ -1076,6 +2057,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:iron_gear",
+      "displayName": "铁齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_infinity_gear",
+      "displayName": "无限双金属齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:iron_ingot",
       "displayName": "铁锭",
       "aliases": [
@@ -1140,6 +2139,429 @@
       "displayName": "铁工具扳手",
       "aliases": [],
       "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_attractor_crystal",
+      "displayName": "诱引晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_binder_composite",
+      "displayName": "导管粘合剂复合物",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_cake_base",
+      "displayName": "蛋糕坯",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_chassi_parts",
+      "displayName": "机器零件",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_clayed_glowstone",
+      "displayName": "覆黏土荧石",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_conduit_binder",
+      "displayName": "导管粘合剂",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_confusing_dust",
+      "displayName": "混乱粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_death_urn_unfired",
+      "displayName": "未烧制的骨灰瓮",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_end_steel_machine_chassi",
+      "displayName": "末地钢机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_ender_crystal",
+      "displayName": "末影晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_ender_crystal_powder",
+      "displayName": "末影晶体粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_ender_fragment",
+      "displayName": "末影碎片",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_enhanced_chassi_parts",
+      "displayName": "增强机器零件",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_enhanced_machine_chassi",
+      "displayName": "增强机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_glider_wing",
+      "displayName": "滑翔翼",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_glider_wings",
+      "displayName": "滑翔翼组件",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_grinding_ball_enderium",
+      "displayName": "末影合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_grinding_ball_lumium",
+      "displayName": "流明研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_grinding_ball_signalum",
+      "displayName": "信素研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_infinity_goop",
+      "displayName": "无限黏液",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_infinity_rod",
+      "displayName": "无限棒",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_machine_chassi",
+      "displayName": "机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_nutritious_stick",
+      "displayName": "营养棒",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_plantbrown",
+      "displayName": "棕色植物碎屑",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_plantgreen",
+      "displayName": "绿色植物碎屑",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_plate_photovoltaic",
+      "displayName": "光伏板",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_powder_photovoltaic",
+      "displayName": "光伏粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_precient_crystal",
+      "displayName": "预知水晶",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_precient_powder",
+      "displayName": "预知粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_pulsating_crystal",
+      "displayName": "脉冲晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_pulsating_powder",
+      "displayName": "脉冲晶体粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_redstone_filter_base",
+      "displayName": "红石过滤器基底",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_remote_awareness_upgrade",
+      "displayName": "远程接入升级",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_silicon",
+      "displayName": "硅",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_simple_chassi_parts",
+      "displayName": "简易机器零件",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_simple_machine_chassi",
+      "displayName": "简易机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_skull",
+      "displayName": "末影人头",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_soul_machine_chassi",
+      "displayName": "灵魂机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_token_animal",
+      "displayName": "动物代币",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_token_monster",
+      "displayName": "怪物代币",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_token_player",
+      "displayName": "玩家代币",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_unsouled_machine_chassi",
+      "displayName": "无灵魂机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_vibrant_crystal",
+      "displayName": "充能晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_vibrant_powder",
+      "displayName": "振动粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_weather_crystal",
+      "displayName": "天气晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_wireless_dish",
+      "displayName": "无线能量发射器碟形天线",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:item_withering_dust",
+      "displayName": "凋零粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
       "description": "",
       "status": "draft"
     },
@@ -1293,6 +2715,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:machine_dye",
+      "displayName": "机器染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:magma",
       "displayName": "岩浆块",
       "aliases": [
@@ -1348,6 +2779,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:metal_nugget",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:milk_bucket",
       "displayName": "奶桶",
       "aliases": [
@@ -1385,6 +2825,15 @@
       ],
       "category": "农林·种子植物",
       "description": "红色与棕色巨型蘑菇方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nether_quartz_dust",
+      "displayName": "下界石英粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1480,6 +2929,177 @@
     },
     {
       "type": "item",
+      "identifier": "common:not_holy_dark_fused_glass",
+      "displayName": "反神圣遮光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_holy_dark_fused_quartz",
+      "displayName": "反神圣遮光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_holy_enlightened_fused_glass",
+      "displayName": "反神圣荧光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_holy_enlightened_fused_quartz",
+      "displayName": "反神圣荧光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_holy_fused_glass",
+      "displayName": "反神圣熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_holy_fused_quartz",
+      "displayName": "反神圣熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_pasture_dark_fused_glass",
+      "displayName": "反牧场遮光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_pasture_dark_fused_quartz",
+      "displayName": "反牧场遮光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_pasture_enlightened_fused_glass",
+      "displayName": "反牧场荧光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_pasture_enlightened_fused_quartz",
+      "displayName": "反牧场荧光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_pasture_fused_glass",
+      "displayName": "反牧场熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_pasture_fused_quartz",
+      "displayName": "反牧场熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_unholy_dark_fused_glass",
+      "displayName": "反不洁遮光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_unholy_dark_fused_quartz",
+      "displayName": "反不洁遮光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_unholy_enlightened_fused_glass",
+      "displayName": "反不洁荧光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_unholy_enlightened_fused_quartz",
+      "displayName": "反不洁荧光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_unholy_fused_glass",
+      "displayName": "反不洁熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:not_unholy_fused_quartz",
+      "displayName": "反不洁熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nuggets",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:obsidian_dust",
       "displayName": "黑曜石粉",
       "aliases": [
@@ -1523,6 +3143,69 @@
       "displayName": "钯锭",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:paper_black",
+      "displayName": "黑纸",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pasture_dark_fused_glass",
+      "displayName": "牧场遮光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pasture_dark_fused_quartz",
+      "displayName": "牧场遮光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pasture_enlightened_fused_glass",
+      "displayName": "牧场荧光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pasture_enlightened_fused_quartz",
+      "displayName": "牧场荧光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pasture_fused_glass",
+      "displayName": "牧场熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pasture_fused_quartz",
+      "displayName": "牧场熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
       "description": "",
       "status": "draft"
     },
@@ -1601,6 +3284,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:prescient_crystal_gem",
+      "displayName": "预知水晶",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:prismarine_crystal",
       "displayName": "海晶砂粒",
       "aliases": [
@@ -1610,6 +3302,69 @@
       ],
       "category": "材料·金属与矿物",
       "description": "海晶砂粒类晶体材料。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pulsating_alloy_block",
+      "displayName": "脉冲合金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pulsating_alloy_ingot",
+      "displayName": "脉冲合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pulsating_alloy_nugget",
+      "displayName": "脉冲合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pulsating_crystal_gem",
+      "displayName": "脉冲晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pulsating_iron_block",
+      "displayName": "脉冲铁块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pulsating_iron_ingot",
+      "displayName": "脉冲铁锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:pulsating_iron_nugget",
+      "displayName": "脉冲铁粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1645,6 +3400,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用石英物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:quartz_dust",
+      "displayName": "石英粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1842,6 +3606,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:redstone_alloy_block",
+      "displayName": "红石合金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:redstone_alloy_ingot",
+      "displayName": "红石合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:redstone_alloy_nugget",
+      "displayName": "红石合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:refined_iron_ingot",
       "displayName": "精锻铁锭",
       "aliases": [],
@@ -1929,6 +3720,15 @@
       "category": "农林·种子植物",
       "description": "可用于喂食鸡禽、榨油或农作物培育的通用种子集合。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:silicon",
+      "displayName": "硅",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -2037,6 +3837,69 @@
     },
     {
       "type": "item",
+      "identifier": "common:skull_ender_resonator",
+      "displayName": "末影谐振器",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:skull_guardian_diode",
+      "displayName": "守卫者二极管",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:skull_sentient_ender",
+      "displayName": "意识末影谐振器",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:skull_skeletal_contractor",
+      "displayName": "骷髅承包商",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:skull_zombie_controller",
+      "displayName": "Z-逻辑控制器",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:skull_zombie_electrode",
+      "displayName": "僵尸电极",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:skull_zombie_frankenstein",
+      "displayName": "人造僵尸",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:skyblue_plate",
       "displayName": "蔚蓝板",
       "aliases": [],
@@ -2087,6 +3950,51 @@
       "type": "item",
       "identifier": "common:soldering_ingot",
       "displayName": "焊锡锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soul_machine_dye",
+      "displayName": "灵魂机器染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soularium_block",
+      "displayName": "魂金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soularium_dust",
+      "displayName": "魂金粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soularium_ingot",
+      "displayName": "魂金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soularium_nugget",
+      "displayName": "魂金粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2164,6 +4072,33 @@
       ],
       "category": "建材·方块与装饰",
       "description": "石头、花岗岩、闪长岩、安山岩、深板岩、凝灰岩等基础岩石方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:stone_gear",
+      "displayName": "石齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:storage_block",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:storage_blocks",
+      "displayName": "通用储存块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2293,6 +4228,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:tool_shears",
+      "displayName": "剪刀",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tool_treetap",
+      "displayName": "树液提取器",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tools_wrench",
+      "displayName": "扳手",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:ultraheatinum_ingot",
       "displayName": "耐热锭",
       "aliases": [],
@@ -2320,6 +4282,60 @@
     },
     {
       "type": "item",
+      "identifier": "common:unholy_dark_fused_glass",
+      "displayName": "不洁遮光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:unholy_dark_fused_quartz",
+      "displayName": "不洁遮光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:unholy_enlightened_fused_glass",
+      "displayName": "不洁荧光熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:unholy_enlightened_fused_quartz",
+      "displayName": "不洁荧光熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:unholy_fused_glass",
+      "displayName": "不洁熔融玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:unholy_fused_quartz",
+      "displayName": "不洁熔融石英",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:uranium_dust",
       "displayName": "铀粉",
       "aliases": [],
@@ -2341,6 +4357,51 @@
       "category": "食材·蔬果菌菇",
       "description": "通用蔬菜聚合标签，默认嵌套番茄、生菜、辣椒标签并收录原版胡萝卜、马铃薯、甜菜根。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:vibrant_alloy_block",
+      "displayName": "振动合金块",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:vibrant_alloy_ingot",
+      "displayName": "振动合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:vibrant_alloy_nugget",
+      "displayName": "振动合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:vibrant_crystal_gem",
+      "displayName": "充能晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:vibrant_gear",
+      "displayName": "振动双金属齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -2371,6 +4432,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:weather_crystal_gem",
+      "displayName": "天气晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:wheat",
       "displayName": "小麦",
       "aliases": [
@@ -2379,6 +4449,24 @@
       ],
       "category": "食材·谷物面点",
       "description": "跨模组通用小麦谷物物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wheat_dust",
+      "displayName": "面粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wood_gear",
+      "displayName": "木齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2446,6 +4534,1518 @@
       "category": "原版方块·材质地貌",
       "description": "允许世界生成时在其上方长出树木（并替换为泥土），同时允许放置竹子、枯萎的灌木、粉红色花簇、甘蔗和野花。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_construction_alloy",
+      "displayName": "铁合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_dark_steel",
+      "displayName": "玄钢研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_electrical_steel",
+      "displayName": "电工钢研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_end_steel",
+      "displayName": "末地钢研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_energetic_alloy",
+      "displayName": "充能合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_pulsating_iron",
+      "displayName": "脉冲铁研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_redstone_alloy",
+      "displayName": "红石合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ball_soularium",
+      "displayName": "魂金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:black_paper_dyes",
+      "displayName": "黑纸用染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:classic_crafting_glass",
+      "displayName": "合成用玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:clear_glass_colors",
+      "displayName": "各色纯净玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:colorless_glass",
+      "displayName": "无色玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:crafting_fluid_tank",
+      "displayName": "合成用流体储罐",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:crafting_iron_gear",
+      "displayName": "合成用铁齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:crafting_silicon",
+      "displayName": "合成用硅",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:crafting_simple_chassis",
+      "displayName": "合成用简易机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_ardite",
+      "displayName": "阿迪特粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_bedrock",
+      "displayName": "无限粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_coal",
+      "displayName": "煤粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_cobalt",
+      "displayName": "钴粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_copper",
+      "displayName": "铜粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_gold",
+      "displayName": "金粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_iron",
+      "displayName": "铁粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_lapis",
+      "displayName": "青金石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_nether_quartz",
+      "displayName": "下界石英粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_obsidian",
+      "displayName": "黑曜石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_soularium",
+      "displayName": "魂金粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_tin",
+      "displayName": "锡粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dust_wheat",
+      "displayName": "面粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dye_black",
+      "displayName": "有机黑染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dye_brown",
+      "displayName": "有机棕染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dye_enhanced_machine",
+      "displayName": "增强机器染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dye_green",
+      "displayName": "有机绿染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dye_machine",
+      "displayName": "机器染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:dye_soul_machine",
+      "displayName": "灵魂机器染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:fused_quartz_colors",
+      "displayName": "各色石英玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:gear_dark",
+      "displayName": "玄钢齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:gear_energized",
+      "displayName": "充能双金属齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:gear_iron_infinity",
+      "displayName": "无限双金属齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:gear_stone",
+      "displayName": "石复合齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:gear_vibrant",
+      "displayName": "振动双金属齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:gear_wood",
+      "displayName": "木齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:glass_blocks_clear",
+      "displayName": "纯净玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:glass_blocks_dark_fused_quartz",
+      "displayName": "暗色石英玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:glass_blocks_enlighted_fused_quartz",
+      "displayName": "荧光石英玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:glass_blocks_fused_quartz",
+      "displayName": "石英玻璃系列",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_brick_nether_glazed",
+      "displayName": "上釉下界砖",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_construction_alloy",
+      "displayName": "铁合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_dark_steel",
+      "displayName": "玄钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_electrical_steel",
+      "displayName": "电工钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_end_steel",
+      "displayName": "末地钢锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_enderium_base",
+      "displayName": "末影锭粗胚",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_energetic_alloy",
+      "displayName": "充能合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_pulsating_iron",
+      "displayName": "脉冲铁锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_redstone_alloy",
+      "displayName": "红石合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_soularium",
+      "displayName": "魂金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingot_vibrant_alloy",
+      "displayName": "振动合金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:ingots_construction_alloy_or_iron",
+      "displayName": "铁合金锭或铁锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_attractor_crystal",
+      "displayName": "诱引晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_binder_composite",
+      "displayName": "导管粘合剂复合物",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_cake_base",
+      "displayName": "蛋糕坯",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_chassi_parts",
+      "displayName": "机器零件",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_clayed_glowstone",
+      "displayName": "覆黏土荧石",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_conduit_binder",
+      "displayName": "导管粘合剂",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_confusing_dust",
+      "displayName": "混乱粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_death_urn_unfired",
+      "displayName": "未烧制的骨灰瓮",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_end_steel_machine_chassi",
+      "displayName": "末地钢机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_ender_crystal",
+      "displayName": "末影晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_ender_crystal_powder",
+      "displayName": "末影晶体粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_ender_fragment",
+      "displayName": "末影碎片",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_enhanced_chassi_parts",
+      "displayName": "增强机器零件",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_enhanced_machine_chassi",
+      "displayName": "增强机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_glider_wing",
+      "displayName": "滑翔翼",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_glider_wings",
+      "displayName": "滑翔翼组件",
+      "aliases": [],
+      "category": "装备·护甲与模块",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_grinding_ball_enderium",
+      "displayName": "末影合金研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_grinding_ball_lumium",
+      "displayName": "流明研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_grinding_ball_signalum",
+      "displayName": "信素研磨球",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_infinity_goop",
+      "displayName": "无限黏液",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_infinity_rod",
+      "displayName": "无限棒",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_machine_chassi",
+      "displayName": "机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_nutritious_stick",
+      "displayName": "营养棒",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_plantbrown",
+      "displayName": "棕色植物碎屑",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_plantgreen",
+      "displayName": "绿色植物碎屑",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_plate_photovoltaic",
+      "displayName": "光伏板",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_powder_photovoltaic",
+      "displayName": "光伏粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_precient_crystal",
+      "displayName": "预知水晶",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_precient_powder",
+      "displayName": "预知粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_pulsating_crystal",
+      "displayName": "脉冲晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_pulsating_powder",
+      "displayName": "脉冲晶体粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_redstone_filter_base",
+      "displayName": "红石过滤器基底",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_remote_awareness_upgrade",
+      "displayName": "远程接入升级",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_silicon",
+      "displayName": "硅",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_simple_chassi_parts",
+      "displayName": "简易机器零件",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_simple_machine_chassi",
+      "displayName": "简易机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_soul_machine_chassi",
+      "displayName": "灵魂机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_token_animal",
+      "displayName": "动物代币",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_token_monster",
+      "displayName": "怪物代币",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_token_player",
+      "displayName": "玩家代币",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_unsouled_machine_chassi",
+      "displayName": "无灵魂机器框架",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_vibrant_crystal",
+      "displayName": "充能晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_vibrant_powder",
+      "displayName": "振动粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_weather_crystal",
+      "displayName": "天气晶体",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_wireless_dish",
+      "displayName": "无线能量发射器碟形天线",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:item_withering_dust",
+      "displayName": "凋零粉末",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_construction_alloy",
+      "displayName": "铁合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_dark_steel",
+      "displayName": "玄钢粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_electrical_steel",
+      "displayName": "电工钢粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_end_steel",
+      "displayName": "末地钢粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_enderpearl",
+      "displayName": "末影珍珠粉",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_energetic_alloy",
+      "displayName": "充能合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_pulsating_iron",
+      "displayName": "脉冲铁粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_redstone_alloy",
+      "displayName": "红石合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_soularium",
+      "displayName": "魂金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:nugget_vibrant_alloy",
+      "displayName": "振动合金粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:paper_black",
+      "displayName": "黑纸",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:paper_or_black_paper",
+      "displayName": "纸或黑纸",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_black_dye",
+      "displayName": "染色用黑色染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_brown_dye",
+      "displayName": "染色用棕色染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_dark_fused_glass",
+      "displayName": "遮光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_dark_fused_quartz",
+      "displayName": "遮光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_enlightened_fused_glass",
+      "displayName": "荧光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_enlightened_fused_quartz",
+      "displayName": "荧光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_fused_glass",
+      "displayName": "熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_fused_quartz",
+      "displayName": "熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_green_dye",
+      "displayName": "染色用绿色染料",
+      "aliases": [],
+      "category": "材料·染料与生物战利品",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_holy_dark_fused_glass",
+      "displayName": "神圣遮光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_holy_dark_fused_quartz",
+      "displayName": "神圣遮光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_holy_enlightened_fused_glass",
+      "displayName": "神圣荧光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_holy_enlightened_fused_quartz",
+      "displayName": "神圣荧光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_holy_fused_glass",
+      "displayName": "神圣熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_holy_fused_quartz",
+      "displayName": "神圣熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_holy_dark_fused_glass",
+      "displayName": "反神圣遮光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_holy_dark_fused_quartz",
+      "displayName": "反神圣遮光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_holy_enlightened_fused_glass",
+      "displayName": "反神圣荧光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_holy_enlightened_fused_quartz",
+      "displayName": "反神圣荧光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_holy_fused_glass",
+      "displayName": "反神圣熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_holy_fused_quartz",
+      "displayName": "反神圣熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_pasture_dark_fused_glass",
+      "displayName": "反牧场遮光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_pasture_dark_fused_quartz",
+      "displayName": "反牧场遮光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_pasture_enlightened_fused_glass",
+      "displayName": "反牧场荧光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_pasture_enlightened_fused_quartz",
+      "displayName": "反牧场荧光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_pasture_fused_glass",
+      "displayName": "反牧场熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_pasture_fused_quartz",
+      "displayName": "反牧场熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_unholy_dark_fused_glass",
+      "displayName": "反不洁遮光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_unholy_dark_fused_quartz",
+      "displayName": "反不洁遮光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_unholy_enlightened_fused_glass",
+      "displayName": "反不洁荧光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_unholy_enlightened_fused_quartz",
+      "displayName": "反不洁荧光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_unholy_fused_glass",
+      "displayName": "反不洁熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_not_unholy_fused_quartz",
+      "displayName": "反不洁熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_pasture_dark_fused_glass",
+      "displayName": "牧场遮光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_pasture_dark_fused_quartz",
+      "displayName": "牧场遮光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_pasture_enlightened_fused_glass",
+      "displayName": "牧场荧光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_pasture_enlightened_fused_quartz",
+      "displayName": "牧场荧光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_pasture_fused_glass",
+      "displayName": "牧场熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_pasture_fused_quartz",
+      "displayName": "牧场熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_unholy_dark_fused_glass",
+      "displayName": "不洁遮光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_unholy_dark_fused_quartz",
+      "displayName": "不洁遮光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_unholy_enlightened_fused_glass",
+      "displayName": "不洁荧光熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_unholy_enlightened_fused_quartz",
+      "displayName": "不洁荧光熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_unholy_fused_glass",
+      "displayName": "不洁熔融玻璃（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:recolor_unholy_fused_quartz",
+      "displayName": "不洁熔融石英（改色）",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:skull_ender_resonator",
+      "displayName": "末影谐振器",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:skull_guardian_diode",
+      "displayName": "守卫者二极管",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:skull_sentient_ender",
+      "displayName": "意识末影谐振器",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:skull_skeletal_contractor",
+      "displayName": "骷髅承包商",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:skull_zombie_controller",
+      "displayName": "Z-逻辑控制器",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:skull_zombie_electrode",
+      "displayName": "僵尸电极",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "enderio:skull_zombie_frankenstein",
+      "displayName": "人造僵尸",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",

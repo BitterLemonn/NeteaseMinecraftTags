@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_glider_wing",
+  "items": [
+    "enderio:glider_wing"
+  ]
+}

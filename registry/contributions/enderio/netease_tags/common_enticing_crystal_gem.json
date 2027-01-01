@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:enticing_crystal_gem",
+  "items": [
+    "enderio:attractor_crystal"
+  ]
+}

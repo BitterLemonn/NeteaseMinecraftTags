@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:dust_tin",
+  "items": [
+    "enderio:powder_tin"
+  ]
+}

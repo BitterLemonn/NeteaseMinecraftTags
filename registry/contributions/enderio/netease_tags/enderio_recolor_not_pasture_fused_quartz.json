@@ -1,0 +1,23 @@
+{
+  "type": "item",
+  "identifier": "enderio:recolor_not_pasture_fused_quartz",
+  "items": [
+    "enderio:modern_fused_quartz_na",
+    "enderio:modern_fused_quartz_na_black",
+    "enderio:modern_fused_quartz_na_blue",
+    "enderio:modern_fused_quartz_na_brown",
+    "enderio:modern_fused_quartz_na_cyan",
+    "enderio:modern_fused_quartz_na_gray",
+    "enderio:modern_fused_quartz_na_green",
+    "enderio:modern_fused_quartz_na_light_blue",
+    "enderio:modern_fused_quartz_na_light_gray",
+    "enderio:modern_fused_quartz_na_lime",
+    "enderio:modern_fused_quartz_na_magenta",
+    "enderio:modern_fused_quartz_na_orange",
+    "enderio:modern_fused_quartz_na_pink",
+    "enderio:modern_fused_quartz_na_purple",
+    "enderio:modern_fused_quartz_na_red",
+    "enderio:modern_fused_quartz_na_white",
+    "enderio:modern_fused_quartz_na_yellow"
+  ]
+}

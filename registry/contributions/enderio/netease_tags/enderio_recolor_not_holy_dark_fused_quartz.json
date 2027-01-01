@@ -1,0 +1,23 @@
+{
+  "type": "item",
+  "identifier": "enderio:recolor_not_holy_dark_fused_quartz",
+  "items": [
+    "enderio:modern_fused_quartz_dnp",
+    "enderio:modern_fused_quartz_dnp_black",
+    "enderio:modern_fused_quartz_dnp_blue",
+    "enderio:modern_fused_quartz_dnp_brown",
+    "enderio:modern_fused_quartz_dnp_cyan",
+    "enderio:modern_fused_quartz_dnp_gray",
+    "enderio:modern_fused_quartz_dnp_green",
+    "enderio:modern_fused_quartz_dnp_light_blue",
+    "enderio:modern_fused_quartz_dnp_light_gray",
+    "enderio:modern_fused_quartz_dnp_lime",
+    "enderio:modern_fused_quartz_dnp_magenta",
+    "enderio:modern_fused_quartz_dnp_orange",
+    "enderio:modern_fused_quartz_dnp_pink",
+    "enderio:modern_fused_quartz_dnp_purple",
+    "enderio:modern_fused_quartz_dnp_red",
+    "enderio:modern_fused_quartz_dnp_white",
+    "enderio:modern_fused_quartz_dnp_yellow"
+  ]
+}

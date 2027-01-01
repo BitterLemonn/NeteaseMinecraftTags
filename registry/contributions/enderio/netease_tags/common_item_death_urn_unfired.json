@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_death_urn_unfired",
+  "items": [
+    "enderio:death_urn_unfired"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:vibrant_alloy_ingot",
+  "items": [
+    "enderio:ingot_vibrant_alloy"
+  ]
+}

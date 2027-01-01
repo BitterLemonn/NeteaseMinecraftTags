@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:not_unholy_dark_fused_glass",
+  "items": [
+    "enderio:modern_clear_glass_dnm",
+    "enderio:modern_clear_glass_dnm_black",
+    "enderio:modern_clear_glass_dnm_blue",
+    "enderio:modern_clear_glass_dnm_brown",
+    "enderio:modern_clear_glass_dnm_cyan",
+    "enderio:modern_clear_glass_dnm_gray",
+    "enderio:modern_clear_glass_dnm_green",
+    "enderio:modern_clear_glass_dnm_light_blue",
+    "enderio:modern_clear_glass_dnm_light_gray",
+    "enderio:modern_clear_glass_dnm_lime",
+    "enderio:modern_clear_glass_dnm_magenta",
+    "enderio:modern_clear_glass_dnm_orange",
+    "enderio:modern_clear_glass_dnm_pink",
+    "enderio:modern_clear_glass_dnm_purple",
+    "enderio:modern_clear_glass_dnm_red",
+    "enderio:modern_clear_glass_dnm_yellow"
+  ]
+}

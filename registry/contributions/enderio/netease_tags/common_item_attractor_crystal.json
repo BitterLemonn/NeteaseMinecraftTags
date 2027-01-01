@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_attractor_crystal",
+  "items": [
+    "enderio:attractor_crystal"
+  ]
+}

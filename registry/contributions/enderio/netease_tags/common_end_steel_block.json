@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:end_steel_block",
+  "items": [
+    "enderio:modern_end_steel_block"
+  ]
+}

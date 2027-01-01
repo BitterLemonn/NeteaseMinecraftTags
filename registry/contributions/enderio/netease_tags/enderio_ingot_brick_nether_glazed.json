@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:ingot_brick_nether_glazed",
+  "items": [
+    "enderio:glazed_nether_brick"
+  ]
+}

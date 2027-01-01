@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:grains_of_the_end_dust",
+  "items": [
+    "enderio:ender_crystal_powder"
+  ]
+}

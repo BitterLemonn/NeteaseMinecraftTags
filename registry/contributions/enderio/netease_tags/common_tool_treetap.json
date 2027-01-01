@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tool_treetap",
+  "items": [
+    "enderio:item_dark_steel_treetap"
+  ]
+}

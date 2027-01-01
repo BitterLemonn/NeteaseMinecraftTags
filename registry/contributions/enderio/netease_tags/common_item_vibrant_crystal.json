@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_vibrant_crystal",
+  "items": [
+    "enderio:vibrant_crystal"
+  ]
+}

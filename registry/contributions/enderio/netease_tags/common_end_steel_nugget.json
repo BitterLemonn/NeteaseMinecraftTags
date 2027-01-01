@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:end_steel_nugget",
+  "items": [
+    "enderio:nugget_end_steel"
+  ]
+}

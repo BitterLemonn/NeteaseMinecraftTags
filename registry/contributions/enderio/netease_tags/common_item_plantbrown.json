@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:item_plantbrown",
+  "items": [
+    "enderio:plantbrown"
+  ]
+}

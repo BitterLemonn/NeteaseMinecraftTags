@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:vibrant_alloy_block",
+  "items": [
+    "enderio:modern_vibrant_alloy_block"
+  ]
+}

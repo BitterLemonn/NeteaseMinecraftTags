@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bedrock_dust",
+  "items": [
+    "enderio:powder_infinity"
+  ]
+}

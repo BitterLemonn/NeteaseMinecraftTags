@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:skull_zombie_electrode",
+  "items": [
+    "enderio:skull_zombie_electrode"
+  ]
+}

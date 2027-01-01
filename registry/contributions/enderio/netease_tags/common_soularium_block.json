@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:soularium_block",
+  "items": [
+    "enderio:modern_soularium_block"
+  ]
+}

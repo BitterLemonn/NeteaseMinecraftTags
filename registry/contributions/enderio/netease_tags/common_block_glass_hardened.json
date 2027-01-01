@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:block_glass_hardened",
+  "items": [
+    "enderio:modern_fused_quartz",
+    "enderio:modern_fused_quartz_black",
+    "enderio:modern_fused_quartz_blue",
+    "enderio:modern_fused_quartz_brown",
+    "enderio:modern_fused_quartz_cyan",
+    "enderio:modern_fused_quartz_gray",
+    "enderio:modern_fused_quartz_green",
+    "enderio:modern_fused_quartz_light_blue",
+    "enderio:modern_fused_quartz_light_gray",
+    "enderio:modern_fused_quartz_lime",
+    "enderio:modern_fused_quartz_magenta",
+    "enderio:modern_fused_quartz_orange",
+    "enderio:modern_fused_quartz_pink",
+    "enderio:modern_fused_quartz_purple",
+    "enderio:modern_fused_quartz_red",
+    "enderio:modern_fused_quartz_yellow"
+  ]
+}

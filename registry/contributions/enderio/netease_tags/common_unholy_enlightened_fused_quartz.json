@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:unholy_enlightened_fused_quartz",
+  "items": [
+    "enderio:modern_fused_quartz_em",
+    "enderio:modern_fused_quartz_em_black",
+    "enderio:modern_fused_quartz_em_blue",
+    "enderio:modern_fused_quartz_em_brown",
+    "enderio:modern_fused_quartz_em_cyan",
+    "enderio:modern_fused_quartz_em_gray",
+    "enderio:modern_fused_quartz_em_green",
+    "enderio:modern_fused_quartz_em_light_blue",
+    "enderio:modern_fused_quartz_em_light_gray",
+    "enderio:modern_fused_quartz_em_lime",
+    "enderio:modern_fused_quartz_em_magenta",
+    "enderio:modern_fused_quartz_em_orange",
+    "enderio:modern_fused_quartz_em_pink",
+    "enderio:modern_fused_quartz_em_purple",
+    "enderio:modern_fused_quartz_em_red",
+    "enderio:modern_fused_quartz_em_yellow"
+  ]
+}

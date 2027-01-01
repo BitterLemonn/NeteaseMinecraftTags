@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:paper_black",
+  "items": [
+    "enderio:black_paper"
+  ]
+}

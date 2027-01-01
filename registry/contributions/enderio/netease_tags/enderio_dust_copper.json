@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "enderio:dust_copper",
+  "items": [
+    "enderio:powder_copper"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "type": "item",
+  "identifier": "common:dust",
+  "items": [
+    "enderio:ender_crystal_powder",
+    "enderio:powder_coal",
+    "enderio:powder_copper",
+    "enderio:powder_ender",
+    "enderio:powder_gold",
+    "enderio:powder_infinity",
+    "enderio:powder_iron",
+    "enderio:powder_lapis_lazuli",
+    "enderio:powder_obsidian",
+    "enderio:powder_quartz",
+    "enderio:powder_tin",
+    "enderio:precient_powder",
+    "enderio:pulsating_powder",
+    "enderio:vibrant_powder"
+  ]
+}

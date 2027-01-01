@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ender_pearl_dust",
+  "items": [
+    "enderio:powder_ender"
+  ]
+}
