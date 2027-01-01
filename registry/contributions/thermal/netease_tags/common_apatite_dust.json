@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:apatite_dust",
+  "items": [
+    "thermal:apatite_dust"
+  ]
+}

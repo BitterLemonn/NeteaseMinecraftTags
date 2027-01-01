@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ingot",
+  "items": [
+    "#common:metal_ingot"
+  ]
+}

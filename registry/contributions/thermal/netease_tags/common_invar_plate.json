@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:invar_plate",
+  "items": [
+    "thermal:invar_plate"
+  ]
+}

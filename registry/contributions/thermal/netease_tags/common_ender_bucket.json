@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ender_bucket",
+  "items": [
+    "thermal:ender_bucket"
+  ]
+}

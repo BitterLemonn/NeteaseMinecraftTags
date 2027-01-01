@@ -1,0 +1,24 @@
+{
+  "type": "item",
+  "identifier": "common:gear",
+  "items": [
+    "#common:bronze_gear",
+    "#common:constantan_gear",
+    "#common:copper_gear",
+    "#common:diamond_gear",
+    "#common:electrum_gear",
+    "#common:enderium_gear",
+    "#common:gold_gear",
+    "#common:invar_gear",
+    "#common:iron_gear",
+    "#common:lapis_gear",
+    "#common:lead_gear",
+    "#common:lumium_gear",
+    "#common:nickel_gear",
+    "#common:platinum_gear",
+    "#common:signalum_gear",
+    "#common:silver_gear",
+    "#common:steel_gear",
+    "#common:tin_gear"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:nickel_ore",
+  "items": [
+    "thermal:nickel_ore"
+  ]
+}

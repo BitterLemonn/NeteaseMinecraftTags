@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:coal_coke",
+  "items": [
+    "thermal:coal_coke"
+  ]
+}

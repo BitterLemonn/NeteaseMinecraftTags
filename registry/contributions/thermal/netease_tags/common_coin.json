@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:coin",
+  "items": [
+    "#common:bronze_coin",
+    "#common:constantan_coin",
+    "#common:copper_coin",
+    "#common:electrum_coin",
+    "#common:enderium_coin",
+    "#common:gold_coin",
+    "#common:invar_coin",
+    "#common:iron_coin",
+    "#common:lead_coin",
+    "#common:lumium_coin",
+    "#common:nickel_coin",
+    "#common:platinum_coin",
+    "#common:signalum_coin",
+    "#common:silver_coin",
+    "#common:steel_coin",
+    "#common:tin_coin"
+  ]
+}

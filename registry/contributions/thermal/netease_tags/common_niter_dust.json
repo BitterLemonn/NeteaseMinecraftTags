@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:niter_dust",
+  "items": [
+    "thermal:niter_dust"
+  ]
+}

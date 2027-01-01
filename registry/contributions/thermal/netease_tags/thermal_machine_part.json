@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "thermal:machine_part",
+  "items": [
+    "thermal:frame",
+    "thermal:coil",
+    "thermal:transmission_coil",
+    "thermal:servo",
+    "thermal:energy_cell_frame",
+    "thermal:fluid_cell_frame"
+  ]
+}

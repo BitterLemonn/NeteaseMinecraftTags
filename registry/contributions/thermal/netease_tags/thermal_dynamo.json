@@ -1,0 +1,16 @@
+{
+  "type": "item",
+  "identifier": "thermal:dynamo",
+  "items": [
+    "thermal:steam",
+    "thermal:magmatic",
+    "thermal:compression",
+    "thermal:reactant",
+    "thermal:enervation",
+    "thermal:numismatic",
+    "thermal:stirling",
+    "thermal:lapidary",
+    "thermal:disenchantment",
+    "thermal:gourmand"
+  ]
+}

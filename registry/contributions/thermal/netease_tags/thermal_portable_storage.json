@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "thermal:portable_storage",
+  "items": [
+    "thermal:satchel",
+    "thermal:xp_crystal",
+    "thermal:fluid_reservoir"
+  ]
+}

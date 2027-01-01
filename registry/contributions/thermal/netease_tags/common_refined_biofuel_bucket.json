@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:refined_biofuel_bucket",
+  "items": [
+    "thermal:refined_biofuel_bucket"
+  ]
+}

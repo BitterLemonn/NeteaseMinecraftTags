@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "thermal:device",
+  "items": [
+    "thermal:cell",
+    "thermal:water_gen",
+    "thermal:tank",
+    "thermal:strongbox",
+    "thermal:cache",
+    "thermal:fisher",
+    "thermal:tapper",
+    "thermal:nullifier",
+    "thermal:item_buffer",
+    "thermal:device_hive_extractor",
+    "thermal:device_composter",
+    "thermal:device_soil_infuser",
+    "thermal:device_collector",
+    "thermal:device_xp_condenser",
+    "thermal:device_potion_diffuser",
+    "thermal:tinker_bench"
+  ]
+}

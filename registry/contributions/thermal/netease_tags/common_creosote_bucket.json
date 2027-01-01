@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:creosote_bucket",
+  "items": [
+    "thermal:creosote_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:coal_bucket",
+  "items": [
+    "thermal:coal_bucket"
+  ]
+}

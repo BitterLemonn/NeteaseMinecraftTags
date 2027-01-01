@@ -1,0 +1,24 @@
+{
+  "type": "item",
+  "identifier": "thermal:machine",
+  "items": [
+    "thermal:furnace",
+    "thermal:pulverizer",
+    "thermal:sawmill",
+    "thermal:smelter",
+    "thermal:insolator",
+    "thermal:compactor",
+    "thermal:crucible",
+    "thermal:refinery",
+    "thermal:transposer",
+    "thermal:charger",
+    "thermal:centrifuge",
+    "thermal:crafter",
+    "thermal:brewer",
+    "thermal:enchanter",
+    "thermal:precipitator",
+    "thermal:extruder",
+    "thermal:pyrolyzer",
+    "thermal:crystallizer"
+  ]
+}

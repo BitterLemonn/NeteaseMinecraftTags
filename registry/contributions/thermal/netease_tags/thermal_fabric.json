@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "thermal:fabric",
+  "items": [
+    "thermal:beekeeper_fabric",
+    "thermal:diving_fabric",
+    "thermal:hazmat_fabric"
+  ]
+}

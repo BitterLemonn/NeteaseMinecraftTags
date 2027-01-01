@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lapis_gear",
+  "items": [
+    "thermal:lapis_gear"
+  ]
+}

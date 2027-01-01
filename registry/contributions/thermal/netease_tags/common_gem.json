@@ -1,0 +1,16 @@
+{
+  "type": "item",
+  "identifier": "common:gem",
+  "items": [
+    "#common:amethyst",
+    "#common:apatite",
+    "#common:cinnabar",
+    "#common:diamond",
+    "#common:emerald",
+    "#common:lapis",
+    "#common:niter",
+    "#common:prismarine_crystal",
+    "#common:quartz",
+    "#common:sulfur"
+  ]
+}

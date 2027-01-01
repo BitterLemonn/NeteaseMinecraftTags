@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:electrum_ingot",
+  "items": [
+    "thermal:electrum_ingot"
+  ]
+}

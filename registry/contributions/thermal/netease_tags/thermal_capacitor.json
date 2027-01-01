@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "thermal:capacitor",
+  "items": [
+    "thermal:flux_capacitor",
+    "thermal:charged_capacitor",
+    "thermal:rf_potato"
+  ]
+}

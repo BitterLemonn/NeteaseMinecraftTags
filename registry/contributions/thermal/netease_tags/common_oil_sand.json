@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:oil_sand",
+  "items": [
+    "thermal:oil_sand"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bitumen_block",
+  "items": [
+    "thermal:bitumen_block"
+  ]
+}

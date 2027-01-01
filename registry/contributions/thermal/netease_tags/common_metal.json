@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "common:metal",
+  "items": [
+    "#common:metal_ingot",
+    "#common:metal_dust",
+    "#common:metal_plate",
+    "#common:metal_gear",
+    "#common:metal_coin"
+  ]
+}

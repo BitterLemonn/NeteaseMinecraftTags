@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lumium_gear",
+  "items": [
+    "thermal:lumium_gear"
+  ]
+}

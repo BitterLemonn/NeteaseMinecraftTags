@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:obsidian_glass",
+  "items": [
+    "thermal:obsidian_glass"
+  ]
+}

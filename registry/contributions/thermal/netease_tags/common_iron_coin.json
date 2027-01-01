@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iron_coin",
+  "items": [
+    "thermal:iron_coin"
+  ]
+}

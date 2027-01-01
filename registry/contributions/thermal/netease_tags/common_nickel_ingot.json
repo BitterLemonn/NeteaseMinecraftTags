@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:nickel_ingot",
+  "items": [
+    "thermal:nickel_ingot"
+  ]
+}

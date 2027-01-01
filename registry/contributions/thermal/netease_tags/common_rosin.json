@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:rosin",
+  "items": [
+    "thermal:rosin"
+  ]
+}

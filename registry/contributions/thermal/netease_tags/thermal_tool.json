@@ -1,0 +1,17 @@
+{
+  "type": "item",
+  "identifier": "thermal:tool",
+  "items": [
+    "thermal:wrench",
+    "thermal:flux_drill",
+    "thermal:flux_saw",
+    "thermal:flux_magnet",
+    "thermal:flux_grapple",
+    "thermal:fluid_reservoir",
+    "thermal:potion_infuser",
+    "thermal:potion_quiver",
+    "thermal:florb",
+    "thermal:watering_can",
+    "thermal:detonator"
+  ]
+}

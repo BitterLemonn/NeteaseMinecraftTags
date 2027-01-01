@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "thermal:fishing_supply",
+  "items": [
+    "thermal:junk_net",
+    "thermal:aquachow",
+    "thermal:deep_aquachow"
+  ]
+}

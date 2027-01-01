@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sulfur_dust",
+  "items": [
+    "thermal:sulfur_dust"
+  ]
+}

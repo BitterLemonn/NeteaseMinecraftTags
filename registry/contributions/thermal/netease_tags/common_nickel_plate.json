@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:nickel_plate",
+  "items": [
+    "thermal:nickel_plate"
+  ]
+}

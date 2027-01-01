@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "thermal:elemental_charge",
+  "items": [
+    "thermal:earth_charge",
+    "thermal:lightning_charge",
+    "thermal:ice_charge"
+  ]
+}

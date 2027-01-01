@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:crude_oil_bucket",
+  "items": [
+    "thermal:crude_oil_bucket"
+  ]
+}

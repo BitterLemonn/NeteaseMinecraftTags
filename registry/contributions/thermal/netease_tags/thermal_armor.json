@@ -1,0 +1,18 @@
+{
+  "type": "item",
+  "identifier": "thermal:armor",
+  "items": [
+    "thermal:beekeeper_helmet",
+    "thermal:beekeeper_chestplate",
+    "thermal:beekeeper_leggings",
+    "thermal:beekeeper_boots",
+    "thermal:diving_helmet",
+    "thermal:diving_chestplate",
+    "thermal:diving_leggings",
+    "thermal:diving_boots",
+    "thermal:hazmat_helmet",
+    "thermal:hazmat_chestplate",
+    "thermal:hazmat_leggings",
+    "thermal:hazmat_boots"
+  ]
+}
