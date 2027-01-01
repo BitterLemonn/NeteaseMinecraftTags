@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:rocket_fuel_bucket",
+  "items": [
+    "enderio:bucket_rocket_fuel",
+    "enderio:modern_rocket_fuel_bucket"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:vapor_of_levity_bucket",
+  "items": [
+    "enderio:bucket_vapor_of_levity",
+    "enderio:modern_vapor_of_levity_bucket"
+  ]
+}

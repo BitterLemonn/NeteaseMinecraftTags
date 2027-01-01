@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:liquid_sunshine_bucket",
+  "items": [
+    "enderio:bucket_liquid_sunshine",
+    "enderio:modern_liquid_sunshine_bucket"
+  ]
+}

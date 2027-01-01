@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:dew_of_the_void_bucket",
+  "items": [
+    "enderio:bucket_ender_distillation",
+    "enderio:modern_dew_of_the_void_bucket"
+  ]
+}

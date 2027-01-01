@@ -443,6 +443,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:cloud_seed_bucket",
+      "displayName": "云之精华桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cloud_seed_concentrated_bucket",
+      "displayName": "浓缩云之精华桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:coal_dust",
       "displayName": "煤粉",
       "aliases": [],
@@ -671,6 +689,15 @@
       "displayName": "玄钢粒",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:dew_of_the_void_bucket",
+      "displayName": "虚空露水桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -968,6 +995,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:experience_bucket",
+      "displayName": "经验液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:feather",
       "displayName": "羽毛",
       "aliases": [
@@ -976,6 +1012,15 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "羽毛类材料。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:fire_water_bucket",
+      "displayName": "火焰水桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1225,6 +1270,15 @@
       "displayName": "聚乙烯板",
       "aliases": [],
       "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hootch_bucket",
+      "displayName": "烈酒桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -1635,6 +1689,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:liquid_darkness_bucket",
+      "displayName": "液态黑暗桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:liquid_sunshine_bucket",
+      "displayName": "液态阳光桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:magma",
       "displayName": "岩浆块",
       "aliases": [
@@ -1828,6 +1900,15 @@
       "category": "食材·谷物面点",
       "description": "生面条及通用面条半成品食材。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nutrient_distillation_bucket",
+      "displayName": "营养精华液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -2308,6 +2389,15 @@
       "category": "食材·谷物面点",
       "description": "大米/稻谷类主食原料。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:rocket_fuel_bucket",
+      "displayName": "火箭燃料桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -2837,6 +2927,15 @@
       "displayName": "铀粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:vapor_of_levity_bucket",
+      "displayName": "轻盈之气桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },

@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:fire_water_bucket",
+  "items": [
+    "enderio:bucket_fire_water",
+    "enderio:modern_fire_water_bucket"
+  ]
+}
