@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "create:sand_paper",
+  "items": [
+    "create:red_sand_paper",
+    "create:sand_paper"
+  ]
+}

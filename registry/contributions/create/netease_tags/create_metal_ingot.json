@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "create:metal_ingot",
+  "items": [
+    "create:andesite_alloy",
+    "create:brass_ingot",
+    "create:zinc_ingot"
+  ]
+}

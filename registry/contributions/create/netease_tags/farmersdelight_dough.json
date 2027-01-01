@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "farmersdelight:dough",
+  "items": [
+    "create:dough"
+  ]
+}

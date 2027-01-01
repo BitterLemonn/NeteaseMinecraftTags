@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:root",
+  "items": [
+    "minecraft:mangrove_roots",
+    "minecraft:muddy_mangrove_roots"
+  ]
+}

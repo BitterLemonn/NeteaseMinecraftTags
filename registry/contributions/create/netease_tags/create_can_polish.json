@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "create:can_polish",
+  "items": [
+    "create:rose_quartz"
+  ]
+}

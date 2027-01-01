@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "create:pulpifiable",
+  "items": [
+    "#common:sapling",
+    "minecraft:bamboo",
+    "minecraft:sugar_cane"
+  ]
+}

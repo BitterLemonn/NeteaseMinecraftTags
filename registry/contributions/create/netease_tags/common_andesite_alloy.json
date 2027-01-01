@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:andesite_alloy",
+  "items": [
+    "create:andesite_alloy"
+  ]
+}

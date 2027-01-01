@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:golden_plate",
+  "items": [
+    "create:golden_sheet"
+  ]
+}

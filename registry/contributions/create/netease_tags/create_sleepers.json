@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "create:sleepers",
+  "items": [
+    "minecraft:andesite_slab",
+    "minecraft:normal_stone_slab",
+    "minecraft:smooth_stone_slab"
+  ]
+}

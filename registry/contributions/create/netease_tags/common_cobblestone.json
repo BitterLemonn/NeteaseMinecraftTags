@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:cobblestone",
+  "items": [
+    "minecraft:cobbled_deepslate",
+    "minecraft:cobblestone",
+    "minecraft:infested_cobblestone",
+    "minecraft:mossy_cobblestone"
+  ]
+}
