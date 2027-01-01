@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ethylbenzene_bucket",
+  "items": [
+    "modern_industrialization:ethylbenzene_bucket"
+  ]
+}

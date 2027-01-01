@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:acetylene_bucket",
+  "items": [
+    "modern_industrialization:acetylene_bucket"
+  ]
+}

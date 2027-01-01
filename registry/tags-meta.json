@@ -27,6 +27,33 @@
       "status": "verified"
     },
     {
+      "type": "item",
+      "identifier": "common:acetylene_bucket",
+      "displayName": "乙炔桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:acrylic_acid_bucket",
+      "displayName": "丙烯酸桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:acrylic_glue_bucket",
+      "displayName": "丙烯酸胶桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:aluminum_block",
       "displayName": "铝块",
@@ -322,6 +349,15 @@
       "status": "draft"
     },
     {
+      "type": "item",
+      "identifier": "common:argon_bucket",
+      "displayName": "氩桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:battery_alloy_block",
       "displayName": "电池合金块",
@@ -466,6 +502,15 @@
       "status": "verified"
     },
     {
+      "type": "item",
+      "identifier": "common:benzene_bucket",
+      "displayName": "苯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:beryllium_block",
       "displayName": "铍块",
@@ -534,6 +579,15 @@
       "displayName": "生物质碎屑",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:biodiesel_bucket",
+      "displayName": "生物柴油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -640,6 +694,15 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "骨块方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:boosted_diesel_bucket",
+      "displayName": "增压柴油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -765,6 +828,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:butadiene_bucket",
+      "displayName": "丁二烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:cactus",
       "displayName": "仙人掌",
       "aliases": [
@@ -869,6 +941,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:caprolactam_bucket",
+      "displayName": "己内酰胺桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:carbon_dust",
       "displayName": "碳粉",
       "aliases": [],
@@ -937,6 +1018,15 @@
       "status": "verified"
     },
     {
+      "type": "item",
+      "identifier": "common:chlorine_bucket",
+      "displayName": "氯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:chromium_block",
       "displayName": "铬块",
@@ -960,6 +1050,15 @@
       "displayName": "铬粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:chromium_hydrochloric_solution_bucket",
+      "displayName": "盐酸铬溶液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -1136,6 +1235,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:creosote_bucket",
+      "displayName": "杂酚油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:crop",
       "displayName": "通用农作物",
       "aliases": [
@@ -1146,6 +1254,15 @@
       ],
       "category": "农林·种子植物",
       "description": "各类可种植与收获的农作物物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:crude_oil_bucket",
+      "displayName": "原油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1167,6 +1284,15 @@
       ],
       "category": "建材·方块与装饰",
       "description": "哭泣的黑曜石方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cryofluid_bucket",
+      "displayName": "冷冻液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1261,6 +1387,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:deuterium_bucket",
+      "displayName": "氘桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:diamond",
       "displayName": "钻石",
       "aliases": [
@@ -1295,6 +1430,24 @@
       "displayName": "小堆钻石粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:diesel_bucket",
+      "displayName": "柴油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:diethyl_ether_bucket",
+      "displayName": "乙醚桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -1530,6 +1683,33 @@
       "displayName": "强化合金棒",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ethanol_bucket",
+      "displayName": "乙醇桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ethylbenzene_bucket",
+      "displayName": "乙苯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ethylene_bucket",
+      "displayName": "乙烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -1882,6 +2062,114 @@
       "displayName": "小堆高能铀粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:heavy_fuel_bucket",
+      "displayName": "重燃油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:heavy_water_bucket",
+      "displayName": "重水桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:heavy_water_steam_bucket",
+      "displayName": "重水蒸汽桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:helium_3_bucket",
+      "displayName": "氦-3桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:helium_bucket",
+      "displayName": "氦桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:helium_plasma_bucket",
+      "displayName": "氦等离子体桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:high_pressure_heavy_water_bucket",
+      "displayName": "高压重水桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:high_pressure_heavy_water_steam_bucket",
+      "displayName": "高压重水蒸汽桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:high_pressure_steam_bucket",
+      "displayName": "高压蒸汽桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:high_pressure_water_bucket",
+      "displayName": "高压水桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hydrochloric_acid_bucket",
+      "displayName": "盐酸桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:hydrogen_bucket",
+      "displayName": "氢桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -2688,6 +2976,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:light_fuel_bucket",
+      "displayName": "轻燃油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:light_skyblue_ingot",
       "displayName": "轻质蔚蓝锭",
       "aliases": [],
@@ -2760,6 +3057,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:liquid_air_bucket",
+      "displayName": "液态空气桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lubricant_bucket",
+      "displayName": "润滑剂桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:magma",
       "displayName": "岩浆块",
       "aliases": [
@@ -2776,6 +3091,15 @@
       "displayName": "锰粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:manganese_sulfuric_solution_bucket",
+      "displayName": "硫酸锰溶液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -2842,6 +3166,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:methane_bucket",
+      "displayName": "甲烷桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:milk_bucket",
       "displayName": "奶桶",
       "aliases": [
@@ -2852,6 +3185,15 @@
       ],
       "category": "食材·烘焙与乳品",
       "description": "可用于烘焙、饮用或清除效果的奶桶物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:molten_redstone_bucket",
+      "displayName": "熔融红石桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2933,6 +3275,15 @@
       ],
       "category": "农林·种子植物",
       "description": "红色与棕色巨型蘑菇方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:naphtha_bucket",
+      "displayName": "石脑油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -3104,6 +3455,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:nitrogen_bucket",
+      "displayName": "氮桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:noodle",
       "displayName": "面条",
       "aliases": [
@@ -3122,6 +3482,15 @@
       "displayName": "核合金板",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nylon_bucket",
+      "displayName": "尼龙桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -3162,6 +3531,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:oxygen_bucket",
+      "displayName": "氧桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:packed_ice_dust",
       "displayName": "浮冰粉",
       "aliases": [
@@ -3193,6 +3571,15 @@
       ],
       "category": "食材·烘焙与乳品",
       "description": "各类烘焙派点心食物。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:plant_oil_bucket",
+      "displayName": "植物油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -3287,6 +3674,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:platinum_sulfuric_solution_bucket",
+      "displayName": "硫酸铂溶液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:platinum_tiny_dust",
       "displayName": "小堆铂粉",
       "aliases": [],
@@ -3359,6 +3755,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:polyethylene_bucket",
+      "displayName": "聚乙烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:polyvinyl_chloride_bucket",
+      "displayName": "聚氯乙烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:pork",
       "displayName": "猪肉类",
       "aliases": [
@@ -3387,10 +3801,28 @@
     },
     {
       "type": "item",
+      "identifier": "common:propene_bucket",
+      "displayName": "丙烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:purified_cassiterite_dust",
       "displayName": "净化锡石粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:purified_platinum_sulfuric_solution_bucket",
+      "displayName": "纯净硫酸铂溶液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -3489,6 +3921,15 @@
       "displayName": "粗锑块",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_biodiesel_bucket",
+      "displayName": "粗制生物柴油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -3702,6 +4143,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "粗银存储方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:raw_synthetic_oil_bucket",
+      "displayName": "粗制合成油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -4010,6 +4460,15 @@
       "status": "verified"
     },
     {
+      "type": "item",
+      "identifier": "common:shale_oil_bucket",
+      "displayName": "页岩油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:silicon_block",
       "displayName": "硅块",
@@ -4263,6 +4722,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:sodium_hydroxide_bucket",
+      "displayName": "氢氧化钠桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:sodium_tiny_dust",
       "displayName": "小堆钠粉",
       "aliases": [],
@@ -4285,6 +4753,15 @@
       "displayName": "焊锡块",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:soldering_alloy_bucket",
+      "displayName": "焊锡桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -4406,6 +4883,42 @@
       "displayName": "小堆不锈钢粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steam_bucket",
+      "displayName": "蒸汽桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steam_cracked_heavy_fuel_bucket",
+      "displayName": "蒸汽裂解重燃油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steam_cracked_light_fuel_bucket",
+      "displayName": "蒸汽裂解轻燃油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steam_cracked_naphtha_bucket",
+      "displayName": "蒸汽裂解石脑油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -4574,6 +5087,42 @@
       "status": "draft"
     },
     {
+      "type": "item",
+      "identifier": "common:styrene_bucket",
+      "displayName": "苯乙烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:styrene_butadiene_bucket",
+      "displayName": "苯乙烯-丁二烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:styrene_butadiene_rubber_bucket",
+      "displayName": "丁苯橡胶桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sugar_solution_bucket",
+      "displayName": "糖溶液桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:sulfur_block",
       "displayName": "硫块",
@@ -4606,6 +5155,51 @@
       "displayName": "小堆硫粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfuric_acid_bucket",
+      "displayName": "硫酸桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfuric_crude_oil_bucket",
+      "displayName": "含硫原油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfuric_heavy_fuel_bucket",
+      "displayName": "含硫重燃油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfuric_light_fuel_bucket",
+      "displayName": "含硫轻燃油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfuric_naphtha_bucket",
+      "displayName": "含硫石脑油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -4678,6 +5272,24 @@
       "displayName": "小堆超导体粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:synthetic_oil_bucket",
+      "displayName": "合成油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:synthetic_rubber_bucket",
+      "displayName": "合成橡胶桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -4908,6 +5520,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:toluene_bucket",
+      "displayName": "甲苯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:tomato",
       "displayName": "番茄",
       "aliases": [
@@ -4943,6 +5564,15 @@
       "displayName": "扳手",
       "aliases": [],
       "category": "工具·实用器具",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tritium_bucket",
+      "displayName": "氚桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -5245,6 +5875,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:uu_matter_bucket",
+      "displayName": "UU物质桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:vegetable",
       "displayName": "通用蔬菜",
       "aliases": [
@@ -5257,6 +5896,15 @@
       "category": "食材·蔬果菌菇",
       "description": "通用蔬菜聚合标签，默认嵌套番茄、生菜、辣椒标签并收录原版胡萝卜、马铃薯、甜菜根。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:vinyl_chloride_bucket",
+      "displayName": "氯乙烯桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",

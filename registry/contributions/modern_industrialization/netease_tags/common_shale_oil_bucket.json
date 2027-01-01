@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:shale_oil_bucket",
+  "items": [
+    "modern_industrialization:shale_oil_bucket"
+  ]
+}

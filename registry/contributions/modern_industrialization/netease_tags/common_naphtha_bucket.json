@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:naphtha_bucket",
+  "items": [
+    "modern_industrialization:naphtha_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tritium_bucket",
+  "items": [
+    "modern_industrialization:tritium_bucket"
+  ]
+}

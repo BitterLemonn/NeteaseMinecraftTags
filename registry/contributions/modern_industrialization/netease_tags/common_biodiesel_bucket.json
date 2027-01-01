@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:biodiesel_bucket",
+  "items": [
+    "modern_industrialization:biodiesel_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:molten_redstone_bucket",
+  "items": [
+    "modern_industrialization:molten_redstone_bucket"
+  ]
+}

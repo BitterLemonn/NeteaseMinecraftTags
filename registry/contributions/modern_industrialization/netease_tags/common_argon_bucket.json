@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:argon_bucket",
+  "items": [
+    "modern_industrialization:argon_bucket"
+  ]
+}

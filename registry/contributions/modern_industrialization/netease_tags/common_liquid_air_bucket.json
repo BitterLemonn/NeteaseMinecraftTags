@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:liquid_air_bucket",
+  "items": [
+    "modern_industrialization:liquid_air_bucket"
+  ]
+}
