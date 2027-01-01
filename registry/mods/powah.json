@@ -1,0 +1,10 @@
+{
+  "modId": "powah",
+  "name": "Powah! 能源工坊",
+  "author": "SuperScript",
+  "description": "网易《我的世界》基岩版能源模组，提供发电机、储能单元、能量线缆、充能合成与末影网络。",
+  "repoUrl": "https://github.com/DoyenStudio/Powah",
+  "neteaseUrl": "",
+  "verified": false,
+  "isVanilla": false
+}
