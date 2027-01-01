@@ -288,6 +288,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:bronze_nugget",
+      "displayName": "青铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bronze_plate",
       "displayName": "青铜板",
       "aliases": [],
@@ -1348,6 +1357,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:metal_nugget",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:milk_bucket",
       "displayName": "奶桶",
       "aliases": [
@@ -2106,6 +2124,15 @@
       "status": "draft"
     },
     {
+      "type": "block",
+      "identifier": "common:stairs",
+      "displayName": "通用楼梯方块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "item",
       "identifier": "common:steel_dust",
       "displayName": "钢粉",
@@ -2219,6 +2246,15 @@
       "type": "item",
       "identifier": "common:tin_ingot",
       "displayName": "锡锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_nugget",
+      "displayName": "锡粒",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2487,6 +2523,15 @@
       "category": "原版方块·材质地貌",
       "description": "允许在其上方放置竹子的基岩版原生沙砾方块标签（沙砾、可疑的沙砾）。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "halloween:suspicious_pumpkin",
+      "displayName": "可疑的南瓜",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -3774,253 +3819,6 @@
       "status": "verified"
     },
     {
-      "type": "block",
-      "identifier": "not_feature_replaceable",
-      "displayName": "地物生成不可替换方块",
-      "aliases": [
-        "不可替换",
-        "结构保护",
-        "not_feature_replaceable"
-      ],
-      "category": "原版方块·结构与交互",
-      "description": "世界地物（Feature）生成时禁止覆盖替换的关键方块集合（基岩、箱子、刷怪笼、末地传送门框架、宝库、搁板等）。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "oak",
-      "displayName": "橡木原木方块",
-      "aliases": [
-        "橡木",
-        "橡木原木",
-        "oak"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生方块标签，标记橡木原木。来源：Bedrock Wiki (vanilla-block-tags)。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "one_way_collidable",
-      "displayName": "单向碰撞防挤出方块",
-      "aliases": [
-        "单向碰撞",
-        "门与活板门",
-        "one_way_collidable"
-      ],
-      "category": "原版方块·结构与交互",
-      "description": "防止处于方块碰撞箱内部的实体被自动挤出（涵盖原版各类门、活板门与栅栏门）。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "plant",
-      "displayName": "植物与树苗方块",
-      "aliases": [
-        "植物",
-        "树苗",
-        "高花",
-        "plant"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生植物方块标签，涵盖各类树苗、双层花卉、高草与瓶子草。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "pumpkin",
-      "displayName": "南瓜类方块",
-      "aliases": [
-        "南瓜",
-        "南瓜灯",
-        "雕刻南瓜",
-        "pumpkin"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生南瓜方块标签，包含普通南瓜、雕刻南瓜与南瓜灯。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "rail",
-      "displayName": "铁轨类方块",
-      "aliases": [
-        "铁轨",
-        "轨道",
-        "矿车轨道",
-        "rail"
-      ],
-      "category": "原版方块·结构与交互",
-      "description": "允许放置矿车，并使带有 minecraft:rail_movement 组件的实体沿轨道自动吸附与移动。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "sand",
-      "displayName": "沙子类方块",
-      "aliases": [
-        "沙子",
-        "红沙",
-        "沙类方块",
-        "sand"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "允许在其上方放置仙人掌与甘蔗的基岩版原生方块标签，包含沙子、红沙与可疑的沙子。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "snow",
-      "displayName": "积雪层方块",
-      "aliases": [
-        "雪",
-        "雪层",
-        "snow"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生雪层方块标签（minecraft:snow_layer）。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "spruce",
-      "displayName": "云杉原木方块",
-      "aliases": [
-        "云杉",
-        "云杉原木",
-        "spruce"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生方块标签，标记云杉原木。来源：Bedrock Wiki (vanilla-block-tags)。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "stone",
-      "displayName": "石质类方块",
-      "aliases": [
-        "石头",
-        "石质方块",
-        "石材",
-        "stone"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生石质方块标签，涵盖石头、圆石、安山岩、花岗岩、闪长岩、各类矿石与石质方块。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "stone_pick_diggable",
-      "displayName": "石镐可挖（已弃用）",
-      "aliases": [
-        "旧版石镐",
-        "stone_pick_diggable"
-      ],
-      "category": "原版方块·工具挖掘",
-      "description": "基岩版已弃用标签：请改用 minecraft:is_pickaxe_item_destructible 配合 minecraft:stone_tier_destructible。",
-      "status": "deprecated",
-      "replacedBy": "minecraft:stone_tier_destructible"
-    },
-    {
-      "type": "block",
-      "identifier": "text_sign",
-      "displayName": "文字告示牌方块",
-      "aliases": [
-        "告示牌",
-        "悬挂告示牌",
-        "sign"
-      ],
-      "category": "原版方块·结构与交互",
-      "description": "基岩版原生可编辑文字的告示牌方块集合（含立式、墙面与悬挂式告示牌）。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "trapdoors",
-      "displayName": "活板门类方块",
-      "aliases": [
-        "活板门",
-        "地窖门",
-        "trapdoors"
-      ],
-      "category": "原版方块·结构与交互",
-      "description": "基岩版原生活板门集合；旋风人（Breeze）寻路时会主动避开带有此标签的方块。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "water",
-      "displayName": "水方块",
-      "aliases": [
-        "水",
-        "水流",
-        "液体",
-        "water"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生水方块标签（静止水与流动水）；允许在水平相邻的 dirt 标签方块上放置甘蔗。",
-      "status": "verified"
-    },
-    {
-      "type": "block",
-      "identifier": "wood",
-      "displayName": "木质类方块",
-      "aliases": [
-        "木质",
-        "木材方块",
-        "木制品",
-        "wood"
-      ],
-      "category": "原版方块·材质地貌",
-      "description": "基岩版原生木质方块集合，涵盖原木、木板、木门、木台阶、告示牌、工作台等木质建筑方块。",
-      "status": "verified"
-    },
-    {
-      "type": "item",
-      "identifier": "common:bronze_nugget",
-      "displayName": "青铜粒",
-      "aliases": [],
-      "category": "材料·金属与矿物",
-      "description": "",
-      "status": "draft"
-    },
-    {
-      "type": "item",
-      "identifier": "common:metal_nugget",
-      "displayName": "通用金属粒",
-      "aliases": [],
-      "category": "材料·金属与矿物",
-      "description": "",
-      "status": "draft"
-    },
-    {
-      "type": "block",
-      "identifier": "common:stairs",
-      "displayName": "通用楼梯方块",
-      "aliases": [],
-      "category": "方块·建筑构件",
-      "description": "",
-      "status": "draft"
-    },
-    {
-      "type": "item",
-      "identifier": "common:tin_nugget",
-      "displayName": "锡粒",
-      "aliases": [],
-      "category": "材料·金属与矿物",
-      "description": "",
-      "status": "draft"
-    },
-    {
-      "type": "item",
-      "identifier": "halloween:suspicious_pumpkin",
-      "displayName": "可疑的南瓜",
-      "aliases": [],
-      "category": "物品·模组专用",
-      "description": "",
-      "status": "draft"
-    },
-    {
       "type": "item",
       "identifier": "more_biomes:boats",
       "displayName": "船与运输船",
@@ -4388,6 +4186,208 @@
       "category": "方块·模组专用",
       "description": "",
       "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "not_feature_replaceable",
+      "displayName": "地物生成不可替换方块",
+      "aliases": [
+        "不可替换",
+        "结构保护",
+        "not_feature_replaceable"
+      ],
+      "category": "原版方块·结构与交互",
+      "description": "世界地物（Feature）生成时禁止覆盖替换的关键方块集合（基岩、箱子、刷怪笼、末地传送门框架、宝库、搁板等）。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "oak",
+      "displayName": "橡木原木方块",
+      "aliases": [
+        "橡木",
+        "橡木原木",
+        "oak"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生方块标签，标记橡木原木。来源：Bedrock Wiki (vanilla-block-tags)。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "one_way_collidable",
+      "displayName": "单向碰撞防挤出方块",
+      "aliases": [
+        "单向碰撞",
+        "门与活板门",
+        "one_way_collidable"
+      ],
+      "category": "原版方块·结构与交互",
+      "description": "防止处于方块碰撞箱内部的实体被自动挤出（涵盖原版各类门、活板门与栅栏门）。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "plant",
+      "displayName": "植物与树苗方块",
+      "aliases": [
+        "植物",
+        "树苗",
+        "高花",
+        "plant"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生植物方块标签，涵盖各类树苗、双层花卉、高草与瓶子草。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "pumpkin",
+      "displayName": "南瓜类方块",
+      "aliases": [
+        "南瓜",
+        "南瓜灯",
+        "雕刻南瓜",
+        "pumpkin"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生南瓜方块标签，包含普通南瓜、雕刻南瓜与南瓜灯。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "rail",
+      "displayName": "铁轨类方块",
+      "aliases": [
+        "铁轨",
+        "轨道",
+        "矿车轨道",
+        "rail"
+      ],
+      "category": "原版方块·结构与交互",
+      "description": "允许放置矿车，并使带有 minecraft:rail_movement 组件的实体沿轨道自动吸附与移动。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "sand",
+      "displayName": "沙子类方块",
+      "aliases": [
+        "沙子",
+        "红沙",
+        "沙类方块",
+        "sand"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "允许在其上方放置仙人掌与甘蔗的基岩版原生方块标签，包含沙子、红沙与可疑的沙子。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "snow",
+      "displayName": "积雪层方块",
+      "aliases": [
+        "雪",
+        "雪层",
+        "snow"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生雪层方块标签（minecraft:snow_layer）。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "spruce",
+      "displayName": "云杉原木方块",
+      "aliases": [
+        "云杉",
+        "云杉原木",
+        "spruce"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生方块标签，标记云杉原木。来源：Bedrock Wiki (vanilla-block-tags)。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "stone",
+      "displayName": "石质类方块",
+      "aliases": [
+        "石头",
+        "石质方块",
+        "石材",
+        "stone"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生石质方块标签，涵盖石头、圆石、安山岩、花岗岩、闪长岩、各类矿石与石质方块。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "stone_pick_diggable",
+      "displayName": "石镐可挖（已弃用）",
+      "aliases": [
+        "旧版石镐",
+        "stone_pick_diggable"
+      ],
+      "category": "原版方块·工具挖掘",
+      "description": "基岩版已弃用标签：请改用 minecraft:is_pickaxe_item_destructible 配合 minecraft:stone_tier_destructible。",
+      "status": "deprecated",
+      "replacedBy": "minecraft:stone_tier_destructible"
+    },
+    {
+      "type": "block",
+      "identifier": "text_sign",
+      "displayName": "文字告示牌方块",
+      "aliases": [
+        "告示牌",
+        "悬挂告示牌",
+        "sign"
+      ],
+      "category": "原版方块·结构与交互",
+      "description": "基岩版原生可编辑文字的告示牌方块集合（含立式、墙面与悬挂式告示牌）。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "trapdoors",
+      "displayName": "活板门类方块",
+      "aliases": [
+        "活板门",
+        "地窖门",
+        "trapdoors"
+      ],
+      "category": "原版方块·结构与交互",
+      "description": "基岩版原生活板门集合；旋风人（Breeze）寻路时会主动避开带有此标签的方块。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "water",
+      "displayName": "水方块",
+      "aliases": [
+        "水",
+        "水流",
+        "液体",
+        "water"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生水方块标签（静止水与流动水）；允许在水平相邻的 dirt 标签方块上放置甘蔗。",
+      "status": "verified"
+    },
+    {
+      "type": "block",
+      "identifier": "wood",
+      "displayName": "木质类方块",
+      "aliases": [
+        "木质",
+        "木材方块",
+        "木制品",
+        "wood"
+      ],
+      "category": "原版方块·材质地貌",
+      "description": "基岩版原生木质方块集合，涵盖原木、木板、木门、木台阶、告示牌、工作台等木质建筑方块。",
+      "status": "verified"
     }
   ],
   "itemLabels": {
