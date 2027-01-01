@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_sulfur_dioxide",
+  "identifier": "common:sulfur_dioxide_bucket",
   "items": [
     "mekanism:sulfur_dioxide_bucket"
   ]

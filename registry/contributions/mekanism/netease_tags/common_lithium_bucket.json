@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_lithium",
+  "identifier": "common:lithium_bucket",
   "items": [
     "mekanism:lithium_bucket"
   ]

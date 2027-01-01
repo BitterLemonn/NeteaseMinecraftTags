@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_sulfuric_acid",
+  "identifier": "common:sulfuric_acid_bucket",
   "items": [
     "mekanism:sulfuric_acid_bucket"
   ]

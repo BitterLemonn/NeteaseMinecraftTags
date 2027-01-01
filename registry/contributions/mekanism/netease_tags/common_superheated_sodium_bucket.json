@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_superheated_sodium",
+  "identifier": "common:superheated_sodium_bucket",
   "items": [
     "mekanism:superheated_sodium_bucket"
   ]

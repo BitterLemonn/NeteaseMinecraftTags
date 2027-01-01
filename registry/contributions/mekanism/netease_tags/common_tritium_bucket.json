@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_tritium",
+  "identifier": "common:tritium_bucket",
   "items": [
     "mekanismgenerators:tritium_bucket"
   ]

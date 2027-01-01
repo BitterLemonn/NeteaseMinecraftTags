@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_steam",
+  "identifier": "common:steam_bucket",
   "items": [
     "mekanism:steam_bucket"
   ]

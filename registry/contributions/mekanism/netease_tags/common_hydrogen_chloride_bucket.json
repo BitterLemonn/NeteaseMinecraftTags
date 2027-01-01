@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_hydrogen_chloride",
+  "identifier": "common:hydrogen_chloride_bucket",
   "items": [
     "mekanism:hydrogen_chloride_bucket"
   ]

@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_brine",
+  "identifier": "common:brine_bucket",
   "items": [
     "mekanism:brine_bucket"
   ]

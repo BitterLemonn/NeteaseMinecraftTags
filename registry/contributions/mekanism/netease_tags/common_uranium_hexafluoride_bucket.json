@@ -1,6 +1,6 @@
 {
   "type": "item",
-  "identifier": "common:buckets_uranium_hexafluoride",
+  "identifier": "common:uranium_hexafluoride_bucket",
   "items": [
     "mekanism:uranium_hexafluoride_bucket"
   ]
