@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:signalum_plate",
+  "items": [
+    "thermal:signalum_plate"
+  ]
+}

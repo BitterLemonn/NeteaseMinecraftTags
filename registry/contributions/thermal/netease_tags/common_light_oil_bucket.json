@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:light_oil_bucket",
+  "items": [
+    "thermal:light_oil_bucket"
+  ]
+}

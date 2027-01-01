@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_nugget",
+  "items": [
+    "thermal:lead_nugget"
+  ]
+}

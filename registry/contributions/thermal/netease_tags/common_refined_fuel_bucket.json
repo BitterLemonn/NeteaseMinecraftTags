@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:refined_fuel_bucket",
+  "items": [
+    "thermal:refined_fuel_bucket"
+  ]
+}

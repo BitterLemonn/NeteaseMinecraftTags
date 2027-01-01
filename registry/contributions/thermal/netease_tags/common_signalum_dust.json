@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:signalum_dust",
+  "items": [
+    "thermal:signalum_dust"
+  ]
+}

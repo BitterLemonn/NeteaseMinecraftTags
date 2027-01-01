@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:biocrude_bucket",
+  "items": [
+    "thermal:biocrude_bucket"
+  ]
+}

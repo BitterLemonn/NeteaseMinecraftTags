@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "thermal:security",
+  "items": [
+    "thermal:lock"
+  ]
+}

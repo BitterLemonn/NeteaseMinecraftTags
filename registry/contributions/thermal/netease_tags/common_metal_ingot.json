@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:metal_ingot",
+  "items": [
+    "#common:bronze_ingot",
+    "#common:constantan_ingot",
+    "#common:copper_ingot",
+    "#common:electrum_ingot",
+    "#common:enderium_ingot",
+    "#common:gold_ingot",
+    "#common:invar_ingot",
+    "#common:iron_ingot",
+    "#common:lead_ingot",
+    "#common:lumium_ingot",
+    "#common:nickel_ingot",
+    "#common:platinum_ingot",
+    "#common:signalum_ingot",
+    "#common:silver_ingot",
+    "#common:steel_ingot",
+    "#common:tin_ingot"
+  ]
+}

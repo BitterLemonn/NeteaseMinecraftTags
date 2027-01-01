@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_ore",
+  "items": [
+    "thermal:lead_ore"
+  ]
+}

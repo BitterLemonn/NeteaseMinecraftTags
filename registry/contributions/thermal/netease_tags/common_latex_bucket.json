@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:latex_bucket",
+  "items": [
+    "thermal:latex_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:resin_bucket",
+  "items": [
+    "thermal:resin_bucket"
+  ]
+}

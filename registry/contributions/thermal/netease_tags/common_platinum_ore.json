@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:platinum_ore",
+  "items": [
+    "thermal:platinum_ore"
+  ]
+}

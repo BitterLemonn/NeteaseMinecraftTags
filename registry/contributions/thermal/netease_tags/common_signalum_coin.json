@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:signalum_coin",
+  "items": [
+    "thermal:signalum_coin"
+  ]
+}

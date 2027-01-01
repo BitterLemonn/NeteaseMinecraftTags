@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:enderium_coin",
+  "items": [
+    "thermal:enderium_coin"
+  ]
+}

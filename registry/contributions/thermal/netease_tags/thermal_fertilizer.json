@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "thermal:fertilizer",
+  "items": [
+    "thermal:phytogro",
+    "thermal:compost"
+  ]
+}

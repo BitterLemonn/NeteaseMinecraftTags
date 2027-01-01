@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:plate",
+  "items": [
+    "#common:bronze_plate",
+    "#common:constantan_plate",
+    "#common:copper_plate",
+    "#common:electrum_plate",
+    "#common:enderium_plate",
+    "#common:gold_plate",
+    "#common:invar_plate",
+    "#common:iron_plate",
+    "#common:lead_plate",
+    "#common:lumium_plate",
+    "#common:nickel_plate",
+    "#common:platinum_plate",
+    "#common:signalum_plate",
+    "#common:silver_plate",
+    "#common:steel_plate",
+    "#common:tin_plate"
+  ]
+}

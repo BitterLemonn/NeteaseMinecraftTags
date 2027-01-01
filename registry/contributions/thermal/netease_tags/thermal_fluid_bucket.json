@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "thermal:fluid_bucket",
+  "items": [
+    "thermal:resin_bucket",
+    "thermal:tree_oil_bucket",
+    "thermal:redstone_bucket",
+    "thermal:glowstone_bucket",
+    "thermal:ender_bucket",
+    "thermal:creosote_bucket",
+    "thermal:crude_oil_bucket",
+    "thermal:heavy_oil_bucket",
+    "thermal:light_oil_bucket",
+    "thermal:refined_fuel_bucket",
+    "thermal:sap_bucket",
+    "thermal:syrup_bucket",
+    "thermal:latex_bucket",
+    "thermal:biocrude_bucket",
+    "thermal:refined_biofuel_bucket",
+    "thermal:coal_bucket"
+  ]
+}

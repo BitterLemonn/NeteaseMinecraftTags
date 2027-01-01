@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sap_bucket",
+  "items": [
+    "thermal:sap_bucket"
+  ]
+}

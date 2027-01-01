@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tin_gear",
+  "items": [
+    "thermal:tin_gear"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:rich_slag",
+  "items": [
+    "thermal:rich_slag"
+  ]
+}

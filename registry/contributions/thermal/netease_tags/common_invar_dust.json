@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:invar_dust",
+  "items": [
+    "thermal:invar_dust"
+  ]
+}

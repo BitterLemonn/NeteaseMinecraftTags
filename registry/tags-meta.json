@@ -134,6 +134,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:apatite",
+      "displayName": "磷灰石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:apatite_dust",
+      "displayName": "磷灰石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bed",
       "displayName": "床",
       "aliases": [
@@ -165,6 +183,33 @@
       "displayName": "生物质碎屑",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:biocrude_bucket",
+      "displayName": "生物原油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bitumen",
+      "displayName": "沥青",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bitumen_block",
+      "displayName": "沥青块",
+      "aliases": [],
+      "category": "建材·方块与装饰",
       "description": "",
       "status": "draft"
     },
@@ -270,10 +315,28 @@
     },
     {
       "type": "item",
+      "identifier": "common:bronze_coin",
+      "displayName": "青铜币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:bronze_dust",
       "displayName": "青铜粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_gear",
+      "displayName": "青铜齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
       "description": "",
       "status": "draft"
     },
@@ -416,10 +479,109 @@
     },
     {
       "type": "item",
+      "identifier": "common:cinnabar",
+      "displayName": "朱砂",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:cinnabar_dust",
+      "displayName": "朱砂粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:coal_bucket",
+      "displayName": "液化煤桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:coal_coke",
+      "displayName": "焦煤",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:coal_dust",
+      "displayName": "煤粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:coin",
+      "displayName": "通用硬币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:concrete_dust",
       "displayName": "混凝土粉堆",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_coin",
+      "displayName": "康铜币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_dust",
+      "displayName": "康铜粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_gear",
+      "displayName": "康铜齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_ingot",
+      "displayName": "康铜锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:constantan_plate",
+      "displayName": "康铜板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
       "description": "",
       "status": "draft"
     },
@@ -437,6 +599,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:copper_coin",
+      "displayName": "铜币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:copper_dust",
       "displayName": "铜粉",
       "aliases": [
@@ -449,6 +620,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:copper_gear",
+      "displayName": "铜齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:copper_ingot",
       "displayName": "铜锭",
       "aliases": [
@@ -457,6 +637,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用铜锭物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:copper_nugget",
+      "displayName": "铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -479,6 +668,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:creosote_bucket",
+      "displayName": "杂酚油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:crop",
       "displayName": "通用农作物",
       "aliases": [
@@ -489,6 +687,15 @@
       ],
       "category": "农林·种子植物",
       "description": "各类可种植与收获的农作物物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:crude_oil_bucket",
+      "displayName": "石油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -550,6 +757,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:cured_rubber",
+      "displayName": "硫化橡胶",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:diamond",
       "displayName": "钻石",
       "aliases": [
@@ -558,6 +774,24 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用钻石宝石物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:diamond_dust",
+      "displayName": "钻石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:diamond_gear",
+      "displayName": "钻石齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -616,6 +850,51 @@
     },
     {
       "type": "item",
+      "identifier": "common:electrum_coin",
+      "displayName": "琥珀金币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_dust",
+      "displayName": "琥珀金粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_gear",
+      "displayName": "琥珀金齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_ingot",
+      "displayName": "琥珀金锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:electrum_plate",
+      "displayName": "琥珀金板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:emerald",
       "displayName": "绿宝石",
       "aliases": [
@@ -665,6 +944,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:ender_bucket",
+      "displayName": "谐振末影桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:ender_chest",
       "displayName": "末影箱",
       "aliases": [
@@ -685,6 +973,51 @@
       ],
       "category": "材料·染料与生物战利品",
       "description": "末影珍珠物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enderium_coin",
+      "displayName": "末影币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enderium_dust",
+      "displayName": "末影粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enderium_gear",
+      "displayName": "末影齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enderium_ingot",
+      "displayName": "末影锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:enderium_plate",
+      "displayName": "末影板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -766,6 +1099,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:gear",
+      "displayName": "通用齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:gem",
       "displayName": "通用宝石",
       "aliases": [
@@ -788,6 +1130,15 @@
       ],
       "category": "建材·方块与装饰",
       "description": "透明玻璃方块物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:glowstone_bucket",
+      "displayName": "充能荧石桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
       "status": "draft"
     },
     {
@@ -817,6 +1168,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:gold_coin",
+      "displayName": "金币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:gold_dust",
       "displayName": "金粉",
       "aliases": [
@@ -825,6 +1185,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "跨模组通用金矿/金锭研磨粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:gold_gear",
+      "displayName": "金齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -892,6 +1261,15 @@
       "displayName": "聚乙烯板",
       "aliases": [],
       "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:heavy_oil_bucket",
+      "displayName": "重油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -998,10 +1376,37 @@
     },
     {
       "type": "item",
+      "identifier": "common:ingot",
+      "displayName": "通用锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_coin",
+      "displayName": "殷钢币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:invar_dust",
       "displayName": "殷钢粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:invar_gear",
+      "displayName": "殷钢齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
       "description": "",
       "status": "draft"
     },
@@ -1064,6 +1469,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:iron_coin",
+      "displayName": "铁币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:iron_dust",
       "displayName": "铁粉",
       "aliases": [
@@ -1072,6 +1486,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "跨模组通用铁矿/铁锭研磨粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_gear",
+      "displayName": "铁齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1120,6 +1543,15 @@
       "type": "item",
       "identifier": "common:iron_plate",
       "displayName": "铁板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:iron_rod",
+      "displayName": "铁杆",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1199,6 +1631,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:lapis_gear",
+      "displayName": "青金石齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:latex_bucket",
+      "displayName": "植物胶乳桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_coin",
+      "displayName": "铅币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:lead_dust",
       "displayName": "铅粉",
       "aliases": [],
@@ -1208,8 +1667,35 @@
     },
     {
       "type": "item",
+      "identifier": "common:lead_gear",
+      "displayName": "铅齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:lead_ingot",
       "displayName": "铅锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_nugget",
+      "displayName": "铅粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lead_ore",
+      "displayName": "铅矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1284,8 +1770,62 @@
     },
     {
       "type": "item",
+      "identifier": "common:light_oil_bucket",
+      "displayName": "轻油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:light_skyblue_ingot",
       "displayName": "轻质蔚蓝锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lumium_coin",
+      "displayName": "流明币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lumium_dust",
+      "displayName": "流明粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lumium_gear",
+      "displayName": "流明齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lumium_ingot",
+      "displayName": "流明锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:lumium_plate",
+      "displayName": "流明板",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1334,6 +1874,42 @@
     },
     {
       "type": "item",
+      "identifier": "common:metal",
+      "displayName": "金属材料",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_coin",
+      "displayName": "金属币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_dust",
+      "displayName": "金属粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_gear",
+      "displayName": "金属齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:metal_ingot",
       "displayName": "通用金属锭",
       "aliases": [
@@ -1344,6 +1920,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "通用金属锭聚合标签，嵌套引用原版与模组常见金属锭子标签。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_plate",
+      "displayName": "金属板材",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1439,10 +2024,28 @@
     },
     {
       "type": "item",
+      "identifier": "common:nickel_coin",
+      "displayName": "镍币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:nickel_dust",
       "displayName": "镍粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:nickel_gear",
+      "displayName": "镍齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
       "description": "",
       "status": "draft"
     },
@@ -1457,10 +2060,37 @@
     },
     {
       "type": "item",
+      "identifier": "common:nickel_ore",
+      "displayName": "镍矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:nickel_plate",
       "displayName": "镍板",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:niter",
+      "displayName": "硝石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:niter_dust",
+      "displayName": "硝石粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
       "description": "",
       "status": "draft"
     },
@@ -1491,6 +2121,33 @@
       "status": "draft"
     },
     {
+      "type": "item",
+      "identifier": "common:obsidian_glass",
+      "displayName": "硬化玻璃",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:oil_red_sand",
+      "displayName": "沥青红沙",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:oil_sand",
+      "displayName": "沥青沙",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:ore",
       "displayName": "通用矿石方块",
@@ -1503,6 +2160,15 @@
       "category": "方块·矿物地质",
       "description": "方块标签示例：标记原版与模组自然生成的矿石方块（注意 block 与 item 标签独立不互通）。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:ore",
+      "displayName": "通用矿石",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -1541,6 +2207,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:plate",
+      "displayName": "通用板材",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_coin",
+      "displayName": "铂币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:platinum_dust",
       "displayName": "铂粉",
       "aliases": [],
@@ -1550,8 +2234,26 @@
     },
     {
       "type": "item",
+      "identifier": "common:platinum_gear",
+      "displayName": "铂齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:platinum_ingot",
       "displayName": "铂锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:platinum_ore",
+      "displayName": "铂矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -1645,6 +2347,15 @@
       ],
       "category": "材料·金属与矿物",
       "description": "跨模组通用石英物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:quartz_dust",
+      "displayName": "石英粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
       "status": "draft"
     },
     {
@@ -1842,6 +2553,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:redstone_bucket",
+      "displayName": "不稳红石桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_biofuel_bucket",
+      "displayName": "纤维素燃料桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:refined_fuel_bucket",
+      "displayName": "精炼油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:refined_iron_ingot",
       "displayName": "精锻铁锭",
       "aliases": [],
@@ -1864,6 +2602,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:resin_bucket",
+      "displayName": "树脂桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:rice",
       "displayName": "稻米",
       "aliases": [
@@ -1876,6 +2623,24 @@
       "category": "食材·谷物面点",
       "description": "大米/稻谷类主食原料。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:rich_slag",
+      "displayName": "富矿渣",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:rosin",
+      "displayName": "松香",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -1892,6 +2657,15 @@
       "displayName": "盐",
       "aliases": [],
       "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sap_bucket",
+      "displayName": "树汁桶",
+      "aliases": [],
+      "category": "容器·流体桶",
       "description": "",
       "status": "draft"
     },
@@ -1931,6 +2705,51 @@
       "status": "verified"
     },
     {
+      "type": "item",
+      "identifier": "common:signalum_coin",
+      "displayName": "信素币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:signalum_dust",
+      "displayName": "信素粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:signalum_gear",
+      "displayName": "信素齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:signalum_ingot",
+      "displayName": "信素锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:signalum_plate",
+      "displayName": "信素板",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
       "type": "block",
       "identifier": "common:silver_block",
       "displayName": "银块方块",
@@ -1956,6 +2775,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:silver_coin",
+      "displayName": "银币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:silver_dust",
       "displayName": "银粉",
       "aliases": [
@@ -1964,6 +2792,15 @@
       ],
       "category": "材料·研磨粉末",
       "description": "跨模组通用银矿/银锭研磨粉末。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:silver_gear",
+      "displayName": "银齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
       "status": "draft"
     },
     {
@@ -2072,6 +2909,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:slag",
+      "displayName": "矿渣",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:slime_ball",
       "displayName": "黏液球",
       "aliases": [
@@ -2107,10 +2953,28 @@
     },
     {
       "type": "item",
+      "identifier": "common:steel_coin",
+      "displayName": "钢币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:steel_dust",
       "displayName": "钢粉",
       "aliases": [],
       "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:steel_gear",
+      "displayName": "钢齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
       "description": "",
       "status": "draft"
     },
@@ -2181,6 +3045,24 @@
     },
     {
       "type": "item",
+      "identifier": "common:sulfur",
+      "displayName": "硫磺",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:sulfur_dust",
+      "displayName": "硫粉",
+      "aliases": [],
+      "category": "材料·研磨粉末",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:superconduct_ingot",
       "displayName": "超导锭",
       "aliases": [],
@@ -2208,6 +3090,33 @@
     },
     {
       "type": "item",
+      "identifier": "common:syrup_bucket",
+      "displayName": "糖浆桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tar",
+      "displayName": "焦油",
+      "aliases": [],
+      "category": "材料·基础材料",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_coin",
+      "displayName": "锡币",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:tin_dust",
       "displayName": "锡粉",
       "aliases": [],
@@ -2217,8 +3126,35 @@
     },
     {
       "type": "item",
+      "identifier": "common:tin_gear",
+      "displayName": "锡齿轮",
+      "aliases": [],
+      "category": "材料·工业元件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:tin_ingot",
       "displayName": "锡锭",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_nugget",
+      "displayName": "锡粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_ore",
+      "displayName": "锡矿石",
       "aliases": [],
       "category": "材料·金属与矿物",
       "description": "",
@@ -2290,6 +3226,15 @@
       "category": "食材·蔬果菌菇",
       "description": "跨模组通用番茄/西红柿果实，避免不同模组番茄配方互不兼容。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tree_oil_bucket",
+      "displayName": "树油桶",
+      "aliases": [],
+      "category": "容器·流体桶",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "item",
@@ -2383,6 +3328,15 @@
     },
     {
       "type": "item",
+      "identifier": "common:white_rockwool",
+      "displayName": "白色石棉",
+      "aliases": [],
+      "category": "建材·方块与装饰",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
       "identifier": "common:wooden_chest",
       "displayName": "木质箱子",
       "aliases": [
@@ -2392,6 +3346,15 @@
       ],
       "category": "建材·方块与装饰",
       "description": "木质储物箱物品。",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:wrench",
+      "displayName": "扳手",
+      "aliases": [],
+      "category": "工具·实用器具",
+      "description": "",
       "status": "draft"
     },
     {
@@ -3933,6 +4896,249 @@
       "category": "原版方块·结构与交互",
       "description": "基岩版原生可编辑文字的告示牌方块集合（含立式、墙面与悬挂式告示牌）。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:armor",
+      "displayName": "防护套装",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:attachment",
+      "displayName": "管道连接件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:augment",
+      "displayName": "增强件与整合组件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:biofuel_ingredient",
+      "displayName": "生物燃料原料",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:capacitor",
+      "displayName": "通量电容",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:chiller_cast",
+      "displayName": "急速冷冻机铸模",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:device",
+      "displayName": "辅助设备",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:duct",
+      "displayName": "管道",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:dynamo",
+      "displayName": "能源炉",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:elemental_charge",
+      "displayName": "元素弹",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:elemental_drop",
+      "displayName": "元素生物材料",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:fabric",
+      "displayName": "织物",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:fertilizer",
+      "displayName": "肥料",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:fishing_supply",
+      "displayName": "水产捕捞用品",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:fluid_bucket",
+      "displayName": "流体桶",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:guide_book",
+      "displayName": "手册与教程书",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:machine",
+      "displayName": "加工机器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:machine_part",
+      "displayName": "机器零件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:phytosoil",
+      "displayName": "通量植育土",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:portable_storage",
+      "displayName": "便携存储容器",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:press_die",
+      "displayName": "多驱冲压机模具",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:security",
+      "displayName": "安全锁",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:spawn_egg",
+      "displayName": "刷怪蛋",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:syrup_bottle",
+      "displayName": "瓶装糖浆",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:tool",
+      "displayName": "工具",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:tool_part",
+      "displayName": "工具零件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "thermal:upgrade_kit",
+      "displayName": "升级套件",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
     },
     {
       "type": "block",
@@ -5664,6 +6870,297 @@
     "occultism:stripped_otherworld_log_natural": "去皮橡木原木",
     "occultism:stripped_otherworld_wood": "去皮异界木",
     "occultism:taboo_book": "禁忌之书",
-    "occultism:tallow_block": "动物油脂块"
+    "occultism:tallow_block": "动物油脂块",
+    "thermal:apatite": "磷灰石",
+    "thermal:apatite_dust": "磷灰石粉",
+    "thermal:aquachow": "水产饲料",
+    "thermal:area_radius_augment": "径向范围拓展",
+    "thermal:augment_efficiency": "能量回收装置",
+    "thermal:augment_speed": "辅助传导线圈",
+    "thermal:basalz_powder": "岩石粉",
+    "thermal:basalz_rod": "岩石裂骸",
+    "thermal:basalz_spawn_egg": "岩石人刷怪蛋",
+    "thermal:beekeeper_boots": "养蜂人靴子",
+    "thermal:beekeeper_chestplate": "养蜂人大褂",
+    "thermal:beekeeper_fabric": "梭织布",
+    "thermal:beekeeper_helmet": "养蜂人面罩",
+    "thermal:beekeeper_leggings": "养蜂人长裤",
+    "thermal:bioblend": "生物混合物",
+    "thermal:biocrude_bucket": "生物原油桶",
+    "thermal:biomass": "生物质",
+    "thermal:bitumen": "沥青",
+    "thermal:bitumen_block": "沥青块",
+    "thermal:blitz_powder": "狂风粉",
+    "thermal:blitz_rod": "狂风沙尘",
+    "thermal:blitz_spawn_egg": "狂风人刷怪蛋",
+    "thermal:blizz_powder": "暴雪粉",
+    "thermal:blizz_rod": "暴雪立方",
+    "thermal:blizz_spawn_egg": "暴雪人刷怪蛋",
+    "thermal:book": "热力工坊手册",
+    "thermal:brewer": "药水酿造机",
+    "thermal:bronze_coin": "青铜币",
+    "thermal:bronze_dust": "青铜粉",
+    "thermal:bronze_gear": "青铜齿轮",
+    "thermal:bronze_ingot": "青铜锭",
+    "thermal:bronze_plate": "青铜板",
+    "thermal:cache": "储物箱",
+    "thermal:cell": "能量单元",
+    "thermal:centrifuge": "离心机",
+    "thermal:charged_capacitor": "满充通量电容",
+    "thermal:charger": "能量灌注机",
+    "thermal:chiller_ball_cast": "球形铸模",
+    "thermal:chiller_ingot_cast": "锭铸模",
+    "thermal:chiller_rod_cast": "杆铸模",
+    "thermal:cinnabar": "朱砂",
+    "thermal:cinnabar_dust": "朱砂粉",
+    "thermal:coal_bucket": "液化煤桶",
+    "thermal:coal_coke": "焦煤",
+    "thermal:coal_dust": "煤粉",
+    "thermal:coil": "红石接收线圈",
+    "thermal:compactor": "多驱冲压机",
+    "thermal:compost": "堆肥",
+    "thermal:compression": "压缩能源炉",
+    "thermal:constantan_coin": "康铜币",
+    "thermal:constantan_dust": "康铜粉",
+    "thermal:constantan_gear": "康铜齿轮",
+    "thermal:constantan_ingot": "康铜锭",
+    "thermal:constantan_plate": "康铜板",
+    "thermal:copper_coin": "铜币",
+    "thermal:copper_dust": "铜粉",
+    "thermal:copper_gear": "铜齿轮",
+    "thermal:copper_nugget": "铜粒",
+    "thermal:copper_plate": "铜板",
+    "thermal:crafter": "循环装配台",
+    "thermal:creosote_bucket": "杂酚油桶",
+    "thermal:crucible": "熔岩炉",
+    "thermal:crude_oil_bucket": "石油桶",
+    "thermal:crystallizer": "结晶器",
+    "thermal:cured_rubber": "硫化橡胶",
+    "thermal:deep_aquachow": "底栖水产饲料",
+    "thermal:detonator": "遥控起爆器",
+    "thermal:device_collector": "真空箱子",
+    "thermal:device_composter": "批量堆肥器",
+    "thermal:device_hive_extractor": "蜂箱漏斗",
+    "thermal:device_potion_diffuser": "药水雾化器",
+    "thermal:device_soil_infuser": "植育土注能机",
+    "thermal:device_xp_condenser": "知识聚集器",
+    "thermal:diamond_dust": "钻石粉",
+    "thermal:diamond_gear": "钻石齿轮",
+    "thermal:disenchantment": "祛魔能源炉",
+    "thermal:diving_boots": "潜泳脚蹼",
+    "thermal:diving_chestplate": "潜泳胸甲",
+    "thermal:diving_fabric": "海晶面料",
+    "thermal:diving_helmet": "潜泳头盔",
+    "thermal:diving_leggings": "潜泳护腿",
+    "thermal:drill_head": "钻头",
+    "thermal:dynamo_fuel_augment": "多环泵注器",
+    "thermal:dynamo_output_augment": "辅助反应室",
+    "thermal:dynamo_throttle_augment": "激发场限制器",
+    "thermal:earth_charge": "裂岩弹",
+    "thermal:electrum_coin": "琥珀金币",
+    "thermal:electrum_dust": "琥珀金粉",
+    "thermal:electrum_gear": "琥珀金齿轮",
+    "thermal:electrum_ingot": "琥珀金锭",
+    "thermal:electrum_plate": "琥珀金板",
+    "thermal:emerald_dust": "绿宝石粉",
+    "thermal:enchanter": "附魔机",
+    "thermal:ender_bucket": "谐振末影桶",
+    "thermal:enderium_coin": "末影币",
+    "thermal:enderium_dust": "末影粉",
+    "thermal:enderium_gear": "末影齿轮",
+    "thermal:enderium_ingot": "末影锭",
+    "thermal:enderium_plate": "末影板",
+    "thermal:energy_cell_frame": "红石通量单元框架",
+    "thermal:energy_duct": "能量管道",
+    "thermal:energy_limiter_attachment": "连接件：红石通量限流器",
+    "thermal:enervation": "弱化能源炉",
+    "thermal:extruder": "造石机",
+    "thermal:filter_attachment": "连接件：过滤器",
+    "thermal:fisher": "水产捕捞器",
+    "thermal:florb": "流体球",
+    "thermal:fluid_cell_frame": "流体单元框架",
+    "thermal:fluid_duct": "流体管道",
+    "thermal:fluid_duct_windowed": "透明流体管道",
+    "thermal:fluid_filter_augment": "流体过滤规制",
+    "thermal:fluid_reservoir": "贮液器",
+    "thermal:fluid_tank_augment": "扩容储罐构造",
+    "thermal:fluid_tank_creative_augment": "创造储罐建构",
+    "thermal:flux_capacitor": "通量电容",
+    "thermal:flux_drill": "通量电钻",
+    "thermal:flux_grapple": "通量抓钩",
+    "thermal:flux_magnet": "通量磁铁",
+    "thermal:flux_saw": "通量电锯",
+    "thermal:frame": "机器框架",
+    "thermal:furnace": "红石炉",
+    "thermal:glowstone_bucket": "充能荧石桶",
+    "thermal:gold_coin": "金币",
+    "thermal:gold_dust": "金粉",
+    "thermal:gold_gear": "金齿轮",
+    "thermal:gold_plate": "金板",
+    "thermal:gourmand": "饕餮能源炉",
+    "thermal:grapple_hook": "抓钩部件",
+    "thermal:guide_book": "热力工坊教程书",
+    "thermal:hazmat_boots": "防化靴",
+    "thermal:hazmat_chestplate": "防化服",
+    "thermal:hazmat_fabric": "毒害隔离织物",
+    "thermal:hazmat_helmet": "防化盔",
+    "thermal:hazmat_leggings": "防化裤",
+    "thermal:heavy_oil_bucket": "重油桶",
+    "thermal:ice_charge": "瀑冰弹",
+    "thermal:insolator": "有机灌注器",
+    "thermal:invar_coin": "殷钢币",
+    "thermal:invar_dust": "殷钢粉",
+    "thermal:invar_gear": "殷钢齿轮",
+    "thermal:invar_ingot": "殷钢锭",
+    "thermal:invar_plate": "殷钢板",
+    "thermal:iron_coin": "铁币",
+    "thermal:iron_dust": "铁粉",
+    "thermal:iron_gear": "铁齿轮",
+    "thermal:iron_plate": "铁板",
+    "thermal:iron_rod": "铁杆",
+    "thermal:item_buffer": "物品分配器",
+    "thermal:item_duct": "物品管道",
+    "thermal:item_filter_augment": "物品过滤规制",
+    "thermal:junk_net": "垃圾打捞网",
+    "thermal:kit_hardened": "硬化升级套件",
+    "thermal:kit_reinforced": "强化升级套件",
+    "thermal:kit_resonant": "谐振升级套件",
+    "thermal:kit_signalum": "信素升级套件",
+    "thermal:lapidary": "珠宝能源炉",
+    "thermal:lapis_dust": "青金石粉",
+    "thermal:lapis_gear": "青金石齿轮",
+    "thermal:latex_bucket": "植物胶乳桶",
+    "thermal:lead_coin": "铅币",
+    "thermal:lead_dust": "铅粉",
+    "thermal:lead_gear": "铅齿轮",
+    "thermal:lead_ingot": "铅锭",
+    "thermal:lead_nugget": "铅粒",
+    "thermal:lead_ore": "铅矿石",
+    "thermal:lead_plate": "铅板",
+    "thermal:light_oil_bucket": "轻油桶",
+    "thermal:lightning_charge": "鸣雷弹",
+    "thermal:lock": "信素安全锁",
+    "thermal:lumium_coin": "流明币",
+    "thermal:lumium_dust": "流明粉",
+    "thermal:lumium_gear": "流明齿轮",
+    "thermal:lumium_ingot": "流明锭",
+    "thermal:lumium_plate": "流明板",
+    "thermal:machine_catalyst_augment": "触媒回收室",
+    "thermal:machine_catalyst_creative_augment": "创造回收室",
+    "thermal:machine_cycle_augment": "循环处理升级",
+    "thermal:machine_efficiency_augment": "通量效率升级",
+    "thermal:machine_efficiency_creative_augment": "创造通量提效",
+    "thermal:machine_null_augment": "辅助仙人掌",
+    "thermal:machine_output_augment": "辅助处理筛",
+    "thermal:machine_speed_augment": "通量链接放大器",
+    "thermal:magmatic": "热力能源炉",
+    "thermal:nickel_coin": "镍币",
+    "thermal:nickel_dust": "镍粉",
+    "thermal:nickel_gear": "镍齿轮",
+    "thermal:nickel_ingot": "镍锭",
+    "thermal:nickel_ore": "镍矿石",
+    "thermal:nickel_plate": "镍板",
+    "thermal:niter": "硝石",
+    "thermal:niter_dust": "硝石粉",
+    "thermal:nullifier": "焚毁炉",
+    "thermal:numismatic": "通货能源炉",
+    "thermal:obsidian_dust": "黑曜石粉",
+    "thermal:obsidian_glass": "硬化玻璃",
+    "thermal:oil_red_sand": "沥青红沙",
+    "thermal:oil_sand": "沥青沙",
+    "thermal:phytogro": "植育土",
+    "thermal:phytosoil": "通量植育土",
+    "thermal:platinum_coin": "铂币",
+    "thermal:platinum_dust": "铂粉",
+    "thermal:platinum_gear": "铂齿轮",
+    "thermal:platinum_ingot": "铂锭",
+    "thermal:platinum_ore": "铂矿石",
+    "thermal:platinum_plate": "铂板",
+    "thermal:potion_amplifier_augment": "炼金放大器",
+    "thermal:potion_duration_augment": "炼金延长器",
+    "thermal:potion_infuser": "药水注射器",
+    "thermal:potion_quiver": "药水箭袋",
+    "thermal:precipitator": "急速冷冻机",
+    "thermal:press_coin_die": "通货冲压模具",
+    "thermal:press_gear_die": "齿轮冲压模具",
+    "thermal:press_packing_2x2_die": "打包模具（2x2）",
+    "thermal:press_packing_3x3_die": "打包模具（3x3）",
+    "thermal:press_unpacking_die": "解包模具",
+    "thermal:pulverizer": "磨粉机",
+    "thermal:pyrolyzer": "热解炉",
+    "thermal:quartz_dust": "石英粉",
+    "thermal:reach_range_augment": "触及距离增强",
+    "thermal:reactant": "反应能源炉",
+    "thermal:redstone_bucket": "不稳红石桶",
+    "thermal:refined_biofuel_bucket": "纤维素燃料桶",
+    "thermal:refined_fuel_bucket": "精炼油桶",
+    "thermal:refinery": "流体精炼机",
+    "thermal:resin_bucket": "树脂桶",
+    "thermal:rf_coil_augment": "扩展通量线圈",
+    "thermal:rf_coil_creative_augment": "创造通量线圈",
+    "thermal:rf_coil_storage_augment": "稳态通量线圈",
+    "thermal:rf_coil_xfer_augment": "强导通量线圈",
+    "thermal:rf_potato": "马铃薯电容",
+    "thermal:rich_slag": "富矿渣",
+    "thermal:rosin": "松香",
+    "thermal:rs_control_augment": "红石反应机制",
+    "thermal:rubber": "橡胶",
+    "thermal:sap_bucket": "树汁桶",
+    "thermal:satchel": "背包",
+    "thermal:saw_blade": "锯片",
+    "thermal:sawdust": "木屑",
+    "thermal:sawmill": "锯木机",
+    "thermal:servo": "气动伺服器",
+    "thermal:servo_attachment": "连接件：伺服器",
+    "thermal:side_config_augment": "模块配置重构",
+    "thermal:signalum_coin": "信素币",
+    "thermal:signalum_dust": "信素粉",
+    "thermal:signalum_gear": "信素齿轮",
+    "thermal:signalum_ingot": "信素锭",
+    "thermal:signalum_plate": "信素板",
+    "thermal:silver_coin": "银币",
+    "thermal:silver_dust": "银粉",
+    "thermal:silver_gear": "银齿轮",
+    "thermal:silver_ingot": "银锭",
+    "thermal:silver_ore": "银矿石",
+    "thermal:silver_plate": "银板",
+    "thermal:slag": "矿渣",
+    "thermal:smelter": "感应炉",
+    "thermal:steam": "蒸汽能源炉",
+    "thermal:steel_coin": "钢币",
+    "thermal:steel_dust": "钢粉",
+    "thermal:steel_gear": "钢齿轮",
+    "thermal:steel_ingot": "钢锭",
+    "thermal:steel_plate": "钢板",
+    "thermal:stirling": "斯特林能源炉",
+    "thermal:strongbox": "保险箱",
+    "thermal:sulfur": "硫磺",
+    "thermal:sulfur_dust": "硫磺粉",
+    "thermal:syrup_bottle": "瓶装糖浆",
+    "thermal:syrup_bucket": "糖浆桶",
+    "thermal:tank": "便携储罐",
+    "thermal:tapper": "树汁提取器",
+    "thermal:tar": "焦油",
+    "thermal:tin_coin": "锡币",
+    "thermal:tin_dust": "锡粉",
+    "thermal:tin_gear": "锡齿轮",
+    "thermal:tin_ingot": "锡锭",
+    "thermal:tin_nugget": "锡粒",
+    "thermal:tin_ore": "锡矿石",
+    "thermal:tin_plate": "锡板",
+    "thermal:tinker_bench": "工匠工作台",
+    "thermal:transmission_coil": "红石传导线圈",
+    "thermal:transposer": "流体灌装机",
+    "thermal:tree_oil_bucket": "树油桶",
+    "thermal:turbo_servo_attachment": "连接件：涡轮伺服器",
+    "thermal:upgrade_augment_1": "硬化整合组件",
+    "thermal:upgrade_augment_2": "强化整合组件",
+    "thermal:upgrade_augment_3": "谐振整合组件",
+    "thermal:water_gen": "蓄水器",
+    "thermal:watering_can": "洒水壶",
+    "thermal:white_rockwool": "白色石棉",
+    "thermal:wrench": "新月锤",
+    "thermal:xp_crystal": "洞见水晶",
+    "thermal:xp_storage_augment": "知识浓缩器"
   }
 }

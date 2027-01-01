@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:constantan_gear",
+  "items": [
+    "thermal:constantan_gear"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:obsidian_dust",
+  "items": [
+    "thermal:obsidian_dust"
+  ]
+}

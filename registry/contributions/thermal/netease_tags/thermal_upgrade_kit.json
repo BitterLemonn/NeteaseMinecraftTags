@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "thermal:upgrade_kit",
+  "items": [
+    "thermal:kit_hardened",
+    "thermal:kit_reinforced",
+    "thermal:kit_signalum",
+    "thermal:kit_resonant"
+  ]
+}

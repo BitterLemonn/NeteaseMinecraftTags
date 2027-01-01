@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "thermal:spawn_egg",
+  "items": [
+    "thermal:basalz_spawn_egg",
+    "thermal:blitz_spawn_egg",
+    "thermal:blizz_spawn_egg"
+  ]
+}

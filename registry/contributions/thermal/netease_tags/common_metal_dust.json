@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:metal_dust",
+  "items": [
+    "#common:bronze_dust",
+    "#common:constantan_dust",
+    "#common:copper_dust",
+    "#common:electrum_dust",
+    "#common:enderium_dust",
+    "#common:gold_dust",
+    "#common:invar_dust",
+    "#common:iron_dust",
+    "#common:lead_dust",
+    "#common:lumium_dust",
+    "#common:nickel_dust",
+    "#common:platinum_dust",
+    "#common:signalum_dust",
+    "#common:silver_dust",
+    "#common:steel_dust",
+    "#common:tin_dust"
+  ]
+}

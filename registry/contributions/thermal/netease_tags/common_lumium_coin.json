@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lumium_coin",
+  "items": [
+    "thermal:lumium_coin"
+  ]
+}

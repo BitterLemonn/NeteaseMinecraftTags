@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bronze_coin",
+  "items": [
+    "thermal:bronze_coin"
+  ]
+}

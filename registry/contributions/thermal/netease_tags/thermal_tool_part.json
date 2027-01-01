@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "thermal:tool_part",
+  "items": [
+    "thermal:drill_head",
+    "thermal:saw_blade",
+    "thermal:grapple_hook"
+  ]
+}

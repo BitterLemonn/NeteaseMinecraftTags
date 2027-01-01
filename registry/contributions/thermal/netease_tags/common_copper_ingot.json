@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:copper_ingot",
+  "items": [
+    "minecraft:copper_ingot"
+  ]
+}

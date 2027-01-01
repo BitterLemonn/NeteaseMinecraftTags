@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:cinnabar_dust",
+  "items": [
+    "thermal:cinnabar_dust"
+  ]
+}

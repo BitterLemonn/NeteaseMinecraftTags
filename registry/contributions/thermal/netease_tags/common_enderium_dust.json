@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:enderium_dust",
+  "items": [
+    "thermal:enderium_dust"
+  ]
+}

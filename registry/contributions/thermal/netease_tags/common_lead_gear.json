@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_gear",
+  "items": [
+    "thermal:lead_gear"
+  ]
+}

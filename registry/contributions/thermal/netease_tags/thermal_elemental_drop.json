@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "thermal:elemental_drop",
+  "items": [
+    "thermal:basalz_rod",
+    "thermal:basalz_powder",
+    "thermal:blitz_rod",
+    "thermal:blitz_powder",
+    "thermal:blizz_rod",
+    "thermal:blizz_powder"
+  ]
+}

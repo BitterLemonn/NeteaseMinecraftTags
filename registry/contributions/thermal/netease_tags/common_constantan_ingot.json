@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:constantan_ingot",
+  "items": [
+    "thermal:constantan_ingot"
+  ]
+}

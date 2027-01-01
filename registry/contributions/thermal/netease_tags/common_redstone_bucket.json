@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:redstone_bucket",
+  "items": [
+    "thermal:redstone_bucket"
+  ]
+}

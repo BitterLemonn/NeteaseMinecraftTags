@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iron_rod",
+  "items": [
+    "thermal:iron_rod"
+  ]
+}

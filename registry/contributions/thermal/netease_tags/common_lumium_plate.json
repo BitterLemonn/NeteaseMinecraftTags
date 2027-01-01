@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lumium_plate",
+  "items": [
+    "thermal:lumium_plate"
+  ]
+}
