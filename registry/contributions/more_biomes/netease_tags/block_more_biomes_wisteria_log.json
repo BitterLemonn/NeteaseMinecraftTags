@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:wisteria_log",
+  "items": [
+    "more_biomes:stripped_wisteria_log",
+    "more_biomes:wisteria_hollow_log",
+    "more_biomes:wisteria_log"
+  ]
+}

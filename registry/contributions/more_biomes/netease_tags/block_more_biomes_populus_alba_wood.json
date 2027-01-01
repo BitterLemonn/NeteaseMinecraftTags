@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:populus_alba_wood",
+  "items": [
+    "more_biomes:populus_alba_wood",
+    "more_biomes:stripped_populus_alba_wood"
+  ]
+}

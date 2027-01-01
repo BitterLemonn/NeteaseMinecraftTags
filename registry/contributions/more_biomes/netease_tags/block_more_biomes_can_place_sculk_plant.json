@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:can_place_sculk_plant",
+  "items": [
+    "more_biomes:sculk_sedimentary",
+    "more_biomes:sculk_stone",
+    "more_biomes:sculk_turf_1",
+    "more_biomes:sculk_turf_2"
+  ]
+}

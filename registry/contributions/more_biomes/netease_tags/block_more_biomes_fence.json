@@ -1,0 +1,17 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:fence",
+  "items": [
+    "more_biomes:breadfruit_fence",
+    "more_biomes:cloudwood_fence",
+    "more_biomes:ender_fence",
+    "more_biomes:ephedra_fence",
+    "more_biomes:fir_fence",
+    "more_biomes:jacaranda_fence",
+    "more_biomes:korean_pine_fence",
+    "more_biomes:maple_fence",
+    "more_biomes:populus_alba_fence",
+    "more_biomes:shulker_fence",
+    "more_biomes:wisteria_fence"
+  ]
+}

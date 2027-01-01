@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:shulker_wood",
+  "items": [
+    "more_biomes:shulker_wood",
+    "more_biomes:stripped_shulker_wood"
+  ]
+}

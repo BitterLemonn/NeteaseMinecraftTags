@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:wisteria_wood",
+  "items": [
+    "more_biomes:stripped_wisteria_wood",
+    "more_biomes:wisteria_wood"
+  ]
+}

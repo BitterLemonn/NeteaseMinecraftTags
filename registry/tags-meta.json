@@ -3974,6 +3974,420 @@
       "category": "原版方块·材质地貌",
       "description": "基岩版原生木质方块集合，涵盖原木、木板、木门、木台阶、告示牌、工作台等木质建筑方块。",
       "status": "verified"
+    },
+    {
+      "type": "item",
+      "identifier": "common:bronze_nugget",
+      "displayName": "青铜粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:metal_nugget",
+      "displayName": "通用金属粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "common:stairs",
+      "displayName": "通用楼梯方块",
+      "aliases": [],
+      "category": "方块·建筑构件",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "common:tin_nugget",
+      "displayName": "锡粒",
+      "aliases": [],
+      "category": "材料·金属与矿物",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "halloween:suspicious_pumpkin",
+      "displayName": "可疑的南瓜",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "more_biomes:boats",
+      "displayName": "船与运输船",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:bone_meal_spread",
+      "displayName": "可用骨粉扩散的植物",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:breadfruit_log",
+      "displayName": "面包树原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:breadfruit_wood",
+      "displayName": "面包树木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:can_be_stripped",
+      "displayName": "可去皮木质方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:can_place_end_plant",
+      "displayName": "末地植物种植基底",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:can_place_sculk_plant",
+      "displayName": "幽匿植物种植基底",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:cloudwood_log",
+      "displayName": "云木原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:cloudwood_wood",
+      "displayName": "云木木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:door",
+      "displayName": "木门",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:ender_log",
+      "displayName": "末影原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:ender_wood",
+      "displayName": "末影木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:ephedra_log",
+      "displayName": "麻黄原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:ephedra_wood",
+      "displayName": "麻黄木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:fence",
+      "displayName": "木栅栏",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:fence_gate",
+      "displayName": "木栅栏门",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:fir_log",
+      "displayName": "冷杉原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:fir_wood",
+      "displayName": "冷杉木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:grass_protect",
+      "displayName": "保护下方草方块的方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:hanging_cobweb",
+      "displayName": "悬挂的蛛网",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:jacaranda_log",
+      "displayName": "蓝花楹原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:jacaranda_wood",
+      "displayName": "蓝花楹木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:korean_pine_log",
+      "displayName": "红松原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:korean_pine_wood",
+      "displayName": "红松木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:leaf_litter",
+      "displayName": "落叶",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:log",
+      "displayName": "原木及其构件",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:maple_log",
+      "displayName": "枫树原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:maple_wood",
+      "displayName": "枫树木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:non_solid",
+      "displayName": "非实心方块",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:populus_alba_log",
+      "displayName": "白杨树原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:populus_alba_wood",
+      "displayName": "白杨树木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:pressure_plate",
+      "displayName": "木质压力板",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "item",
+      "identifier": "more_biomes:seasoning",
+      "displayName": "调味料",
+      "aliases": [],
+      "category": "物品·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:shulker_log",
+      "displayName": "潜影原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:shulker_wood",
+      "displayName": "潜影木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:slim_cactus",
+      "displayName": "细仙人掌",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:teleport_monument",
+      "displayName": "传送石碑",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:trapdoor",
+      "displayName": "木制活板门",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:wisteria_log",
+      "displayName": "紫藤原木组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:wisteria_wood",
+      "displayName": "紫藤木头组",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
+    },
+    {
+      "type": "block",
+      "identifier": "more_biomes:wood",
+      "displayName": "木头及其构件",
+      "aliases": [],
+      "category": "方块·模组专用",
+      "description": "",
+      "status": "draft"
     }
   ],
   "itemLabels": {

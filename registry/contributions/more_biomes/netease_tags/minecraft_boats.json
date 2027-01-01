@@ -1,0 +1,26 @@
+{
+  "type": "item",
+  "identifier": "minecraft:boats",
+  "items": [
+    "more_biomes:boat_breadfruit",
+    "more_biomes:boat_cloudwood",
+    "more_biomes:boat_ender",
+    "more_biomes:boat_fir",
+    "more_biomes:boat_jacaranda",
+    "more_biomes:boat_korean_pine",
+    "more_biomes:boat_maple",
+    "more_biomes:boat_populus_alba",
+    "more_biomes:boat_shulker",
+    "more_biomes:boat_wisteria",
+    "more_biomes:chest_boat_breadfruit",
+    "more_biomes:chest_boat_cloudwood",
+    "more_biomes:chest_boat_ender",
+    "more_biomes:chest_boat_fir",
+    "more_biomes:chest_boat_jacaranda",
+    "more_biomes:chest_boat_korean_pine",
+    "more_biomes:chest_boat_maple",
+    "more_biomes:chest_boat_populus_alba",
+    "more_biomes:chest_boat_shulker",
+    "more_biomes:chest_boat_wisteria"
+  ]
+}

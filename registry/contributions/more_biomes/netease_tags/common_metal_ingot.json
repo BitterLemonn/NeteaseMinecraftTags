@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:metal_ingot",
+  "items": [
+    "more_biomes:bronze_ingot",
+    "more_biomes:tin_ingot"
+  ]
+}

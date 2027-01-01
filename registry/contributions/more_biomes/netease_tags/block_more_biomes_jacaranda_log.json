@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:jacaranda_log",
+  "items": [
+    "more_biomes:jacaranda_hollow_log",
+    "more_biomes:jacaranda_log",
+    "more_biomes:stripped_jacaranda_log"
+  ]
+}

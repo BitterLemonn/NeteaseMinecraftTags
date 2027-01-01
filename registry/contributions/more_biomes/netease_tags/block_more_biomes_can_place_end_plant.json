@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:can_place_end_plant",
+  "items": [
+    "more_biomes:ender_turf",
+    "more_biomes:shulker_turf"
+  ]
+}

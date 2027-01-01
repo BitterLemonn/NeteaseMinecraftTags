@@ -1,0 +1,13 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:leaf_litter",
+  "items": [
+    "more_biomes:cloudwood_leaves_carpet",
+    "more_biomes:jacaranda_leaves_carpet",
+    "more_biomes:maple_leaves_carpet",
+    "more_biomes:maple_leaves_orange_carpet",
+    "more_biomes:maple_leaves_yellow_carpet",
+    "more_biomes:populus_alba_leaves_carpet",
+    "more_biomes:wisteria_leaves_carpet"
+  ]
+}

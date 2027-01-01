@@ -1,0 +1,11 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:maple_log",
+  "items": [
+    "more_biomes:empty_maple_log",
+    "more_biomes:full_maple_log",
+    "more_biomes:maple_hollow_log",
+    "more_biomes:maple_log",
+    "more_biomes:stripped_maple_log"
+  ]
+}

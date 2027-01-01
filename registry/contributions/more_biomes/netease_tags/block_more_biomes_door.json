@@ -1,0 +1,17 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:door",
+  "items": [
+    "more_biomes:breadfruit_door",
+    "more_biomes:cloudwood_door",
+    "more_biomes:ender_door",
+    "more_biomes:ephedra_door",
+    "more_biomes:fir_door",
+    "more_biomes:jacaranda_door",
+    "more_biomes:korean_pine_door",
+    "more_biomes:maple_door",
+    "more_biomes:populus_alba_door",
+    "more_biomes:shulker_door",
+    "more_biomes:wisteria_door"
+  ]
+}

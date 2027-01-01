@@ -1,0 +1,13 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:korean_pine_log",
+  "items": [
+    "more_biomes:korean_pine_hollow_log",
+    "more_biomes:korean_pine_log",
+    "more_biomes:korean_pine_log_small",
+    "more_biomes:korean_pine_wood_small",
+    "more_biomes:stripped_korean_pine_log",
+    "more_biomes:stripped_korean_pine_log_small",
+    "more_biomes:stripped_korean_pine_wood_small"
+  ]
+}

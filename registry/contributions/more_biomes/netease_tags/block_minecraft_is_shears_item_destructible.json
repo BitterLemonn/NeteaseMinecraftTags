@@ -1,0 +1,29 @@
+{
+  "type": "block",
+  "identifier": "minecraft:is_shears_item_destructible",
+  "items": [
+    "more_biomes:breadfruit_leaves",
+    "more_biomes:cloudwood_leaves",
+    "more_biomes:cloudwood_leaves_carpet",
+    "more_biomes:ender_leaves",
+    "more_biomes:ephedra_leaves",
+    "more_biomes:fir_leaves",
+    "more_biomes:jacaranda_leaves",
+    "more_biomes:jacaranda_leaves_carpet",
+    "more_biomes:korean_pine_leaves",
+    "more_biomes:maple_leaves",
+    "more_biomes:maple_leaves_carpet",
+    "more_biomes:maple_leaves_orange",
+    "more_biomes:maple_leaves_orange_carpet",
+    "more_biomes:maple_leaves_yellow",
+    "more_biomes:maple_leaves_yellow_carpet",
+    "more_biomes:populus_alba_leaves",
+    "more_biomes:populus_alba_leaves_carpet",
+    "more_biomes:sculk_leaves",
+    "more_biomes:shulker_leaves",
+    "more_biomes:violet_end_leaves",
+    "more_biomes:white_cherry_leaves",
+    "more_biomes:wisteria_leaves",
+    "more_biomes:wisteria_leaves_carpet"
+  ]
+}

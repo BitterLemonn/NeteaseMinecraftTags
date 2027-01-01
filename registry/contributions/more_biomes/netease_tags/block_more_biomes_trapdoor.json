@@ -1,0 +1,17 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:trapdoor",
+  "items": [
+    "more_biomes:breadfruit_trapdoor",
+    "more_biomes:cloudwood_trapdoor",
+    "more_biomes:ender_trapdoor",
+    "more_biomes:ephedra_trapdoor",
+    "more_biomes:fir_trapdoor",
+    "more_biomes:jacaranda_trapdoor",
+    "more_biomes:korean_pine_trapdoor",
+    "more_biomes:maple_trapdoor",
+    "more_biomes:populus_alba_trapdoor",
+    "more_biomes:shulker_trapdoor",
+    "more_biomes:wisteria_trapdoor"
+  ]
+}

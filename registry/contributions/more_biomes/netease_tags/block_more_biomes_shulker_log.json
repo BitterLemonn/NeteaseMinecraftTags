@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:shulker_log",
+  "items": [
+    "more_biomes:shulker_hollow_log",
+    "more_biomes:shulker_log",
+    "more_biomes:stripped_shulker_log"
+  ]
+}

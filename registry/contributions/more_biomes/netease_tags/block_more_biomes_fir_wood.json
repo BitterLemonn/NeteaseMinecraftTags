@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:fir_wood",
+  "items": [
+    "more_biomes:fir_wood",
+    "more_biomes:stripped_fir_wood"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "block",
+  "identifier": "more_biomes:teleport_monument",
+  "items": [
+    "more_biomes:black_teleport_monument",
+    "more_biomes:blue_teleport_monument",
+    "more_biomes:brown_teleport_monument",
+    "more_biomes:cyan_teleport_monument",
+    "more_biomes:gray_teleport_monument",
+    "more_biomes:green_teleport_monument",
+    "more_biomes:light_blue_teleport_monument",
+    "more_biomes:light_gray_teleport_monument",
+    "more_biomes:lime_teleport_monument",
+    "more_biomes:magenta_teleport_monument",
+    "more_biomes:orange_teleport_monument",
+    "more_biomes:pink_teleport_monument",
+    "more_biomes:purple_teleport_monument",
+    "more_biomes:red_teleport_monument",
+    "more_biomes:white_teleport_monument",
+    "more_biomes:yellow_teleport_monument"
+  ]
+}

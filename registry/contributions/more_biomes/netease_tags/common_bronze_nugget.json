@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:bronze_nugget",
+  "items": [
+    "more_biomes:bronze_nugget"
+  ]
+}

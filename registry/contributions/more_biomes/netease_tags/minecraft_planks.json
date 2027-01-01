@@ -1,0 +1,17 @@
+{
+  "type": "item",
+  "identifier": "minecraft:planks",
+  "items": [
+    "more_biomes:breadfruit_planks",
+    "more_biomes:cloudwood_planks",
+    "more_biomes:ender_planks",
+    "more_biomes:ephedra_planks",
+    "more_biomes:fir_planks",
+    "more_biomes:jacaranda_planks",
+    "more_biomes:korean_pine_planks",
+    "more_biomes:maple_planks",
+    "more_biomes:populus_alba_planks",
+    "more_biomes:shulker_planks",
+    "more_biomes:wisteria_planks"
+  ]
+}

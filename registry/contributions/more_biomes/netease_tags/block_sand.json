@@ -1,0 +1,10 @@
+{
+  "type": "block",
+  "identifier": "sand",
+  "items": [
+    "more_biomes:black_sand",
+    "more_biomes:dried_mud",
+    "more_biomes:kaolin_dirt",
+    "more_biomes:mossy_black_sand"
+  ]
+}

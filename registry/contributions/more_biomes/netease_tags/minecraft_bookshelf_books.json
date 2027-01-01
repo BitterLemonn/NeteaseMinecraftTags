@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "minecraft:bookshelf_books",
+  "items": [
+    "more_biomes:tome_of_natures_book"
+  ]
+}
