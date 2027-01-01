@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:electrum_plate",
+  "items": [
+    "immersiveengineering:plate_electrum"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:wire_cutter",
+  "items": [
+    "immersiveengineering:wirecutter"
+  ]
+}

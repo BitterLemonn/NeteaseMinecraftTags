@@ -1,0 +1,14 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:motor_drill",
+  "items": [
+    "immersiveengineering:drill",
+    "immersiveengineering:drill_iron_1",
+    "immersiveengineering:drill_iron_2",
+    "immersiveengineering:drill_iron_3",
+    "immersiveengineering:drill_steel_0",
+    "immersiveengineering:drill_steel_1",
+    "immersiveengineering:drill_steel_2",
+    "immersiveengineering:drill_steel_3"
+  ]
+}

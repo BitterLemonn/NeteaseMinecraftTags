@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:casing",
+  "items": [
+    "immersiveengineering:empty_casing",
+    "immersiveengineering:empty_shell"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:foot_armor",
+  "items": [
+    "immersiveengineering:armor_faraday_boots",
+    "immersiveengineering:armor_steel_boots"
+  ]
+}

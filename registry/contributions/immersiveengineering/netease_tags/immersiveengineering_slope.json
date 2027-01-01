@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:slope",
+  "items": [
+    "immersiveengineering:alu_slope",
+    "immersiveengineering:steel_slope"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:constantan_plate",
+  "items": [
+    "immersiveengineering:plate_constantan"
+  ]
+}

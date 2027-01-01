@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_shovel",
+  "items": [
+    "immersiveengineering:shovel_steel"
+  ]
+}

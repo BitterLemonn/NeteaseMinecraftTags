@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:metal_ladder",
+  "items": [
+    "immersiveengineering:metal_ladder_alu",
+    "immersiveengineering:metal_ladder_none",
+    "immersiveengineering:metal_ladder_steel"
+  ]
+}

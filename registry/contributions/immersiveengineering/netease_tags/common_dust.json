@@ -1,0 +1,22 @@
+{
+  "type": "item",
+  "identifier": "common:dust",
+  "items": [
+    "immersiveengineering:dust_aluminum",
+    "immersiveengineering:dust_coke",
+    "immersiveengineering:dust_constantan",
+    "immersiveengineering:dust_copper",
+    "immersiveengineering:dust_electrum",
+    "immersiveengineering:dust_gold",
+    "immersiveengineering:dust_hop_graphite",
+    "immersiveengineering:dust_iron",
+    "immersiveengineering:dust_lead",
+    "immersiveengineering:dust_nickel",
+    "immersiveengineering:dust_saltpeter",
+    "immersiveengineering:dust_silver",
+    "immersiveengineering:dust_steel",
+    "immersiveengineering:dust_sulfur",
+    "immersiveengineering:dust_uranium",
+    "immersiveengineering:dust_wood"
+  ]
+}

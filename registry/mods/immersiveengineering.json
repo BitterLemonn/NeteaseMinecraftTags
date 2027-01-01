@@ -1,0 +1,10 @@
+{
+  "modId": "immersiveengineering",
+  "name": "沉浸工程 (Immersive Engineering)",
+  "author": "SuperScript",
+  "description": "网易《我的世界》沉浸工程非官方移植版，包含矿石冶炼、金属加工、多方块机器、架空输电与自动化物流。",
+  "repoUrl": "https://github.com/DoyenStudio/IE-Bedrock-Mod",
+  "neteaseUrl": "",
+  "verified": false,
+  "isVanilla": false
+}

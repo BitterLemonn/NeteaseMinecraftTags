@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:shield",
+  "items": [
+    "immersiveengineering:shield"
+  ]
+}

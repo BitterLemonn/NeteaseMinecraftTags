@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_wire",
+  "items": [
+    "immersiveengineering:wire_lead"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:fluorescent_tube",
+  "items": [
+    "immersiveengineering:fluorescent_tube"
+  ]
+}

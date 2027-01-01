@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:treated_wood_rod",
+  "items": [
+    "immersiveengineering:stick_treated"
+  ]
+}

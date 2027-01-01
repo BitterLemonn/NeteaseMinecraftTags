@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:post",
+  "items": [
+    "immersiveengineering:alu_post",
+    "immersiveengineering:steel_post",
+    "immersiveengineering:treated_post"
+  ]
+}

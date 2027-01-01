@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "common:rod",
+  "items": [
+    "immersiveengineering:stick_aluminum",
+    "immersiveengineering:stick_iron",
+    "immersiveengineering:stick_netherite",
+    "immersiveengineering:stick_steel",
+    "immersiveengineering:stick_treated"
+  ]
+}

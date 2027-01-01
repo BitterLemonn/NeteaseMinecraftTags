@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:fluid_barrel",
+  "items": [
+    "immersiveengineering:metal_barrel",
+    "immersiveengineering:wooden_barrel"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:constantan_sheetmetal",
+  "items": [
+    "immersiveengineering:sheetmetal_constantan"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:circuit_logic",
+  "items": [
+    "immersiveengineering:electron_tube"
+  ]
+}

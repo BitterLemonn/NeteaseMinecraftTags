@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "minecraft:is_pickaxe",
+  "items": [
+    "immersiveengineering:pickaxe_steel"
+  ]
+}

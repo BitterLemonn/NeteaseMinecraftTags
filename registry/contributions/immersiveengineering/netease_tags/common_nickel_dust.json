@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:nickel_dust",
+  "items": [
+    "immersiveengineering:dust_nickel"
+  ]
+}

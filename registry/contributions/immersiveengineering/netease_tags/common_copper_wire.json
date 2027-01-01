@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:copper_wire",
+  "items": [
+    "immersiveengineering:wire_copper"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:wallmount",
+  "items": [
+    "immersiveengineering:alu_wallmount",
+    "immersiveengineering:steel_wallmount",
+    "immersiveengineering:treated_wallmount"
+  ]
+}

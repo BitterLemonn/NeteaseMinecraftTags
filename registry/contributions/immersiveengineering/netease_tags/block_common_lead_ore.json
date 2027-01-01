@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:lead_ore",
+  "items": [
+    "immersiveengineering:deepslate_ore_lead",
+    "immersiveengineering:ore_lead"
+  ]
+}

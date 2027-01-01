@@ -1,0 +1,19 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:concrete",
+  "items": [
+    "immersiveengineering:concrete",
+    "immersiveengineering:concrete_brick",
+    "immersiveengineering:concrete_brick_cracked",
+    "immersiveengineering:concrete_chiseled",
+    "immersiveengineering:concrete_leaded",
+    "immersiveengineering:concrete_pillar",
+    "immersiveengineering:concrete_quarter",
+    "immersiveengineering:concrete_reinforced",
+    "immersiveengineering:concrete_reinforced_tile",
+    "immersiveengineering:concrete_sheet",
+    "immersiveengineering:concrete_sprayed",
+    "immersiveengineering:concrete_three_quarter",
+    "immersiveengineering:concrete_tile"
+  ]
+}

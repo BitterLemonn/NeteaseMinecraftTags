@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:shader_bag",
+  "items": [
+    "immersiveengineering:shader_bag_common",
+    "immersiveengineering:shader_bag_epic",
+    "immersiveengineering:shader_bag_immersiveengineering_masterwork",
+    "immersiveengineering:shader_bag_rare",
+    "immersiveengineering:shader_bag_uncommon"
+  ]
+}

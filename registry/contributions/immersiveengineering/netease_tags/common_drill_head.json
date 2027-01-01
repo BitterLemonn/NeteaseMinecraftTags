@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:drill_head",
+  "items": [
+    "immersiveengineering:drillhead_iron",
+    "immersiveengineering:drillhead_steel"
+  ]
+}

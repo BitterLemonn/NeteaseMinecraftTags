@@ -1,0 +1,29 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:tool_upgrade",
+  "items": [
+    "immersiveengineering:toolupgrade_buzzsaw_spareblades",
+    "immersiveengineering:toolupgrade_chemthrower_focus",
+    "immersiveengineering:toolupgrade_chemthrower_multitank",
+    "immersiveengineering:toolupgrade_drill_capacity",
+    "immersiveengineering:toolupgrade_drill_damage",
+    "immersiveengineering:toolupgrade_drill_fortune",
+    "immersiveengineering:toolupgrade_drill_lube",
+    "immersiveengineering:toolupgrade_drill_waterproof",
+    "immersiveengineering:toolupgrade_powerpack_antenna",
+    "immersiveengineering:toolupgrade_powerpack_induction",
+    "immersiveengineering:toolupgrade_powerpack_magnet",
+    "immersiveengineering:toolupgrade_powerpack_tesla",
+    "immersiveengineering:toolupgrade_railgun_capacitors",
+    "immersiveengineering:toolupgrade_railgun_scope",
+    "immersiveengineering:toolupgrade_revolver_bayonet",
+    "immersiveengineering:toolupgrade_revolver_electro",
+    "immersiveengineering:toolupgrade_revolver_magazine",
+    "immersiveengineering:toolupgrade_shield_flash",
+    "immersiveengineering:toolupgrade_shield_magnet",
+    "immersiveengineering:toolupgrade_shield_shock",
+    "immersiveengineering:toolupgrade_skyhook_insulation",
+    "immersiveengineering:toolupgrade_skyhook_mace",
+    "immersiveengineering:toolupgrade_skyhook_slope"
+  ]
+}

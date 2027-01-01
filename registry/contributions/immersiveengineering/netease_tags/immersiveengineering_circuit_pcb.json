@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:circuit_pcb",
+  "items": [
+    "immersiveengineering:circuit_board"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:leg_armor",
+  "items": [
+    "immersiveengineering:armor_faraday_leggings",
+    "immersiveengineering:armor_steel_leggings"
+  ]
+}

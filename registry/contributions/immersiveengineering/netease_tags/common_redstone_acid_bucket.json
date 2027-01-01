@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:redstone_acid_bucket",
+  "items": [
+    "immersiveengineering:redstone_acid_bucket"
+  ]
+}

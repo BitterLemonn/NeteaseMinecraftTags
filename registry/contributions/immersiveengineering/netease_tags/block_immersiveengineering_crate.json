@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:crate",
+  "items": [
+    "immersiveengineering:crate",
+    "immersiveengineering:reinforced_crate"
+  ]
+}

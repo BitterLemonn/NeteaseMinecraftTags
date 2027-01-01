@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:portable_storage",
+  "items": [
+    "immersiveengineering:jerrycan",
+    "immersiveengineering:toolbox"
+  ]
+}

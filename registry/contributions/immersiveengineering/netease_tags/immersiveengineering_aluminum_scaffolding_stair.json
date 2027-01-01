@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:aluminum_scaffolding_stair",
+  "items": [
+    "immersiveengineering:stairs_alu_scaffolding_grate_top",
+    "immersiveengineering:stairs_alu_scaffolding_standard",
+    "immersiveengineering:stairs_alu_scaffolding_wooden_top"
+  ]
+}

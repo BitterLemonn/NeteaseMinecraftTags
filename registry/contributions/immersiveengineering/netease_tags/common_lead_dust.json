@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_dust",
+  "items": [
+    "immersiveengineering:dust_lead"
+  ]
+}

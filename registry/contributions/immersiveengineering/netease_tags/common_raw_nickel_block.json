@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:raw_nickel_block",
+  "items": [
+    "immersiveengineering:raw_block_nickel"
+  ]
+}

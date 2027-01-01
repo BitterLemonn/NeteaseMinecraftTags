@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "common:window",
+  "items": [
+    "immersiveengineering:alu_window",
+    "immersiveengineering:reinforced_window",
+    "immersiveengineering:steel_window",
+    "immersiveengineering:treated_window"
+  ]
+}

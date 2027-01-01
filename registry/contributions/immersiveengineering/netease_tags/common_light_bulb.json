@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:light_bulb",
+  "items": [
+    "immersiveengineering:light_bulb"
+  ]
+}

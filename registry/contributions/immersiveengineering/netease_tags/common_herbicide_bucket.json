@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:herbicide_bucket",
+  "items": [
+    "immersiveengineering:herbicide_bucket"
+  ]
+}

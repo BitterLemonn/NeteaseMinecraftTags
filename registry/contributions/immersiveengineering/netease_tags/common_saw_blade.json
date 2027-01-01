@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "common:saw_blade",
+  "items": [
+    "immersiveengineering:grindingdisk",
+    "immersiveengineering:rockcutter",
+    "immersiveengineering:sawblade"
+  ]
+}

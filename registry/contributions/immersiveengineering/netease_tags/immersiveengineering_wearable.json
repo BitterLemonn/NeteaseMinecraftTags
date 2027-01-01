@@ -1,0 +1,12 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:wearable",
+  "items": [
+    "immersiveengineering:earmuffs",
+    "immersiveengineering:glider",
+    "immersiveengineering:maneuver_gear",
+    "immersiveengineering:powerpack",
+    "immersiveengineering:worn_crate",
+    "immersiveengineering:worn_reinforced_crate"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:steel_tool",
+  "items": [
+    "immersiveengineering:axe_steel",
+    "immersiveengineering:hoe_steel",
+    "immersiveengineering:pickaxe_steel",
+    "immersiveengineering:shovel_steel"
+  ]
+}

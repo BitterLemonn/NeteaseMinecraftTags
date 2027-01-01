@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:circuit_solder",
+  "items": [
+    "immersiveengineering:wire_copper",
+    "immersiveengineering:wire_lead"
+  ]
+}

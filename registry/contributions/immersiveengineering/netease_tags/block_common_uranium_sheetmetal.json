@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:uranium_sheetmetal",
+  "items": [
+    "immersiveengineering:sheetmetal_uranium"
+  ]
+}

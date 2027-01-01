@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:constantan_block",
+  "items": [
+    "immersiveengineering:storage_constantan"
+  ]
+}

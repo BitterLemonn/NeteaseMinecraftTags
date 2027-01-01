@@ -1,0 +1,14 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:blueprint",
+  "items": [
+    "immersiveengineering:blueprint",
+    "immersiveengineering:blueprint_automatons",
+    "immersiveengineering:blueprint_bannerpatterns",
+    "immersiveengineering:blueprint_bullet",
+    "immersiveengineering:blueprint_components",
+    "immersiveengineering:blueprint_molds",
+    "immersiveengineering:blueprint_special_bullet",
+    "immersiveengineering:blueprint_warning_sign"
+  ]
+}

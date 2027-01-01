@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:power_connector",
+  "items": [
+    "immersiveengineering:connector_hv",
+    "immersiveengineering:connector_lv",
+    "immersiveengineering:connector_mv"
+  ]
+}

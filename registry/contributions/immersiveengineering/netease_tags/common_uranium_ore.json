@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:uranium_ore",
+  "items": [
+    "immersiveengineering:deepslate_ore_uranium",
+    "immersiveengineering:ore_uranium"
+  ]
+}

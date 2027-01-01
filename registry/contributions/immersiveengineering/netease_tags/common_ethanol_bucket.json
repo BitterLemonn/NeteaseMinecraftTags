@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:ethanol_bucket",
+  "items": [
+    "immersiveengineering:ethanol_bucket"
+  ]
+}

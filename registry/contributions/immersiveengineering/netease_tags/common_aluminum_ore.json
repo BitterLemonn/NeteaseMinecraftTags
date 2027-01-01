@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "common:aluminum_ore",
+  "items": [
+    "immersiveengineering:deepslate_ore_aluminum",
+    "immersiveengineering:ore_aluminum"
+  ]
+}

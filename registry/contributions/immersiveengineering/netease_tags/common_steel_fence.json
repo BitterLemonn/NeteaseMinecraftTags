@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:steel_fence",
+  "items": [
+    "immersiveengineering:steel_fence"
+  ]
+}

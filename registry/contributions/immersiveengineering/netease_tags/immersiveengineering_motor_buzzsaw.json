@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:motor_buzzsaw",
+  "items": [
+    "immersiveengineering:buzzsaw",
+    "immersiveengineering:buzzsaw_grindingdisk",
+    "immersiveengineering:buzzsaw_rockcutter"
+  ]
+}

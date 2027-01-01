@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "minecraft:is_shears_item_destructible",
+  "items": [
+    "immersiveengineering:cushion"
+  ]
+}

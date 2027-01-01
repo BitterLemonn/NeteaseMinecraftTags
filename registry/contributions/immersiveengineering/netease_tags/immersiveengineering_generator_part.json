@@ -1,0 +1,11 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:generator_part",
+  "items": [
+    "immersiveengineering:generator",
+    "immersiveengineering:radiator",
+    "immersiveengineering:waterwheel_segment",
+    "immersiveengineering:windmill_blade",
+    "immersiveengineering:windmill_sail"
+  ]
+}

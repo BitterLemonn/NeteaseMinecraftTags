@@ -1,0 +1,18 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:repairs_automaton",
+  "items": [
+    "immersiveengineering:plate_aluminum",
+    "immersiveengineering:plate_constantan",
+    "immersiveengineering:plate_copper",
+    "immersiveengineering:plate_electrum",
+    "immersiveengineering:plate_gold",
+    "immersiveengineering:plate_hop_graphite",
+    "immersiveengineering:plate_iron",
+    "immersiveengineering:plate_lead",
+    "immersiveengineering:plate_nickel",
+    "immersiveengineering:plate_silver",
+    "immersiveengineering:plate_steel",
+    "immersiveengineering:plate_uranium"
+  ]
+}

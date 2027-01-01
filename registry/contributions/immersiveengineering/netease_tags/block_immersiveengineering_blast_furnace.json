@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:blast_furnace",
+  "items": [
+    "immersiveengineering:advanced_blast_furnace",
+    "immersiveengineering:blast_furnace"
+  ]
+}

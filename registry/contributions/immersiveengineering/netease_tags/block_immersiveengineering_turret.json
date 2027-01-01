@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:turret",
+  "items": [
+    "immersiveengineering:turret_chem",
+    "immersiveengineering:turret_gun"
+  ]
+}

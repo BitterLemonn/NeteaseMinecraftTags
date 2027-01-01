@@ -1,0 +1,8 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:machine_part",
+  "items": [
+    "immersiveengineering:component_iron",
+    "immersiveengineering:component_steel"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:hempcrete",
+  "items": [
+    "immersiveengineering:hempcrete",
+    "immersiveengineering:hempcrete_brick",
+    "immersiveengineering:hempcrete_brick_cracked",
+    "immersiveengineering:hempcrete_chiseled",
+    "immersiveengineering:hempcrete_pillar"
+  ]
+}

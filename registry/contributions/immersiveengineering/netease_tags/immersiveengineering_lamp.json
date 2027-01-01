@@ -1,0 +1,9 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:lamp",
+  "items": [
+    "immersiveengineering:cagelamp",
+    "immersiveengineering:electric_lantern",
+    "immersiveengineering:lantern"
+  ]
+}

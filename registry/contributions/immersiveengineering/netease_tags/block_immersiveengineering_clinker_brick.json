@@ -1,0 +1,9 @@
+{
+  "type": "block",
+  "identifier": "immersiveengineering:clinker_brick",
+  "items": [
+    "immersiveengineering:clinker_brick",
+    "immersiveengineering:clinker_brick_quoin",
+    "immersiveengineering:clinker_brick_sill"
+  ]
+}

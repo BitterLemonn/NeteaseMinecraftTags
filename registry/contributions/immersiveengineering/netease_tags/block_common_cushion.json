@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:cushion",
+  "items": [
+    "immersiveengineering:cushion"
+  ]
+}

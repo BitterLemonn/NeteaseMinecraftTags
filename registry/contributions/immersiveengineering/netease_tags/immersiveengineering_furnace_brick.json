@@ -1,0 +1,10 @@
+{
+  "type": "item",
+  "identifier": "immersiveengineering:furnace_brick",
+  "items": [
+    "immersiveengineering:alloybrick",
+    "immersiveengineering:blastbrick",
+    "immersiveengineering:blastbrick_reinforced",
+    "immersiveengineering:cokebrick"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:creosote_bucket",
+  "items": [
+    "immersiveengineering:creosote_bucket"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "type": "block",
+  "identifier": "common:stone_ore",
+  "items": [
+    "immersiveengineering:ore_aluminum",
+    "immersiveengineering:ore_lead",
+    "immersiveengineering:ore_nickel",
+    "immersiveengineering:ore_silver",
+    "immersiveengineering:ore_uranium"
+  ]
+}

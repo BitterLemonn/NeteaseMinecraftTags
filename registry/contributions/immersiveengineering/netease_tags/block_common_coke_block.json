@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:coke_block",
+  "items": [
+    "immersiveengineering:coke"
+  ]
+}

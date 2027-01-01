@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:glass",
+  "items": [
+    "immersiveengineering:insulating_glass",
+    "immersiveengineering:slag_glass"
+  ]
+}
