@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:steel_block",
+  "items": [
+    "modern_industrialization:steel_block"
+  ]
+}

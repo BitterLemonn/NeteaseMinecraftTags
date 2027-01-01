@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:uu_matter_bucket",
+  "items": [
+    "modern_industrialization:uu_matter_bucket"
+  ]
+}

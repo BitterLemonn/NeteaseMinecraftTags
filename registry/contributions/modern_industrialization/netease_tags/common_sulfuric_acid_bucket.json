@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sulfuric_acid_bucket",
+  "items": [
+    "modern_industrialization:sulfuric_acid_bucket"
+  ]
+}

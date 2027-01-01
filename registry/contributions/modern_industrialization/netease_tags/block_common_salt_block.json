@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:salt_block",
+  "items": [
+    "modern_industrialization:salt_block"
+  ]
+}

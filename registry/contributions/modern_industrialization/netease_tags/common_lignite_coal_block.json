@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lignite_coal_block",
+  "items": [
+    "modern_industrialization:lignite_coal_block"
+  ]
+}

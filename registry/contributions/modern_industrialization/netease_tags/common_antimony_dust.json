@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:antimony_dust",
+  "items": [
+    "modern_industrialization:antimony_dust"
+  ]
+}

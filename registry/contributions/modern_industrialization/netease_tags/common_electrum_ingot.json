@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:electrum_ingot",
+  "items": [
+    "modern_industrialization:electrum_ingot"
+  ]
+}

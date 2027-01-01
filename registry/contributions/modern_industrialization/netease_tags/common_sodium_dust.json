@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sodium_dust",
+  "items": [
+    "modern_industrialization:sodium_dust"
+  ]
+}

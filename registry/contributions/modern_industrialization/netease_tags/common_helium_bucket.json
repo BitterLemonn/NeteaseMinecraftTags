@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:helium_bucket",
+  "items": [
+    "modern_industrialization:helium_bucket"
+  ]
+}

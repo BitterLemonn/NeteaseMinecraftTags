@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:superconductor_nugget",
+  "items": [
+    "modern_industrialization:superconductor_nugget"
+  ]
+}

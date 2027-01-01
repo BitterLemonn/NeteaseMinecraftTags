@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:yttrium_block",
+  "items": [
+    "modern_industrialization:yttrium_block"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tools_wrench",
+  "items": [
+    "modern_industrialization:wrench"
+  ]
+}

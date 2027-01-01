@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lignite_coal_gem",
+  "items": [
+    "modern_industrialization:lignite_coal"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:sodium_block",
+  "items": [
+    "modern_industrialization:sodium_block"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lead_plate",
+  "items": [
+    "modern_industrialization:lead_plate"
+  ]
+}

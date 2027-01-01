@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iridium_ingot",
+  "items": [
+    "modern_industrialization:iridium_ingot"
+  ]
+}

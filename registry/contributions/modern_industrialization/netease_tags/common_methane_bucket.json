@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:methane_bucket",
+  "items": [
+    "modern_industrialization:methane_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:iron_gear",
+  "items": [
+    "modern_industrialization:iron_gear"
+  ]
+}

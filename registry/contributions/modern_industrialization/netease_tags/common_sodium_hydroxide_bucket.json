@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:sodium_hydroxide_bucket",
+  "items": [
+    "modern_industrialization:sodium_hydroxide_bucket"
+  ]
+}

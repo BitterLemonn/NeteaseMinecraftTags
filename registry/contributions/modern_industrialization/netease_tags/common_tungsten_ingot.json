@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tungsten_ingot",
+  "items": [
+    "modern_industrialization:tungsten_ingot"
+  ]
+}

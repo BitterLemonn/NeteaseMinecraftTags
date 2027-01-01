@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:platinum_block",
+  "items": [
+    "modern_industrialization:platinum_block"
+  ]
+}

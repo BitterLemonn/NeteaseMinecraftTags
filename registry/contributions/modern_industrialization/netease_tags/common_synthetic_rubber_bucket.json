@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:synthetic_rubber_bucket",
+  "items": [
+    "modern_industrialization:synthetic_rubber_bucket"
+  ]
+}

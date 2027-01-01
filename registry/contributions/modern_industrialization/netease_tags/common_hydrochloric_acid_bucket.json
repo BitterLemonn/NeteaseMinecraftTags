@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:hydrochloric_acid_bucket",
+  "items": [
+    "modern_industrialization:hydrochloric_acid_bucket"
+  ]
+}

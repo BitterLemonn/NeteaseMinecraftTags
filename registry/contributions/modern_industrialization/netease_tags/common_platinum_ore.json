@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:platinum_ore",
+  "items": [
+    "modern_industrialization:platinum_ore"
+  ]
+}

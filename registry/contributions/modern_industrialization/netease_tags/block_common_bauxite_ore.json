@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:bauxite_ore",
+  "items": [
+    "modern_industrialization:bauxite_ore",
+    "modern_industrialization:deepslate_bauxite_ore"
+  ]
+}

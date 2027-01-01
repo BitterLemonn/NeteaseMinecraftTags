@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:coke_dust",
+  "items": [
+    "modern_industrialization:coke_dust"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tungsten_dust",
+  "items": [
+    "modern_industrialization:tungsten_dust"
+  ]
+}

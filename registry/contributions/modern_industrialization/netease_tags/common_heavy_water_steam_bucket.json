@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:heavy_water_steam_bucket",
+  "items": [
+    "modern_industrialization:heavy_water_steam_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:electrum_block",
+  "items": [
+    "modern_industrialization:electrum_block"
+  ]
+}

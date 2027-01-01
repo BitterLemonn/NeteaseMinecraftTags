@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:silicon_ingot",
+  "items": [
+    "modern_industrialization:silicon_ingot"
+  ]
+}

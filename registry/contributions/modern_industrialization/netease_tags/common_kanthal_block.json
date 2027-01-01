@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:kanthal_block",
+  "items": [
+    "modern_industrialization:kanthal_block"
+  ]
+}

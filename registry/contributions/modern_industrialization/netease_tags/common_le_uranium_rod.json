@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:le_uranium_rod",
+  "items": [
+    "modern_industrialization:le_uranium_rod"
+  ]
+}

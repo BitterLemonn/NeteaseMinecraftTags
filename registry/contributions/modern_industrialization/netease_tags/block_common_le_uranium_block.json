@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:le_uranium_block",
+  "items": [
+    "modern_industrialization:le_uranium_block"
+  ]
+}

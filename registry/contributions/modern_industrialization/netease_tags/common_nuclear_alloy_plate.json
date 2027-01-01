@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:nuclear_alloy_plate",
+  "items": [
+    "modern_industrialization:nuclear_alloy_plate"
+  ]
+}

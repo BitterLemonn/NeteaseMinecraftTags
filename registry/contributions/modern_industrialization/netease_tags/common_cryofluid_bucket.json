@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:cryofluid_bucket",
+  "items": [
+    "modern_industrialization:cryofluid_bucket"
+  ]
+}

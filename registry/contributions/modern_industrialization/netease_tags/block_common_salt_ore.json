@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:salt_ore",
+  "items": [
+    "modern_industrialization:deepslate_salt_ore",
+    "modern_industrialization:salt_ore"
+  ]
+}

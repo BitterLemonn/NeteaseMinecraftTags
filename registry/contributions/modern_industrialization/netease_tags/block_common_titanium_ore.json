@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:titanium_ore",
+  "items": [
+    "modern_industrialization:titanium_ore"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:lapis_tiny_dust",
+  "items": [
+    "modern_industrialization:lapis_tiny_dust"
+  ]
+}

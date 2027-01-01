@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:raw_synthetic_oil_bucket",
+  "items": [
+    "modern_industrialization:raw_synthetic_oil_bucket"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:kanthal_dust",
+  "items": [
+    "modern_industrialization:kanthal_dust"
+  ]
+}

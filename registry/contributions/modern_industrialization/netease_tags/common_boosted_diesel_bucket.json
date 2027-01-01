@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:boosted_diesel_bucket",
+  "items": [
+    "modern_industrialization:boosted_diesel_bucket"
+  ]
+}

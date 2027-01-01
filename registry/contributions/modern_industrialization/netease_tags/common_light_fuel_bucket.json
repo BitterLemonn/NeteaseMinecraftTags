@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:light_fuel_bucket",
+  "items": [
+    "modern_industrialization:light_fuel_bucket"
+  ]
+}

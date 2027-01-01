@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:plutonium_ingot",
+  "items": [
+    "modern_industrialization:plutonium_ingot"
+  ]
+}

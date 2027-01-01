@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:beryllium_block",
+  "items": [
+    "modern_industrialization:beryllium_block"
+  ]
+}

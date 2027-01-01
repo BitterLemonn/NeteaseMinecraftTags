@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:tungsten_block",
+  "items": [
+    "modern_industrialization:tungsten_block"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "type": "item",
+  "identifier": "common:high_pressure_heavy_water_bucket",
+  "items": [
+    "modern_industrialization:high_pressure_heavy_water_bucket"
+  ]
+}

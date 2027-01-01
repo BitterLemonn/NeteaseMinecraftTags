@@ -1,0 +1,7 @@
+{
+  "type": "block",
+  "identifier": "common:le_mox_block",
+  "items": [
+    "modern_industrialization:le_mox_block"
+  ]
+}

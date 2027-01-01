@@ -1,0 +1,8 @@
+{
+  "type": "block",
+  "identifier": "common:uranium_ore",
+  "items": [
+    "modern_industrialization:deepslate_uranium_ore",
+    "modern_industrialization:uranium_ore"
+  ]
+}
